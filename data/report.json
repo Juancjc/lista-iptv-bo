@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-01T02:17:52+00:00",
-  "duration_seconds": 50.0,
+  "generated_at": "2026-12-02T02:45:01+00:00",
+  "duration_seconds": 51.1,
   "validation_skipped": false,
   "stats": {
-    "channels_total": 99,
-    "channels_main": 76,
+    "channels_total": 100,
+    "channels_main": 78,
     "channels_online": 76,
-    "streams_total": 194,
-    "streams_online": 119
+    "streams_total": 196,
+    "streams_online": 124
   },
   "sources": [
     {
@@ -16,8 +16,8 @@
       "ok": true,
       "from_cache": false,
       "error": null,
-      "entries": 119,
-      "accepted": 82,
+      "entries": 120,
+      "accepted": 83,
       "rejected": 37
     },
     {
@@ -26,8 +26,8 @@
       "ok": true,
       "from_cache": false,
       "error": null,
-      "entries": 151,
-      "accepted": 145,
+      "entries": 153,
+      "accepted": 147,
       "rejected": 6
     },
     {
@@ -1013,8 +1013,8 @@
       "error_kind": "permanent"
     },
     {
-      "channel": "Bolivia TV",
-      "url": "http://190.181.61.93:8000/play/a00u/index.m3u8",
+      "channel": "Bolivia Punto TV",
+      "url": "https://183.giatvcdn.com/ssh101/ssh101/bolivia2027/chunks.m3u8",
       "error": "HTTP 404",
       "error_kind": "permanent"
     },
@@ -1079,6 +1079,12 @@
       "error_kind": "permanent"
     },
     {
+      "channel": "Cinerama Television",
+      "url": "https://tv.cineramatvbo.com/hls/stream.m3u8",
+      "error": "HTTP 530",
+      "error_kind": "transient"
+    },
+    {
       "channel": "CTV Bolivia",
       "url": "http://15.204.246.24:8080/CTVHD/index.m3u8",
       "error": "HTTP 404",
@@ -1099,12 +1105,6 @@
     {
       "channel": "CVC",
       "url": "http://15.204.246.24:8080/CVCHD/index.m3u8",
-      "error": "HTTP 404",
-      "error_kind": "permanent"
-    },
-    {
-      "channel": "Delta TV",
-      "url": "https://st.deltaboliviainstitucion.org:3778/hybrid/play.m3u8",
       "error": "HTTP 404",
       "error_kind": "permanent"
     },
@@ -1143,12 +1143,6 @@
       "url": "https://mist01.homestream.fun/hls/interactivotv/index.m3u8",
       "error": "falha de rede: Cannot connect to host mist01.homestream.fun:443 ssl:default [No address associated with hostname]",
       "error_kind": "transient"
-    },
-    {
-      "channel": "La Exitosa TV Riberalta",
-      "url": "https://ares.disfrutaenlared.com:1936/exitosa/exitosa/playlist.m3u8",
-      "error": "HTTP 404",
-      "error_kind": "permanent"
     },
     {
       "channel": "Palenque TV",
@@ -1211,12 +1205,6 @@
       "error_kind": "permanent"
     },
     {
-      "channel": "Radio TV Mega",
-      "url": "https://183.giatvcdn.com/ssh101/ssh101/radiotvmega26/playlist.m3u8",
-      "error": "HTTP 404",
-      "error_kind": "permanent"
-    },
-    {
       "channel": "Red America TV",
       "url": "https://edge.enhdtv.com/redamerica/index.m3u8",
       "error": "HTTP 404",
@@ -1265,10 +1253,22 @@
       "error_kind": "transient"
     },
     {
+      "channel": "SPC Canal 15",
+      "url": "https://tv.centaurychile.com/magicatv/streams/22AdscM3Y6Un17Zo4747081346569358.m3u8",
+      "error": "HTTP 404",
+      "error_kind": "permanent"
+    },
+    {
       "channel": "Sucremanta TV",
       "url": "https://lbgo.bozztv.com/ssh101/ssh101/ok2026/playlist.m3u8",
       "error": "falha de rede: Cannot connect to host lbgo.bozztv.com:443 ssl:default [Name or service not known]",
       "error_kind": "transient"
+    },
+    {
+      "channel": "TDT Multimedia",
+      "url": "https://video01.brascast.com/juan6318/juan6318/playlist.m3u8",
+      "error": "HTTP 404",
+      "error_kind": "permanent"
     },
     {
       "channel": "TDT Multimedia",
@@ -1301,6 +1301,12 @@
       "error_kind": "permanent"
     },
     {
+      "channel": "Tv Carigso",
+      "url": "https://183.giatvcdn.com/ssh101/ssh101/carigsotv2026/playlist.m3u8",
+      "error": "HTTP 404",
+      "error_kind": "permanent"
+    },
+    {
       "channel": "TV Culturas",
       "url": "http://15.204.246.24:8080/TVCulturasSD/index.m3u8",
       "error": "HTTP 404",
@@ -1311,30 +1317,6 @@
       "url": "https://s4.tvdatta.com:3449/live/tvofflive.m3u8",
       "error": "falha de rede: Cannot connect to host s4.tvdatta.com:3449 ssl:default [Connect call failed ('192.99.42.223', 3449)]",
       "error_kind": "transient"
-    },
-    {
-      "channel": "UMSA TVU La Paz",
-      "url": "http://190.181.61.93:8000/play/a00s/index.m3u8",
-      "error": "HTTP 404",
-      "error_kind": "permanent"
-    },
-    {
-      "channel": "Unifranz TV",
-      "url": "https://edge.enhdtv.com/8192/index.m3u8",
-      "error": "HTTP 404",
-      "error_kind": "permanent"
-    },
-    {
-      "channel": "Unifranz TV",
-      "url": "https://live.enhdtv.com:8081/8192/index.m3u8",
-      "error": "HTTP 404",
-      "error_kind": "permanent"
-    },
-    {
-      "channel": "Unifranz TV",
-      "url": "https://live.enhdtv.com:8081/8192/tracks-v1a1/mono.m3u8",
-      "error": "HTTP 404",
-      "error_kind": "permanent"
     },
     {
       "channel": "Unitel Cochabamba",
@@ -1349,22 +1331,22 @@
       "error_kind": "permanent"
     },
     {
-      "channel": "Unitel La Paz",
-      "url": "http://190.181.61.93:8000/play/a00t/index.m3u8",
-      "error": "HTTP 404",
-      "error_kind": "permanent"
-    },
-    {
-      "channel": "Unitel Santa Cruz",
-      "url": "http://190.181.61.93:8000/play/a00r/index.m3u8",
-      "error": "HTTP 404",
-      "error_kind": "permanent"
-    },
-    {
       "channel": "Unitel Santa Cruz",
       "url": "https://mdstrm.com/live-stream-playlist/692b7e7ac84183fcf9e3462d.m3u8",
       "error": "HTTP 403",
       "error_kind": "permanent"
+    },
+    {
+      "channel": "Univalle TV",
+      "url": "https://master.tucableip.com/univalletv/playlist.m3u8",
+      "error": "HTTP 503",
+      "error_kind": "transient"
+    },
+    {
+      "channel": "Univalle TV",
+      "url": "https://master.tucableip.com/univalletv/tracks-v1a1/mono.ts.m3u8",
+      "error": "HTTP 503",
+      "error_kind": "transient"
     },
     {
       "channel": "Vos TV",
