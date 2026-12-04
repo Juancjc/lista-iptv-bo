@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-03T07:33:37+00:00",
-  "duration_seconds": 45.8,
+  "generated_at": "2026-12-04T07:59:28+00:00",
+  "duration_seconds": 45.7,
   "validation_skipped": false,
   "stats": {
     "channels_total": 100,
-    "channels_main": 73,
-    "channels_online": 71,
-    "streams_total": 195,
-    "streams_online": 109
+    "channels_main": 68,
+    "channels_online": 68,
+    "streams_total": 196,
+    "streams_online": 110
   },
   "sources": [
     {
@@ -16,9 +16,9 @@
       "ok": true,
       "from_cache": false,
       "error": null,
-      "entries": 120,
+      "entries": 121,
       "accepted": 83,
-      "rejected": 37
+      "rejected": 38
     },
     {
       "name": "iptv-org-streams-bo",
@@ -46,9 +46,9 @@
       "ok": true,
       "from_cache": false,
       "error": null,
-      "entries": 95,
+      "entries": 98,
       "accepted": 30,
-      "rejected": 65
+      "rejected": 68
     },
     {
       "name": "gatojustiniano",
@@ -76,8 +76,8 @@
     },
     {
       "source": "iptv-org-bo",
-      "title": "Cartoon Network Latin America South Pacific (576p)",
-      "url": "http://45.167.1.138:8000/play/a00w",
+      "title": "Cartoon Network Latin America South Pacific (1080p)",
+      "url": "https://cdnbarinas.tvzamora.com/cartoon_network/index.m3u8",
       "reason": "canal não boliviano (tvg-id: CartoonNetworkLatinAmerica.us@SouthPacific)"
     },
     {
@@ -244,6 +244,12 @@
     },
     {
       "source": "iptv-org-bo",
+      "title": "TNT Latin America Pacific (1080p)",
+      "url": "https://cdnbarinas.tvzamora.com/tnthd/index.m3u8",
+      "reason": "canal não boliviano (tvg-id: TNTLatinAmerica.us@Pacific)"
+    },
+    {
+      "source": "iptv-org-bo",
       "title": "TNT Series Latin America (1080p)",
       "url": "http://168.196.127.137:6001/play/a095/index.m3u8",
       "reason": "canal não boliviano (tvg-id: TNTSeriesLatinAmerica.us@Panregional)"
@@ -280,8 +286,8 @@
     },
     {
       "source": "iptv-org-bo",
-      "title": "Warner Channel (720p)",
-      "url": "http://181.78.197.59:8000/play/a07s/index.m3u8",
+      "title": "Warner Channel (1080p)",
+      "url": "https://cdnbarinas.tvzamora.com/warner/index.m3u8",
       "reason": "canal não boliviano (tvg-id: WarnerChannel.us@Panregional)"
     },
     {
@@ -354,6 +360,12 @@
       "source": "codemonchit0",
       "title": "ATB BOLIVIA HD",
       "url": "https://www.dailymotion.com/video/x84eirw",
+      "reason": "URL bloqueada pela regra 'dailymotion.com/video' (token/DRM/página/operadora)"
+    },
+    {
+      "source": "codemonchit0",
+      "title": "ATB CBBA HD",
+      "url": "https://www.dailymotion.com/video/x89sfvo",
       "reason": "URL bloqueada pela regra 'dailymotion.com/video' (token/DRM/página/operadora)"
     },
     {
@@ -467,7 +479,7 @@
     {
       "source": "codemonchit0",
       "title": "RUNTIME CRIMEN HD",
-      "url": "https://stream.ads.ottera.tv/cl/261202dc8akomevuis73bnukjg/854x480_1355200_2_f.m3u8?",
+      "url": "https://run-rucrl.otteravision.com/run/rucrl/rucrl_720.m3u8",
       "reason": "grupo fora do escopo: CANALES PREMIUM HD"
     },
     {
@@ -658,8 +670,14 @@
     },
     {
       "source": "codemonchit0",
+      "title": "CLASSIC ART´s HD",
+      "url": "https://classicarts.akamaized.net/hls/live/1024257/CAS/master_480p30.m3u8",
+      "reason": "grupo fora do escopo: MUSICALES"
+    },
+    {
+      "source": "codemonchit0",
       "title": "RECUERDOS RETRO HD",
-      "url": "https://panel.tvstream.cl:1936/8034/8034/chunklist_w1024696094.m3u8",
+      "url": "https://video06.logicahost.com.br/aretroplustv01/aretroplustv01/main_stream.m3u8",
       "reason": "grupo fora do escopo: MUSICALES"
     },
     {
@@ -684,6 +702,12 @@
       "source": "codemonchit0",
       "title": "THAT´S 80 HD",
       "url": "https://lightning-now80s-rakuten.amagi.tv/playlist480p.m3u8",
+      "reason": "grupo fora do escopo: MUSICALES"
+    },
+    {
+      "source": "codemonchit0",
+      "title": "THAT´S ROCK HD",
+      "url": "https://lightning-now90s-rakuten.amagi.tv/playlist480p.m3u8",
       "reason": "grupo fora do escopo: MUSICALES"
     },
     {
@@ -1145,6 +1169,12 @@
       "error_kind": "permanent"
     },
     {
+      "channel": "Canal 14 Valle Alto Television",
+      "url": "https://stmv1.voxtvhd.com.br/vavizacli/vavizacli/playlist.m3u8",
+      "error": "HTTP 403",
+      "error_kind": "permanent"
+    },
+    {
       "channel": "Canal 15 Teleor",
       "url": "https://ares.disfrutaenlared.com:1936/activatv/activatv/playlist.m3u8",
       "error": "HTTP 404",
@@ -1253,9 +1283,21 @@
       "error_kind": "permanent"
     },
     {
+      "channel": "PAT La Paz",
+      "url": "https://www.redpat.tv:8000/play/12/index.m3u8",
+      "error": "HTTP 404",
+      "error_kind": "permanent"
+    },
+    {
       "channel": "PAT Santa Cruz",
       "url": "http://158.172.155.130:8000/play/a0e6/index.m3u8",
       "error": "HTTP 403",
+      "error_kind": "permanent"
+    },
+    {
+      "channel": "PAT Santa Cruz",
+      "url": "https://www.redpat.tv:8000/play/12/index.m3u8",
+      "error": "HTTP 404",
       "error_kind": "permanent"
     },
     {
@@ -1272,19 +1314,25 @@
     },
     {
       "channel": "PTV Paceñísima",
-      "url": "https://tv3.bitstreaming.net/hls/ptv-bolivia.m3u8",
-      "error": "HTTP 403",
-      "error_kind": "permanent"
-    },
-    {
-      "channel": "PTV Paceñísima",
       "url": "https://giatv.bozztv.com/giatv/giatv-PTVonLINE/PTVonLINE/chunks.m3u8",
       "error": "erro TLS/certificado: ClientConnectorSSLError",
       "error_kind": "permanent"
     },
     {
+      "channel": "PTV Paceñísima",
+      "url": "https://183.giatvcdn.com/giatv/giatv-PTVonLINE/PTVonLINE/chunks.m3u8",
+      "error": "HTTP 404",
+      "error_kind": "permanent"
+    },
+    {
       "channel": "RA Television",
       "url": "https://183.giatvcdn.com/ssh101/ssh101/ratvbol/playlist.m3u8",
+      "error": "HTTP 404",
+      "error_kind": "permanent"
+    },
+    {
+      "channel": "Radio Clasica TV",
+      "url": "https://ares.disfrutaenlared.com:1936/clasica/clasica/playlist.m3u8",
       "error": "HTTP 404",
       "error_kind": "permanent"
     },
@@ -1392,6 +1440,12 @@
     },
     {
       "channel": "Tele 6",
+      "url": "https://183.giatvcdn.com/ssh101/ssh101/tele6/playlist.m3u8",
+      "error": "HTTP 404",
+      "error_kind": "permanent"
+    },
+    {
+      "channel": "Tele 6",
       "url": "https://lbgo.bozztv.com/ssh101/ssh101/tele6/playlist.m3u8",
       "error": "falha de rede: Cannot connect to host lbgo.bozztv.com:443 ssl:default [Name or service not known]",
       "error_kind": "transient"
@@ -1434,12 +1488,6 @@
     },
     {
       "channel": "Unitel La Paz",
-      "url": "http://190.181.61.93:8000/play/1910/index.m3u8",
-      "error": "falha de rede: Cannot connect to host 190.181.61.93:8000 ssl:default [Connect call failed ('190.181.61.93', 8000)]",
-      "error_kind": "transient"
-    },
-    {
-      "channel": "Unitel La Paz",
       "url": "https://mdstrm.com/live-stream-playlist/6928b14aaa768aad947bf65d.m3u8",
       "error": "HTTP 403",
       "error_kind": "permanent"
@@ -1451,34 +1499,16 @@
       "error_kind": "permanent"
     },
     {
-      "channel": "Unitel La Paz",
-      "url": "http://190.181.61.93:8000/play/a00t/index.m3u8",
-      "error": "falha de rede: Cannot connect to host 190.181.61.93:8000 ssl:default [Connect call failed ('190.181.61.93', 8000)]",
-      "error_kind": "transient"
-    },
-    {
       "channel": "Unitel Santa Cruz",
       "url": "https://mdstrm.com/live-stream-playlist/692b7e7ac84183fcf9e3462d.m3u8",
       "error": "HTTP 403",
       "error_kind": "permanent"
     },
     {
-      "channel": "UPEA TV",
-      "url": "http://190.181.61.93:8000/play/a00h/index.m3u8",
-      "error": "falha de rede: Cannot connect to host 190.181.61.93:8000 ssl:default [Connect call failed ('190.181.61.93', 8000)]",
-      "error_kind": "transient"
-    },
-    {
       "channel": "Vos TV",
       "url": "http://15.204.246.24:8080/VOSTVHD/index.m3u8",
       "error": "HTTP 404",
       "error_kind": "permanent"
-    },
-    {
-      "channel": "Vos TV",
-      "url": "http://190.181.61.93:8000/play/a00a/index.m3u8",
-      "error": "falha de rede: Cannot connect to host 190.181.61.93:8000 ssl:default [Connect call failed ('190.181.61.93', 8000)]",
-      "error_kind": "transient"
     },
     {
       "channel": "Vos TV",
@@ -1491,12 +1521,6 @@
       "url": "https://59d39900ebfb8.streamlock.net/vostv/vostv/chunklist_w1975291800.m3u8",
       "error": "HTTP 404",
       "error_kind": "permanent"
-    },
-    {
-      "channel": "VTV Canal 17",
-      "url": "http://190.181.61.93:8000/play/a00f/index.m3u8",
-      "error": "falha de rede: Cannot connect to host 190.181.61.93:8000 ssl:default [Connect call failed ('190.181.61.93', 8000)]",
-      "error_kind": "transient"
     },
     {
       "channel": "VTV Canal 17",
