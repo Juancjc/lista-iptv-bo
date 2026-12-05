@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-04T20:55:46+00:00",
-  "duration_seconds": 45.9,
+  "generated_at": "2026-12-05T07:55:19+00:00",
+  "duration_seconds": 44.1,
   "validation_skipped": false,
   "stats": {
-    "channels_total": 100,
-    "channels_main": 80,
-    "channels_online": 80,
-    "streams_total": 196,
-    "streams_online": 125
+    "channels_total": 104,
+    "channels_main": 74,
+    "channels_online": 74,
+    "streams_total": 205,
+    "streams_online": 117
   },
   "sources": [
     {
@@ -16,9 +16,9 @@
       "ok": true,
       "from_cache": false,
       "error": null,
-      "entries": 121,
-      "accepted": 83,
-      "rejected": 38
+      "entries": 124,
+      "accepted": 87,
+      "rejected": 37
     },
     {
       "name": "iptv-org-streams-bo",
@@ -26,8 +26,8 @@
       "ok": true,
       "from_cache": false,
       "error": null,
-      "entries": 153,
-      "accepted": 147,
+      "entries": 162,
+      "accepted": 156,
       "rejected": 6
     },
     {
@@ -229,12 +229,6 @@
       "title": "Studio Universal Latin America (1080p)",
       "url": "http://15.204.246.24:8080/StudioUniversalHD/index.m3u8",
       "reason": "canal não boliviano (tvg-id: StudioUniversalLatinAmerica.us@Panregional)"
-    },
-    {
-      "source": "iptv-org-bo",
-      "title": "Tigo Sports (Bolivia) (720p) [Geo-blocked]",
-      "url": "https://dipdxjic51jcl.cloudfront.net/out/v1/81f769d780694be488d85811331c8a4f/index.m3u8",
-      "reason": "rótulo excluído: Geo-blocked"
     },
     {
       "source": "iptv-org-bo",
@@ -1134,7 +1128,37 @@
     },
     {
       "channel": "Cadena A",
+      "url": "http://190.181.61.93:8000/play/a00k/index.m3u8",
+      "error": "HTTP 404",
+      "error_kind": "permanent"
+    },
+    {
+      "channel": "Cadena A",
+      "url": "https://5e50264bd6766.streamlock.net/cadenaa/videocadenaa/chunklist_w512943640.m3u8",
+      "error": "HTTP 404",
+      "error_kind": "permanent"
+    },
+    {
+      "channel": "Cadena A",
       "url": "http://15.204.246.24:8080/CadenaAHD/index.m3u8",
+      "error": "HTTP 404",
+      "error_kind": "permanent"
+    },
+    {
+      "channel": "Cadena A",
+      "url": "https://5fe2654d6127d.streamlock.net/cadenaa/videocadenaa/playlist.m3u8",
+      "error": "HTTP 404",
+      "error_kind": "permanent"
+    },
+    {
+      "channel": "Cadena A",
+      "url": "https://5e50264bd6766.streamlock.net:443/cadenaa/videocadenaa/playlist.m3u8",
+      "error": "HTTP 404",
+      "error_kind": "permanent"
+    },
+    {
+      "channel": "Cadena A",
+      "url": "https://5e50264bd6766.streamlock.net/cadenaa/videocadenaa/chunklist_w512943640.m3u8",
       "error": "HTTP 404",
       "error_kind": "permanent"
     },
@@ -1153,6 +1177,18 @@
     {
       "channel": "Canal 56 Quiero TV",
       "url": "http://45.5.118.152:8000/play/a08z/index.m3u8",
+      "error": "HTTP 404",
+      "error_kind": "permanent"
+    },
+    {
+      "channel": "CEACOM TV",
+      "url": "https://eu1.servers10.com:8081/ceacom/index.m3u8",
+      "error": "HTTP 404",
+      "error_kind": "permanent"
+    },
+    {
+      "channel": "CEACOM TV",
+      "url": "https://eu1.servers10.com:8081/ceacom/tracks-v1a1/mono.m3u8",
       "error": "HTTP 404",
       "error_kind": "permanent"
     },
@@ -1211,6 +1247,12 @@
       "error_kind": "permanent"
     },
     {
+      "channel": "Imperial TV",
+      "url": "https://tv.centaurychile.com/imperial/streams/EnCyCiwNLsqEQ2kv2852222720686498.m3u8",
+      "error": "HTTP 404",
+      "error_kind": "permanent"
+    },
+    {
       "channel": "Interactivo Television",
       "url": "https://mist01.homestream.fun/hls/interactivotv2/index.m3u8",
       "error": "falha de rede: Cannot connect to host mist01.homestream.fun:443 ssl:default [No address associated with hostname]",
@@ -1253,6 +1295,12 @@
       "error_kind": "permanent"
     },
     {
+      "channel": "Pi Media TV",
+      "url": "https://183.giatvcdn.com/ssh101/ssh101/bolivianews/playlist.m3u8",
+      "error": "HTTP 404",
+      "error_kind": "permanent"
+    },
+    {
       "channel": "Poder de Dios TV",
       "url": "http://15.204.246.24:8080/PoderdeDiosHD/index.m3u8",
       "error": "HTTP 404",
@@ -1273,6 +1321,24 @@
     {
       "channel": "PTV Paceñísima",
       "url": "https://183.giatvcdn.com/giatv/giatv-PTVonLINE/PTVonLINE/chunks.m3u8",
+      "error": "HTTP 404",
+      "error_kind": "permanent"
+    },
+    {
+      "channel": "RA Television",
+      "url": "https://183.giatvcdn.com/ssh101/ssh101/ratvbol/playlist.m3u8",
+      "error": "HTTP 404",
+      "error_kind": "permanent"
+    },
+    {
+      "channel": "Radio Mega TV Amazonia",
+      "url": "https://ares.disfrutaenlared.com:1936/megatv/megatv/playlist.m3u8",
+      "error": "HTTP 404",
+      "error_kind": "permanent"
+    },
+    {
+      "channel": "Radio TV Mega",
+      "url": "https://183.giatvcdn.com/ssh101/ssh101/radiotvmega26/playlist.m3u8",
       "error": "HTTP 404",
       "error_kind": "permanent"
     },
@@ -1325,6 +1391,18 @@
       "error_kind": "transient"
     },
     {
+      "channel": "Red Uno",
+      "url": "https://tv.centaurychile.com/interactiva/streams/KIgB6QvZ0L8XaSLd3211668845221245.m3u8",
+      "error": "HTTP 404",
+      "error_kind": "permanent"
+    },
+    {
+      "channel": "Red Uno La Paz",
+      "url": "https://tv.centaurychile.com/interactiva/streams/KIgB6QvZ0L8XaSLd3211668845221245.m3u8",
+      "error": "HTTP 404",
+      "error_kind": "permanent"
+    },
+    {
       "channel": "Red Uno Santa Cruz",
       "url": "http://190.181.18.82:4111/play/a006/index.m3u8",
       "error": "falha de rede: Connection timeout to host http://190.181.18.82:4111/play/a006/index.m3u8",
@@ -1333,12 +1411,30 @@
     {
       "channel": "Sol TV",
       "url": "http://190.211.140.91:8081/SVTranscoder/SOLTVabr.stream/playlist.m3u8",
-      "error": "falha de rede: Cannot connect to host 190.211.140.91:8081 ssl:default [Connect call failed ('190.211.140.91', 8081)]",
+      "error": "falha de rede: Connection timeout to host http://190.211.140.91:8081/SVTranscoder/SOLTVabr.stream/playlist.m3u8",
       "error_kind": "transient"
+    },
+    {
+      "channel": "Sol TV",
+      "url": "https://edge.enhdtv.com/soltv/index.m3u8",
+      "error": "HTTP 404",
+      "error_kind": "permanent"
+    },
+    {
+      "channel": "SPC Canal 15",
+      "url": "https://183.giatvcdn.com/giatv/giatv-1762252013SPC/1762252013SPC/playlist.m3u8",
+      "error": "HTTP 404",
+      "error_kind": "permanent"
     },
     {
       "channel": "SPC Canal 15",
       "url": "https://tv.centaurychile.com/magicatv/streams/22AdscM3Y6Un17Zo4747081346569358.m3u8",
+      "error": "HTTP 404",
+      "error_kind": "permanent"
+    },
+    {
+      "channel": "Sucremanta TV",
+      "url": "https://183.giatvcdn.com/ssh101/ssh101/ok2026/playlist.m3u8",
       "error": "HTTP 404",
       "error_kind": "permanent"
     },
