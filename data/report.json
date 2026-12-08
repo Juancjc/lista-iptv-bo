@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-08T02:08:41+00:00",
-  "duration_seconds": 50.9,
+  "generated_at": "2026-12-08T18:37:07+00:00",
+  "duration_seconds": 47.5,
   "validation_skipped": false,
   "stats": {
     "channels_total": 109,
-    "channels_main": 86,
-    "channels_online": 85,
+    "channels_main": 90,
+    "channels_online": 89,
     "streams_total": 217,
-    "streams_online": 139
+    "streams_online": 142
   },
   "sources": [
     {
@@ -3210,9 +3210,15 @@
     },
     {
       "channel": "ATB",
+      "url": "https://stream.atb.com.bo/live/daniel/index.m3u8",
+      "error": "falha de rede: Connection timeout to host https://stream.atb.com.bo/live/daniel/index.m3u8",
+      "error_kind": "transient"
+    },
+    {
+      "channel": "ATB",
       "url": "http://186.121.206.197/live/daniel/index.m3u8",
-      "error": "HTTP 404",
-      "error_kind": "permanent"
+      "error": "falha de rede: Connection timeout to host http://186.121.206.197/live/daniel/index.m3u8",
+      "error_kind": "transient"
     },
     {
       "channel": "Ayni TV",
@@ -3230,12 +3236,6 @@
       "channel": "Bolivia Mix TV",
       "url": "https://live20.bozztv.com/giatv/giatv-neogogoplaymix/neogogoplaymix/chunks.m3u8",
       "error": "erro TLS/certificado: ClientConnectorSSLError",
-      "error_kind": "permanent"
-    },
-    {
-      "channel": "Bolivia Punto TV",
-      "url": "https://183.giatvcdn.com/ssh101/ssh101/bolivia2027/chunks.m3u8",
-      "error": "HTTP 404",
       "error_kind": "permanent"
     },
     {
@@ -3317,6 +3317,12 @@
       "error_kind": "permanent"
     },
     {
+      "channel": "Conectatel TV",
+      "url": "https://edge.enhdtv.com/conectatel/index.m3u8",
+      "error": "HTTP 404",
+      "error_kind": "permanent"
+    },
+    {
       "channel": "CTV Bolivia",
       "url": "http://15.204.246.24:8080/CTVHD/index.m3u8",
       "error": "HTTP 404",
@@ -3377,6 +3383,12 @@
       "error_kind": "transient"
     },
     {
+      "channel": "La Exitosa TV Riberalta",
+      "url": "https://ares.disfrutaenlared.com:1936/exitosa/exitosa/playlist.m3u8",
+      "error": "HTTP 404",
+      "error_kind": "permanent"
+    },
+    {
       "channel": "Palenque TV",
       "url": "http://15.204.246.24:8080/PalenqueTVSD/index.m3u8",
       "error": "HTTP 404",
@@ -3407,12 +3419,6 @@
       "error_kind": "permanent"
     },
     {
-      "channel": "Pi Media TV",
-      "url": "https://183.giatvcdn.com/ssh101/ssh101/bolivianews/playlist.m3u8",
-      "error": "HTTP 404",
-      "error_kind": "permanent"
-    },
-    {
       "channel": "Poder de Dios TV",
       "url": "http://15.204.246.24:8080/PoderdeDiosHD/index.m3u8",
       "error": "HTTP 404",
@@ -3433,12 +3439,6 @@
     {
       "channel": "PTV Paceñísima",
       "url": "https://183.giatvcdn.com/giatv/giatv-PTVonLINE/PTVonLINE/chunks.m3u8",
-      "error": "HTTP 404",
-      "error_kind": "permanent"
-    },
-    {
-      "channel": "RA Television",
-      "url": "https://183.giatvcdn.com/ssh101/ssh101/ratvbol/playlist.m3u8",
       "error": "HTTP 404",
       "error_kind": "permanent"
     },
@@ -3498,12 +3498,6 @@
     },
     {
       "channel": "Sucremanta TV",
-      "url": "https://183.giatvcdn.com/ssh101/ssh101/ok2026/playlist.m3u8",
-      "error": "HTTP 404",
-      "error_kind": "permanent"
-    },
-    {
-      "channel": "Sucremanta TV",
       "url": "https://lbgo.bozztv.com/ssh101/ssh101/ok2026/playlist.m3u8",
       "error": "falha de rede: Cannot connect to host lbgo.bozztv.com:443 ssl:default [Name or service not known]",
       "error_kind": "transient"
@@ -3513,12 +3507,6 @@
       "url": "https://video01.kshost.com.br:4443/juan6318/juan6318/playlist.m3u8",
       "error": "falha de rede: Cannot connect to host video01.kshost.com.br:4443 ssl:default [Name or service not known]",
       "error_kind": "transient"
-    },
-    {
-      "channel": "Tele 6",
-      "url": "https://183.giatvcdn.com/ssh101/ssh101/tele6/playlist.m3u8",
-      "error": "HTTP 404",
-      "error_kind": "permanent"
     },
     {
       "channel": "Tele 6",
@@ -3563,6 +3551,18 @@
       "error_kind": "transient"
     },
     {
+      "channel": "Unitel Cochabamba",
+      "url": "https://mdstrm.com/live-stream-playlist/691f2aeb5ac95d286c49af8d.m3u8",
+      "error": "HTTP 403",
+      "error_kind": "permanent"
+    },
+    {
+      "channel": "Unitel La Paz",
+      "url": "https://mdstrm.com/live-stream-playlist/6928b14aaa768aad947bf65d.m3u8",
+      "error": "HTTP 403",
+      "error_kind": "permanent"
+    },
+    {
       "channel": "Unitel La Paz",
       "url": "http://190.60.39.195:8000/play/a01r/index.m3u8",
       "error": "HTTP 404",
@@ -3585,24 +3585,6 @@
       "url": "https://mdstrm.com/live-stream-playlist/692b7e7ac84183fcf9e3462d.m3u8",
       "error": "HTTP 403",
       "error_kind": "permanent"
-    },
-    {
-      "channel": "Unitel Tarija",
-      "url": "https://edge.enhdtv.com/global/index.m3u8",
-      "error": "HTTP 404",
-      "error_kind": "permanent"
-    },
-    {
-      "channel": "Univalle TV",
-      "url": "https://master.tucableip.com/univalletv/playlist.m3u8",
-      "error": "HTTP 503",
-      "error_kind": "transient"
-    },
-    {
-      "channel": "Univalle TV",
-      "url": "https://master.tucableip.com/univalletv/tracks-v1a1/mono.ts.m3u8",
-      "error": "HTTP 503",
-      "error_kind": "transient"
     },
     {
       "channel": "Vos TV",
