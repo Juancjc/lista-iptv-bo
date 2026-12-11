@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-10T22:54:40+00:00",
+  "generated_at": "2026-12-11T15:15:26+00:00",
   "stats": {
     "channels_total": 109,
-    "channels_main": 82,
-    "channels_online": 81,
+    "channels_main": 77,
+    "channels_online": 76,
     "streams_total": 221,
-    "streams_online": 135
+    "streams_online": 115
   },
   "sources": [
     {
@@ -84,11 +84,11 @@
           "resolution": null,
           "bandwidth": null,
           "segment_checked": false,
-          "response_ms": 547,
+          "response_ms": 662,
           "first_seen": "2026-11-14T06:30:48+00:00",
-          "last_checked": "2026-12-10T22:54:08+00:00",
+          "last_checked": "2026-12-11T15:14:51+00:00",
           "last_success": null,
-          "consecutive_failures": 49
+          "consecutive_failures": 50
         }
       ]
     },
@@ -117,11 +117,11 @@
           "resolution": null,
           "bandwidth": null,
           "segment_checked": false,
-          "response_ms": 7,
+          "response_ms": 134,
           "first_seen": "2026-10-25T17:52:30+00:00",
-          "last_checked": "2026-12-10T22:53:53+00:00",
+          "last_checked": "2026-12-11T15:14:31+00:00",
           "last_success": null,
-          "consecutive_failures": 103
+          "consecutive_failures": 104
         },
         {
           "url": "http://190.181.61.93:8000/play/a00m/index.m3u8",
@@ -138,12 +138,12 @@
           "http_status": 200,
           "stream_type": "hls",
           "resolution": null,
-          "bandwidth": 1113000,
+          "bandwidth": 1072000,
           "segment_checked": true,
-          "response_ms": 426,
+          "response_ms": 548,
           "first_seen": "2026-11-19T07:30:39+00:00",
-          "last_checked": "2026-12-10T22:53:54+00:00",
-          "last_success": "2026-12-10T22:53:54+00:00",
+          "last_checked": "2026-12-11T15:14:33+00:00",
+          "last_success": "2026-12-11T15:14:33+00:00",
           "consecutive_failures": 0
         }
       ]
@@ -175,9 +175,9 @@
           "segment_checked": false,
           "response_ms": null,
           "first_seen": "2026-10-25T17:52:30+00:00",
-          "last_checked": "2026-12-10T22:53:54+00:00",
+          "last_checked": "2026-12-11T15:14:33+00:00",
           "last_success": null,
-          "consecutive_failures": 103
+          "consecutive_failures": 104
         }
       ]
     },
@@ -206,10 +206,10 @@
           "resolution": "1280x720",
           "bandwidth": 1425600,
           "segment_checked": true,
-          "response_ms": 421,
+          "response_ms": 610,
           "first_seen": "2026-10-25T17:52:30+00:00",
-          "last_checked": "2026-12-10T22:53:53+00:00",
-          "last_success": "2026-12-10T22:53:53+00:00",
+          "last_checked": "2026-12-11T15:14:32+00:00",
+          "last_success": "2026-12-11T15:14:32+00:00",
           "consecutive_failures": 0
         },
         {
@@ -229,10 +229,10 @@
           "resolution": null,
           "bandwidth": null,
           "segment_checked": true,
-          "response_ms": 432,
+          "response_ms": 605,
           "first_seen": "2026-10-25T17:52:30+00:00",
-          "last_checked": "2026-12-10T22:53:53+00:00",
-          "last_success": "2026-12-10T22:53:53+00:00",
+          "last_checked": "2026-12-11T15:14:32+00:00",
+          "last_success": "2026-12-11T15:14:32+00:00",
           "consecutive_failures": 0
         }
       ]
@@ -262,10 +262,10 @@
           "resolution": "1280x720",
           "bandwidth": 3550000,
           "segment_checked": true,
-          "response_ms": 297,
+          "response_ms": 522,
           "first_seen": "2026-10-25T17:52:30+00:00",
-          "last_checked": "2026-12-10T22:53:53+00:00",
-          "last_success": "2026-12-10T22:53:53+00:00",
+          "last_checked": "2026-12-11T15:14:32+00:00",
+          "last_success": "2026-12-11T15:14:32+00:00",
           "consecutive_failures": 0
         }
       ]
@@ -293,12 +293,12 @@
           "http_status": 200,
           "stream_type": "hls",
           "resolution": null,
-          "bandwidth": 1270000,
+          "bandwidth": 1239000,
           "segment_checked": true,
-          "response_ms": 424,
+          "response_ms": 547,
           "first_seen": "2026-11-19T07:30:39+00:00",
-          "last_checked": "2026-12-10T22:53:54+00:00",
-          "last_success": "2026-12-10T22:53:54+00:00",
+          "last_checked": "2026-12-11T15:14:33+00:00",
+          "last_success": "2026-12-11T15:14:33+00:00",
           "consecutive_failures": 0
         },
         {
@@ -316,12 +316,12 @@
           "http_status": 200,
           "stream_type": "hls",
           "resolution": "1280x720",
-          "bandwidth": 2710000,
+          "bandwidth": 3040000,
           "segment_checked": true,
-          "response_ms": 147,
+          "response_ms": 191,
           "first_seen": "2026-11-27T08:41:02+00:00",
-          "last_checked": "2026-12-10T22:53:53+00:00",
-          "last_success": "2026-12-10T22:53:53+00:00",
+          "last_checked": "2026-12-11T15:14:31+00:00",
+          "last_success": "2026-12-11T15:14:31+00:00",
           "consecutive_failures": 0
         }
       ]
@@ -349,12 +349,12 @@
           "http_status": 200,
           "stream_type": "hls",
           "resolution": null,
-          "bandwidth": 2667000,
+          "bandwidth": 2714000,
           "segment_checked": true,
-          "response_ms": 181,
+          "response_ms": 244,
           "first_seen": "2026-12-05T07:54:35+00:00",
-          "last_checked": "2026-12-10T22:53:53+00:00",
-          "last_success": "2026-12-10T22:53:53+00:00",
+          "last_checked": "2026-12-11T15:14:32+00:00",
+          "last_success": "2026-12-11T15:14:32+00:00",
           "consecutive_failures": 0
         }
       ]
@@ -383,11 +383,11 @@
           "resolution": null,
           "bandwidth": null,
           "segment_checked": false,
-          "response_ms": 3,
+          "response_ms": 67,
           "first_seen": "2026-10-25T17:52:30+00:00",
-          "last_checked": "2026-12-10T22:54:06+00:00",
+          "last_checked": "2026-12-11T15:14:49+00:00",
           "last_success": null,
-          "consecutive_failures": 103
+          "consecutive_failures": 104
         },
         {
           "url": "https://stream.atb.com.bo/live/daniel/index.m3u8",
@@ -406,10 +406,10 @@
           "resolution": null,
           "bandwidth": null,
           "segment_checked": true,
-          "response_ms": 485,
+          "response_ms": 641,
           "first_seen": "2026-10-25T17:52:30+00:00",
-          "last_checked": "2026-12-10T22:54:07+00:00",
-          "last_success": "2026-12-10T22:54:07+00:00",
+          "last_checked": "2026-12-11T15:14:50+00:00",
+          "last_success": "2026-12-11T15:14:50+00:00",
           "consecutive_failures": 0
         },
         {
@@ -432,11 +432,11 @@
           "resolution": null,
           "bandwidth": null,
           "segment_checked": false,
-          "response_ms": 257,
+          "response_ms": 328,
           "first_seen": "2026-10-25T17:52:30+00:00",
-          "last_checked": "2026-12-10T22:54:07+00:00",
+          "last_checked": "2026-12-11T15:14:50+00:00",
           "last_success": null,
-          "consecutive_failures": 103
+          "consecutive_failures": 104
         },
         {
           "url": "http://superxlatino.com:8880/ch4k3p/ZtDsfDB2FvTm/464914",
@@ -448,18 +448,18 @@
           "referrer": null,
           "labels": [],
           "status": "offline",
-          "error": "HTTP 404",
+          "error": "HTTP 403",
           "error_kind": "permanent",
-          "http_status": 404,
+          "http_status": 403,
           "stream_type": null,
           "resolution": null,
           "bandwidth": null,
           "segment_checked": false,
-          "response_ms": 421,
+          "response_ms": 503,
           "first_seen": "2026-12-10T22:53:52+00:00",
-          "last_checked": "2026-12-10T22:54:07+00:00",
+          "last_checked": "2026-12-11T15:15:07+00:00",
           "last_success": null,
-          "consecutive_failures": 1
+          "consecutive_failures": 2
         }
       ]
     },
@@ -486,12 +486,12 @@
           "http_status": 200,
           "stream_type": "hls",
           "resolution": "1920x1080",
-          "bandwidth": 5360000,
+          "bandwidth": 5310000,
           "segment_checked": true,
-          "response_ms": 293,
+          "response_ms": 494,
           "first_seen": "2026-10-25T17:52:30+00:00",
-          "last_checked": "2026-12-10T22:53:53+00:00",
-          "last_success": "2026-12-10T22:53:53+00:00",
+          "last_checked": "2026-12-11T15:14:32+00:00",
+          "last_success": "2026-12-11T15:14:32+00:00",
           "consecutive_failures": 0
         }
       ]
@@ -521,11 +521,11 @@
           "resolution": null,
           "bandwidth": null,
           "segment_checked": false,
-          "response_ms": 6,
+          "response_ms": 146,
           "first_seen": "2026-10-25T17:52:30+00:00",
-          "last_checked": "2026-12-10T22:53:53+00:00",
+          "last_checked": "2026-12-11T15:14:31+00:00",
           "last_success": null,
-          "consecutive_failures": 103
+          "consecutive_failures": 104
         },
         {
           "url": "https://edge.enhdtv.com/aynitv/index.m3u8",
@@ -542,12 +542,12 @@
           "http_status": 200,
           "stream_type": "hls",
           "resolution": "1920x1080",
-          "bandwidth": 2900000,
+          "bandwidth": 2600000,
           "segment_checked": true,
-          "response_ms": 135,
+          "response_ms": 189,
           "first_seen": "2026-11-26T08:26:49+00:00",
-          "last_checked": "2026-12-10T22:53:53+00:00",
-          "last_success": "2026-12-10T22:53:53+00:00",
+          "last_checked": "2026-12-11T15:14:31+00:00",
+          "last_success": "2026-12-11T15:14:31+00:00",
           "consecutive_failures": 0
         },
         {
@@ -567,11 +567,11 @@
           "resolution": "1280x720",
           "bandwidth": 2172945,
           "segment_checked": false,
-          "response_ms": 118,
+          "response_ms": 374,
           "first_seen": "2026-10-25T17:52:30+00:00",
-          "last_checked": "2026-12-10T22:53:53+00:00",
+          "last_checked": "2026-12-11T15:14:31+00:00",
           "last_success": "2026-11-11T06:31:33+00:00",
-          "consecutive_failures": 54
+          "consecutive_failures": 55
         }
       ]
     },
@@ -599,10 +599,10 @@
           "resolution": null,
           "bandwidth": null,
           "segment_checked": true,
-          "response_ms": 108,
+          "response_ms": 55,
           "first_seen": "2026-11-30T08:31:05+00:00",
-          "last_checked": "2026-12-10T22:54:08+00:00",
-          "last_success": "2026-12-10T22:54:08+00:00",
+          "last_checked": "2026-12-11T15:14:52+00:00",
+          "last_success": "2026-12-11T15:14:52+00:00",
           "consecutive_failures": 0
         },
         {
@@ -624,9 +624,9 @@
           "segment_checked": false,
           "response_ms": null,
           "first_seen": "2026-10-25T17:52:30+00:00",
-          "last_checked": "2026-12-10T22:54:08+00:00",
+          "last_checked": "2026-12-11T15:14:52+00:00",
           "last_success": "2026-11-08T13:30:23+00:00",
-          "consecutive_failures": 60
+          "consecutive_failures": 61
         }
       ]
     },
@@ -655,11 +655,11 @@
           "resolution": null,
           "bandwidth": null,
           "segment_checked": false,
-          "response_ms": 69,
+          "response_ms": 192,
           "first_seen": "2026-12-02T02:44:10+00:00",
-          "last_checked": "2026-12-10T22:53:53+00:00",
+          "last_checked": "2026-12-11T15:14:31+00:00",
           "last_success": "2026-12-08T18:36:20+00:00",
-          "consecutive_failures": 3
+          "consecutive_failures": 4
         }
       ]
     },
@@ -686,12 +686,12 @@
           "http_status": 200,
           "stream_type": "hls",
           "resolution": null,
-          "bandwidth": 4831000,
+          "bandwidth": 4876000,
           "segment_checked": true,
-          "response_ms": 486,
+          "response_ms": 548,
           "first_seen": "2026-10-25T17:52:30+00:00",
-          "last_checked": "2026-12-10T22:53:54+00:00",
-          "last_success": "2026-12-10T22:53:54+00:00",
+          "last_checked": "2026-12-11T15:14:33+00:00",
+          "last_success": "2026-12-11T15:14:33+00:00",
           "consecutive_failures": 0
         },
         {
@@ -711,11 +711,11 @@
           "resolution": null,
           "bandwidth": 1856000,
           "segment_checked": false,
-          "response_ms": 2138,
+          "response_ms": 2063,
           "first_seen": "2026-11-19T07:30:39+00:00",
-          "last_checked": "2026-12-10T22:53:55+00:00",
+          "last_checked": "2026-12-11T15:14:33+00:00",
           "last_success": "2026-12-07T08:21:57+00:00",
-          "consecutive_failures": 5
+          "consecutive_failures": 6
         },
         {
           "url": "https://hls.tvabierta.net/hls/boliviatv.m3u8",
@@ -736,11 +736,11 @@
           "resolution": "1920x1080",
           "bandwidth": 6604607,
           "segment_checked": false,
-          "response_ms": 52,
+          "response_ms": 255,
           "first_seen": "2026-10-25T17:52:30+00:00",
-          "last_checked": "2026-12-10T22:53:53+00:00",
+          "last_checked": "2026-12-11T15:14:32+00:00",
           "last_success": "2026-12-02T02:44:11+00:00",
-          "consecutive_failures": 13
+          "consecutive_failures": 14
         },
         {
           "url": "https://5fe2654d6127d.streamlock.net:443/boliviatv/videoboliviatv/playlist.m3u8",
@@ -759,11 +759,11 @@
           "resolution": null,
           "bandwidth": null,
           "segment_checked": false,
-          "response_ms": 209,
+          "response_ms": 74,
           "first_seen": "2026-10-25T18:25:45+00:00",
-          "last_checked": "2026-12-10T22:53:53+00:00",
+          "last_checked": "2026-12-11T15:14:32+00:00",
           "last_success": null,
-          "consecutive_failures": 101
+          "consecutive_failures": 102
         }
       ]
     },
@@ -791,11 +791,11 @@
           "resolution": null,
           "bandwidth": null,
           "segment_checked": false,
-          "response_ms": 313,
+          "response_ms": 77,
           "first_seen": "2026-10-25T18:25:45+00:00",
-          "last_checked": "2026-12-10T22:54:07+00:00",
+          "last_checked": "2026-12-11T15:14:50+00:00",
           "last_success": null,
-          "consecutive_failures": 101
+          "consecutive_failures": 102
         }
       ]
     },
@@ -822,12 +822,12 @@
           "http_status": 200,
           "stream_type": "hls",
           "resolution": null,
-          "bandwidth": 4074000,
+          "bandwidth": 4116000,
           "segment_checked": true,
-          "response_ms": 1959,
+          "response_ms": 1878,
           "first_seen": "2026-11-19T07:30:39+00:00",
-          "last_checked": "2026-12-10T22:53:56+00:00",
-          "last_success": "2026-12-10T22:53:56+00:00",
+          "last_checked": "2026-12-11T15:14:35+00:00",
+          "last_success": "2026-12-11T15:14:35+00:00",
           "consecutive_failures": 0
         },
         {
@@ -840,18 +840,18 @@
           "referrer": null,
           "labels": [],
           "status": "offline",
-          "error": "HTTP 404",
+          "error": "HTTP 403",
           "error_kind": "permanent",
-          "http_status": 404,
+          "http_status": 403,
           "stream_type": null,
           "resolution": null,
           "bandwidth": null,
           "segment_checked": false,
-          "response_ms": 365,
+          "response_ms": 515,
           "first_seen": "2026-12-10T22:53:52+00:00",
-          "last_checked": "2026-12-10T22:53:53+00:00",
+          "last_checked": "2026-12-11T15:14:49+00:00",
           "last_success": null,
-          "consecutive_failures": 1
+          "consecutive_failures": 2
         },
         {
           "url": "http://redworld.pro:8880/cristina88382819@/EG6LMFNfTaGJ/464919",
@@ -862,19 +862,19 @@
           "user_agent": null,
           "referrer": null,
           "labels": [],
-          "status": "online",
-          "error": null,
-          "error_kind": null,
-          "http_status": 200,
+          "status": "offline",
+          "error": "HTTP 403",
+          "error_kind": "permanent",
+          "http_status": 403,
           "stream_type": "ts",
           "resolution": null,
           "bandwidth": null,
-          "segment_checked": true,
-          "response_ms": 1226,
+          "segment_checked": false,
+          "response_ms": 312,
           "first_seen": "2026-12-07T08:21:54+00:00",
-          "last_checked": "2026-12-10T22:53:54+00:00",
+          "last_checked": "2026-12-11T15:14:49+00:00",
           "last_success": "2026-12-10T22:53:54+00:00",
-          "consecutive_failures": 0
+          "consecutive_failures": 1
         }
       ]
     },
@@ -902,11 +902,11 @@
           "resolution": null,
           "bandwidth": null,
           "segment_checked": false,
-          "response_ms": 3,
+          "response_ms": 67,
           "first_seen": "2026-10-25T17:52:30+00:00",
-          "last_checked": "2026-12-10T22:54:07+00:00",
+          "last_checked": "2026-12-11T15:14:49+00:00",
           "last_success": null,
-          "consecutive_failures": 103
+          "consecutive_failures": 104
         },
         {
           "url": "https://d135ohnuotzzyo.cloudfront.net/index.m3u8",
@@ -925,11 +925,11 @@
           "resolution": null,
           "bandwidth": null,
           "segment_checked": false,
-          "response_ms": 152,
+          "response_ms": 36,
           "first_seen": "2026-10-25T17:52:30+00:00",
-          "last_checked": "2026-12-10T22:54:07+00:00",
+          "last_checked": "2026-12-11T15:14:49+00:00",
           "last_success": null,
-          "consecutive_failures": 103
+          "consecutive_failures": 104
         }
       ]
     },
@@ -957,11 +957,11 @@
           "resolution": null,
           "bandwidth": null,
           "segment_checked": false,
-          "response_ms": 228,
+          "response_ms": 18,
           "first_seen": "2026-10-25T17:52:30+00:00",
-          "last_checked": "2026-12-10T22:54:07+00:00",
+          "last_checked": "2026-12-11T15:14:49+00:00",
           "last_success": null,
-          "consecutive_failures": 103
+          "consecutive_failures": 104
         },
         {
           "url": "https://alba-bo-bolivision-upptv.stream.mediatiquestream.com/index.m3u8",
@@ -984,9 +984,9 @@
           "segment_checked": false,
           "response_ms": null,
           "first_seen": "2026-10-25T17:52:30+00:00",
-          "last_checked": "2026-12-10T22:54:08+00:00",
+          "last_checked": "2026-12-11T15:14:51+00:00",
           "last_success": null,
-          "consecutive_failures": 103
+          "consecutive_failures": 104
         }
       ]
     },
@@ -1013,12 +1013,12 @@
           "http_status": 200,
           "stream_type": "hls",
           "resolution": null,
-          "bandwidth": 3421000,
+          "bandwidth": 4350000,
           "segment_checked": true,
-          "response_ms": 1798,
+          "response_ms": 1685,
           "first_seen": "2026-11-19T07:30:39+00:00",
-          "last_checked": "2026-12-10T22:53:56+00:00",
-          "last_success": "2026-12-10T22:53:56+00:00",
+          "last_checked": "2026-12-11T15:14:35+00:00",
+          "last_success": "2026-12-11T15:14:35+00:00",
           "consecutive_failures": 0
         },
         {
@@ -1038,10 +1038,10 @@
           "resolution": null,
           "bandwidth": null,
           "segment_checked": true,
-          "response_ms": 215,
+          "response_ms": 54,
           "first_seen": "2026-11-19T07:30:39+00:00",
-          "last_checked": "2026-12-10T22:53:54+00:00",
-          "last_success": "2026-12-10T22:53:54+00:00",
+          "last_checked": "2026-12-11T15:14:32+00:00",
+          "last_success": "2026-12-11T15:14:32+00:00",
           "consecutive_failures": 0
         }
       ]
@@ -1070,11 +1070,11 @@
           "resolution": null,
           "bandwidth": null,
           "segment_checked": false,
-          "response_ms": 3,
+          "response_ms": 67,
           "first_seen": "2026-10-25T17:52:30+00:00",
-          "last_checked": "2026-12-10T22:54:07+00:00",
+          "last_checked": "2026-12-11T15:14:49+00:00",
           "last_success": null,
-          "consecutive_failures": 103
+          "consecutive_failures": 104
         },
         {
           "url": "https://5fe2654d6127d.streamlock.net/cadenaa/videocadenaa/playlist.m3u8",
@@ -1093,12 +1093,12 @@
           "http_status": 200,
           "stream_type": "hls",
           "resolution": "1280x720",
-          "bandwidth": 1730880,
+          "bandwidth": 1794583,
           "segment_checked": true,
-          "response_ms": 55,
+          "response_ms": 100,
           "first_seen": "2026-10-25T17:52:30+00:00",
-          "last_checked": "2026-12-10T22:54:07+00:00",
-          "last_success": "2026-12-10T22:54:07+00:00",
+          "last_checked": "2026-12-11T15:14:50+00:00",
+          "last_success": "2026-12-11T15:14:50+00:00",
           "consecutive_failures": 0
         },
         {
@@ -1116,12 +1116,12 @@
           "http_status": 200,
           "stream_type": "hls",
           "resolution": "1280x720",
-          "bandwidth": 1729832,
+          "bandwidth": 1794583,
           "segment_checked": true,
-          "response_ms": 60,
+          "response_ms": 40,
           "first_seen": "2026-10-25T18:25:45+00:00",
-          "last_checked": "2026-12-10T22:54:07+00:00",
-          "last_success": "2026-12-10T22:54:07+00:00",
+          "last_checked": "2026-12-11T15:14:50+00:00",
+          "last_success": "2026-12-11T15:14:50+00:00",
           "consecutive_failures": 0
         },
         {
@@ -1141,10 +1141,10 @@
           "resolution": null,
           "bandwidth": null,
           "segment_checked": true,
-          "response_ms": 215,
+          "response_ms": 54,
           "first_seen": "2026-11-11T19:39:08+00:00",
-          "last_checked": "2026-12-10T22:54:07+00:00",
-          "last_success": "2026-12-10T22:54:07+00:00",
+          "last_checked": "2026-12-11T15:14:50+00:00",
+          "last_success": "2026-12-11T15:14:50+00:00",
           "consecutive_failures": 0
         }
       ]
@@ -1174,11 +1174,11 @@
           "resolution": null,
           "bandwidth": null,
           "segment_checked": false,
-          "response_ms": 160,
+          "response_ms": 408,
           "first_seen": "2026-11-19T07:30:39+00:00",
-          "last_checked": "2026-12-10T22:53:53+00:00",
+          "last_checked": "2026-12-11T15:14:32+00:00",
           "last_success": "2026-12-03T07:32:54+00:00",
-          "consecutive_failures": 12
+          "consecutive_failures": 13
         }
       ]
     },
@@ -1207,11 +1207,11 @@
           "resolution": null,
           "bandwidth": null,
           "segment_checked": false,
-          "response_ms": 154,
+          "response_ms": 541,
           "first_seen": "2026-10-25T17:52:30+00:00",
-          "last_checked": "2026-12-10T22:53:53+00:00",
+          "last_checked": "2026-12-11T15:14:33+00:00",
           "last_success": null,
-          "consecutive_failures": 103
+          "consecutive_failures": 104
         }
       ]
     },
@@ -1240,11 +1240,11 @@
           "resolution": null,
           "bandwidth": 2702000,
           "segment_checked": false,
-          "response_ms": 120,
+          "response_ms": 181,
           "first_seen": "2026-10-25T17:52:30+00:00",
-          "last_checked": "2026-12-10T22:53:53+00:00",
+          "last_checked": "2026-12-11T15:14:32+00:00",
           "last_success": "2026-11-15T18:54:20+00:00",
-          "consecutive_failures": 44
+          "consecutive_failures": 45
         }
       ]
     },
@@ -1271,12 +1271,12 @@
           "http_status": 200,
           "stream_type": "hls",
           "resolution": null,
-          "bandwidth": 2671000,
+          "bandwidth": 3525000,
           "segment_checked": true,
-          "response_ms": 1855,
+          "response_ms": 1545,
           "first_seen": "2026-11-19T07:30:39+00:00",
-          "last_checked": "2026-12-10T22:53:57+00:00",
-          "last_success": "2026-12-10T22:53:57+00:00",
+          "last_checked": "2026-12-11T15:14:35+00:00",
+          "last_success": "2026-12-11T15:14:35+00:00",
           "consecutive_failures": 0
         }
       ]
@@ -1306,12 +1306,12 @@
           "http_status": 200,
           "stream_type": "hls",
           "resolution": "1920x1080",
-          "bandwidth": 3580000,
+          "bandwidth": 3370000,
           "segment_checked": true,
-          "response_ms": 474,
+          "response_ms": 771,
           "first_seen": "2026-10-25T17:52:30+00:00",
-          "last_checked": "2026-12-10T22:53:54+00:00",
-          "last_success": "2026-12-10T22:53:54+00:00",
+          "last_checked": "2026-12-11T15:14:34+00:00",
+          "last_success": "2026-12-11T15:14:34+00:00",
           "consecutive_failures": 0
         },
         {
@@ -1332,10 +1332,10 @@
           "resolution": null,
           "bandwidth": null,
           "segment_checked": true,
-          "response_ms": 429,
+          "response_ms": 674,
           "first_seen": "2026-10-25T17:52:30+00:00",
-          "last_checked": "2026-12-10T22:53:54+00:00",
-          "last_success": "2026-12-10T22:53:54+00:00",
+          "last_checked": "2026-12-11T15:14:34+00:00",
+          "last_success": "2026-12-11T15:14:34+00:00",
           "consecutive_failures": 0
         }
       ]
@@ -1365,11 +1365,11 @@
           "resolution": null,
           "bandwidth": null,
           "segment_checked": false,
-          "response_ms": 91,
+          "response_ms": 231,
           "first_seen": "2026-10-25T17:52:30+00:00",
-          "last_checked": "2026-12-10T22:53:54+00:00",
+          "last_checked": "2026-12-11T15:14:33+00:00",
           "last_success": null,
-          "consecutive_failures": 103
+          "consecutive_failures": 104
         },
         {
           "url": "https://tv.cineramatvbo.com/hls/stream.m3u8",
@@ -1388,10 +1388,10 @@
           "resolution": "640x360",
           "bandwidth": 994400,
           "segment_checked": true,
-          "response_ms": 417,
+          "response_ms": 554,
           "first_seen": "2026-11-19T07:30:39+00:00",
-          "last_checked": "2026-12-10T22:53:54+00:00",
-          "last_success": "2026-12-10T22:53:54+00:00",
+          "last_checked": "2026-12-11T15:14:34+00:00",
+          "last_success": "2026-12-11T15:14:34+00:00",
           "consecutive_failures": 0
         }
       ]
@@ -1419,12 +1419,12 @@
           "http_status": 200,
           "stream_type": "hls",
           "resolution": "1920x1080",
-          "bandwidth": 2420000,
+          "bandwidth": 2630000,
           "segment_checked": true,
-          "response_ms": 96,
+          "response_ms": 149,
           "first_seen": "2026-12-06T07:40:28+00:00",
-          "last_checked": "2026-12-10T22:53:54+00:00",
-          "last_success": "2026-12-10T22:53:54+00:00",
+          "last_checked": "2026-12-11T15:14:33+00:00",
+          "last_success": "2026-12-11T15:14:33+00:00",
           "consecutive_failures": 0
         }
       ]
@@ -1451,13 +1451,13 @@
           "error_kind": null,
           "http_status": 200,
           "stream_type": "hls",
-          "resolution": "512x288",
-          "bandwidth": 1090000,
+          "resolution": "1280x720",
+          "bandwidth": 1300000,
           "segment_checked": true,
-          "response_ms": 329,
+          "response_ms": 556,
           "first_seen": "2026-10-25T17:52:30+00:00",
-          "last_checked": "2026-12-10T22:53:55+00:00",
-          "last_success": "2026-12-10T22:53:55+00:00",
+          "last_checked": "2026-12-11T15:14:34+00:00",
+          "last_success": "2026-12-11T15:14:34+00:00",
           "consecutive_failures": 0
         },
         {
@@ -1477,10 +1477,10 @@
           "resolution": null,
           "bandwidth": null,
           "segment_checked": true,
-          "response_ms": 280,
+          "response_ms": 457,
           "first_seen": "2026-10-25T18:25:45+00:00",
-          "last_checked": "2026-12-10T22:53:55+00:00",
-          "last_success": "2026-12-10T22:53:55+00:00",
+          "last_checked": "2026-12-11T15:14:34+00:00",
+          "last_success": "2026-12-11T15:14:34+00:00",
           "consecutive_failures": 0
         },
         {
@@ -1501,10 +1501,10 @@
           "resolution": null,
           "bandwidth": null,
           "segment_checked": true,
-          "response_ms": 300,
+          "response_ms": 463,
           "first_seen": "2026-10-25T17:52:30+00:00",
-          "last_checked": "2026-12-10T22:53:55+00:00",
-          "last_success": "2026-12-10T22:53:55+00:00",
+          "last_checked": "2026-12-11T15:14:34+00:00",
+          "last_success": "2026-12-11T15:14:34+00:00",
           "consecutive_failures": 0
         }
       ]
@@ -1533,10 +1533,10 @@
           "resolution": null,
           "bandwidth": null,
           "segment_checked": true,
-          "response_ms": 829,
+          "response_ms": 646,
           "first_seen": "2026-10-25T18:25:45+00:00",
-          "last_checked": "2026-12-10T22:54:08+00:00",
-          "last_success": "2026-12-10T22:54:08+00:00",
+          "last_checked": "2026-12-11T15:14:51+00:00",
+          "last_success": "2026-12-11T15:14:51+00:00",
           "consecutive_failures": 0
         }
       ]
@@ -1566,11 +1566,11 @@
           "resolution": null,
           "bandwidth": null,
           "segment_checked": false,
-          "response_ms": 3,
+          "response_ms": 67,
           "first_seen": "2026-10-25T17:52:30+00:00",
-          "last_checked": "2026-12-10T22:53:54+00:00",
+          "last_checked": "2026-12-11T15:14:33+00:00",
           "last_success": null,
-          "consecutive_failures": 103
+          "consecutive_failures": 104
         },
         {
           "url": "http://190.181.61.93:8000/play/a005/index.m3u8",
@@ -1587,12 +1587,12 @@
           "http_status": 200,
           "stream_type": "hls",
           "resolution": null,
-          "bandwidth": 2409000,
+          "bandwidth": 2305000,
           "segment_checked": true,
-          "response_ms": 2279,
+          "response_ms": 2023,
           "first_seen": "2026-11-19T07:30:39+00:00",
-          "last_checked": "2026-12-10T22:53:58+00:00",
-          "last_success": "2026-12-10T22:53:58+00:00",
+          "last_checked": "2026-12-11T15:14:37+00:00",
+          "last_success": "2026-12-11T15:14:37+00:00",
           "consecutive_failures": 0
         },
         {
@@ -1611,12 +1611,12 @@
           "http_status": 200,
           "stream_type": "hls",
           "resolution": "854x480",
-          "bandwidth": 941050,
+          "bandwidth": 1094104,
           "segment_checked": true,
-          "response_ms": 424,
+          "response_ms": 305,
           "first_seen": "2026-10-25T18:25:45+00:00",
-          "last_checked": "2026-12-10T22:53:55+00:00",
-          "last_success": "2026-12-10T22:53:55+00:00",
+          "last_checked": "2026-12-11T15:14:34+00:00",
+          "last_success": "2026-12-11T15:14:34+00:00",
           "consecutive_failures": 0
         },
         {
@@ -1637,11 +1637,11 @@
           "resolution": null,
           "bandwidth": null,
           "segment_checked": false,
-          "response_ms": 392,
+          "response_ms": 152,
           "first_seen": "2026-10-25T17:52:30+00:00",
-          "last_checked": "2026-12-10T22:53:55+00:00",
+          "last_checked": "2026-12-11T15:14:34+00:00",
           "last_success": null,
-          "consecutive_failures": 103
+          "consecutive_failures": 104
         },
         {
           "url": "https://live.ctvbolivia.com/hls/ctv.m3u8",
@@ -1660,11 +1660,11 @@
           "resolution": null,
           "bandwidth": null,
           "segment_checked": false,
-          "response_ms": 367,
+          "response_ms": 282,
           "first_seen": "2026-10-25T17:52:30+00:00",
-          "last_checked": "2026-12-10T22:53:55+00:00",
+          "last_checked": "2026-12-11T15:14:34+00:00",
           "last_success": null,
-          "consecutive_failures": 103
+          "consecutive_failures": 104
         },
         {
           "url": "https://streaming.ctvbolivia.com/app/ctv/medialist_16850150997075983627_hls.m3u8",
@@ -1683,10 +1683,10 @@
           "resolution": null,
           "bandwidth": null,
           "segment_checked": true,
-          "response_ms": 379,
+          "response_ms": 39,
           "first_seen": "2026-11-11T19:39:08+00:00",
-          "last_checked": "2026-12-10T22:53:55+00:00",
-          "last_success": "2026-12-10T22:53:55+00:00",
+          "last_checked": "2026-12-11T15:14:34+00:00",
+          "last_success": "2026-12-11T15:14:34+00:00",
           "consecutive_failures": 0
         }
       ]
@@ -1716,11 +1716,11 @@
           "resolution": null,
           "bandwidth": null,
           "segment_checked": false,
-          "response_ms": 3,
+          "response_ms": 67,
           "first_seen": "2026-10-25T17:52:30+00:00",
-          "last_checked": "2026-12-10T22:53:55+00:00",
+          "last_checked": "2026-12-11T15:14:34+00:00",
           "last_success": null,
-          "consecutive_failures": 103
+          "consecutive_failures": 104
         },
         {
           "url": "http://190.181.61.93:8000/play/a00p/index.m3u8",
@@ -1737,12 +1737,12 @@
           "http_status": 200,
           "stream_type": "hls",
           "resolution": null,
-          "bandwidth": 1910000,
+          "bandwidth": 1987000,
           "segment_checked": true,
-          "response_ms": 1885,
+          "response_ms": 1702,
           "first_seen": "2026-11-19T07:30:39+00:00",
-          "last_checked": "2026-12-10T22:53:58+00:00",
-          "last_success": "2026-12-10T22:53:58+00:00",
+          "last_checked": "2026-12-11T15:14:37+00:00",
+          "last_success": "2026-12-11T15:14:37+00:00",
           "consecutive_failures": 0
         }
       ]
@@ -1772,11 +1772,11 @@
           "resolution": null,
           "bandwidth": null,
           "segment_checked": false,
-          "response_ms": 174,
+          "response_ms": 355,
           "first_seen": "2026-10-25T17:52:30+00:00",
-          "last_checked": "2026-12-10T22:53:55+00:00",
+          "last_checked": "2026-12-11T15:14:34+00:00",
           "last_success": "2026-12-10T03:11:43+00:00",
-          "consecutive_failures": 1
+          "consecutive_failures": 2
         }
       ]
     },
@@ -1803,12 +1803,12 @@
           "http_status": 200,
           "stream_type": "hls",
           "resolution": "1920x1080",
-          "bandwidth": 2520000,
+          "bandwidth": 2500000,
           "segment_checked": true,
-          "response_ms": 82,
+          "response_ms": 139,
           "first_seen": "2026-10-25T17:52:30+00:00",
-          "last_checked": "2026-12-10T22:53:55+00:00",
-          "last_success": "2026-12-10T22:53:55+00:00",
+          "last_checked": "2026-12-11T15:14:35+00:00",
+          "last_success": "2026-12-11T15:14:35+00:00",
           "consecutive_failures": 0
         }
       ]
@@ -1838,10 +1838,10 @@
           "resolution": null,
           "bandwidth": 1,
           "segment_checked": true,
-          "response_ms": 669,
+          "response_ms": 1192,
           "first_seen": "2026-12-06T07:40:28+00:00",
-          "last_checked": "2026-12-10T22:53:57+00:00",
-          "last_success": "2026-12-10T22:53:57+00:00",
+          "last_checked": "2026-12-11T15:14:37+00:00",
+          "last_success": "2026-12-11T15:14:37+00:00",
           "consecutive_failures": 0
         }
       ]
@@ -1869,12 +1869,12 @@
           "http_status": 200,
           "stream_type": "hls",
           "resolution": "1920x1080",
-          "bandwidth": 4800000,
+          "bandwidth": 4750000,
           "segment_checked": true,
-          "response_ms": 82,
+          "response_ms": 148,
           "first_seen": "2026-10-25T17:52:30+00:00",
-          "last_checked": "2026-12-10T22:53:55+00:00",
-          "last_success": "2026-12-10T22:53:55+00:00",
+          "last_checked": "2026-12-11T15:14:35+00:00",
+          "last_success": "2026-12-11T15:14:35+00:00",
           "consecutive_failures": 0
         },
         {
@@ -1894,10 +1894,10 @@
           "resolution": null,
           "bandwidth": null,
           "segment_checked": true,
-          "response_ms": 250,
+          "response_ms": 426,
           "first_seen": "2026-11-26T08:26:49+00:00",
-          "last_checked": "2026-12-10T22:53:55+00:00",
-          "last_success": "2026-12-10T22:53:55+00:00",
+          "last_checked": "2026-12-11T15:14:35+00:00",
+          "last_success": "2026-12-11T15:14:35+00:00",
           "consecutive_failures": 0
         }
       ]
@@ -1925,12 +1925,12 @@
           "http_status": 200,
           "stream_type": "hls",
           "resolution": null,
-          "bandwidth": 5777000,
+          "bandwidth": 5736000,
           "segment_checked": true,
-          "response_ms": 2089,
+          "response_ms": 1484,
           "first_seen": "2026-11-19T07:30:39+00:00",
-          "last_checked": "2026-12-10T22:53:59+00:00",
-          "last_success": "2026-12-10T22:53:59+00:00",
+          "last_checked": "2026-12-11T15:14:38+00:00",
+          "last_success": "2026-12-11T15:14:38+00:00",
           "consecutive_failures": 0
         }
       ]
@@ -1952,19 +1952,19 @@
           "user_agent": null,
           "referrer": null,
           "labels": [],
-          "status": "online",
-          "error": null,
-          "error_kind": null,
-          "http_status": 200,
+          "status": "offline",
+          "error": "HTTP 404",
+          "error_kind": "permanent",
+          "http_status": 404,
           "stream_type": "hls",
           "resolution": null,
           "bandwidth": 1664000,
-          "segment_checked": true,
-          "response_ms": 183,
+          "segment_checked": false,
+          "response_ms": 249,
           "first_seen": "2026-12-05T07:54:35+00:00",
-          "last_checked": "2026-12-10T22:53:56+00:00",
+          "last_checked": "2026-12-11T15:14:35+00:00",
           "last_success": "2026-12-10T22:53:56+00:00",
-          "consecutive_failures": 0
+          "consecutive_failures": 1
         }
       ]
     },
@@ -1993,11 +1993,11 @@
           "resolution": null,
           "bandwidth": null,
           "segment_checked": false,
-          "response_ms": 3,
+          "response_ms": 67,
           "first_seen": "2026-10-25T17:52:30+00:00",
-          "last_checked": "2026-12-10T22:53:55+00:00",
+          "last_checked": "2026-12-11T15:14:35+00:00",
           "last_success": null,
-          "consecutive_failures": 103
+          "consecutive_failures": 104
         },
         {
           "url": "https://tv2.bitstreaming.net:3235/multi_live/play_720.m3u8",
@@ -2017,10 +2017,10 @@
           "resolution": null,
           "bandwidth": 1,
           "segment_checked": true,
-          "response_ms": 63,
+          "response_ms": 327,
           "first_seen": "2026-10-25T17:52:30+00:00",
-          "last_checked": "2026-12-10T22:53:55+00:00",
-          "last_success": "2026-12-10T22:53:55+00:00",
+          "last_checked": "2026-12-11T15:14:35+00:00",
+          "last_success": "2026-12-11T15:14:35+00:00",
           "consecutive_failures": 0
         },
         {
@@ -2041,10 +2041,10 @@
           "resolution": null,
           "bandwidth": 1,
           "segment_checked": true,
-          "response_ms": 55,
+          "response_ms": 274,
           "first_seen": "2026-10-25T17:52:30+00:00",
-          "last_checked": "2026-12-10T22:53:55+00:00",
-          "last_success": "2026-12-10T22:53:55+00:00",
+          "last_checked": "2026-12-11T15:14:35+00:00",
+          "last_success": "2026-12-11T15:14:35+00:00",
           "consecutive_failures": 0
         }
       ]
@@ -2065,19 +2065,19 @@
           "user_agent": null,
           "referrer": null,
           "labels": [],
-          "status": "online",
-          "error": null,
-          "error_kind": null,
-          "http_status": 200,
+          "status": "offline",
+          "error": "HTTP 404",
+          "error_kind": "permanent",
+          "http_status": 404,
           "stream_type": "hls",
           "resolution": null,
           "bandwidth": null,
-          "segment_checked": true,
-          "response_ms": 83,
+          "segment_checked": false,
+          "response_ms": 139,
           "first_seen": "2026-11-24T09:58:41+00:00",
-          "last_checked": "2026-12-10T22:54:08+00:00",
+          "last_checked": "2026-12-11T15:14:51+00:00",
           "last_success": "2026-12-10T22:54:08+00:00",
-          "consecutive_failures": 0
+          "consecutive_failures": 1
         }
       ]
     },
@@ -2104,12 +2104,12 @@
           "http_status": 200,
           "stream_type": "hls",
           "resolution": "1920x1080",
-          "bandwidth": 2980000,
+          "bandwidth": 2780000,
           "segment_checked": true,
-          "response_ms": 31,
+          "response_ms": 145,
           "first_seen": "2026-10-25T17:52:30+00:00",
-          "last_checked": "2026-12-10T22:53:55+00:00",
-          "last_success": "2026-12-10T22:53:55+00:00",
+          "last_checked": "2026-12-11T15:14:35+00:00",
+          "last_success": "2026-12-11T15:14:35+00:00",
           "consecutive_failures": 0
         },
         {
@@ -2129,11 +2129,11 @@
           "resolution": null,
           "bandwidth": null,
           "segment_checked": false,
-          "response_ms": 1778,
+          "response_ms": 1974,
           "first_seen": "2026-10-25T17:52:30+00:00",
-          "last_checked": "2026-12-10T22:53:57+00:00",
+          "last_checked": "2026-12-11T15:14:37+00:00",
           "last_success": null,
-          "consecutive_failures": 103
+          "consecutive_failures": 104
         }
       ]
     },
@@ -2154,19 +2154,19 @@
           "user_agent": null,
           "referrer": null,
           "labels": [],
-          "status": "online",
-          "error": null,
-          "error_kind": null,
-          "http_status": 200,
+          "status": "offline",
+          "error": "HTTP 404",
+          "error_kind": "permanent",
+          "http_status": 404,
           "stream_type": "hls",
           "resolution": "1280x720",
           "bandwidth": 2850000,
-          "segment_checked": true,
-          "response_ms": 82,
+          "segment_checked": false,
+          "response_ms": 141,
           "first_seen": "2026-10-25T17:52:30+00:00",
-          "last_checked": "2026-12-10T22:53:55+00:00",
+          "last_checked": "2026-12-11T15:14:35+00:00",
           "last_success": "2026-12-10T22:53:55+00:00",
-          "consecutive_failures": 0
+          "consecutive_failures": 1
         }
       ]
     },
@@ -2186,19 +2186,19 @@
           "user_agent": null,
           "referrer": null,
           "labels": [],
-          "status": "online",
-          "error": null,
-          "error_kind": null,
-          "http_status": 200,
+          "status": "offline",
+          "error": "HTTP 404",
+          "error_kind": "permanent",
+          "http_status": 404,
           "stream_type": "hls",
           "resolution": "1280x720",
           "bandwidth": 3564254,
-          "segment_checked": true,
-          "response_ms": 61,
+          "segment_checked": false,
+          "response_ms": 234,
           "first_seen": "2026-10-25T17:52:30+00:00",
-          "last_checked": "2026-12-10T22:54:07+00:00",
+          "last_checked": "2026-12-11T15:14:50+00:00",
           "last_success": "2026-12-10T22:54:07+00:00",
-          "consecutive_failures": 0
+          "consecutive_failures": 1
         },
         {
           "url": "https://tv.bitstreaming.net:3348/live/gigavisionlive.m3u8",
@@ -2209,19 +2209,19 @@
           "user_agent": null,
           "referrer": null,
           "labels": [],
-          "status": "online",
-          "error": null,
-          "error_kind": null,
-          "http_status": 200,
+          "status": "offline",
+          "error": "HTTP 404",
+          "error_kind": "permanent",
+          "http_status": 404,
           "stream_type": "hls",
           "resolution": null,
           "bandwidth": 1,
-          "segment_checked": true,
-          "response_ms": 15,
+          "segment_checked": false,
+          "response_ms": 218,
           "first_seen": "2026-10-25T17:52:30+00:00",
-          "last_checked": "2026-12-10T22:54:07+00:00",
+          "last_checked": "2026-12-11T15:14:50+00:00",
           "last_success": "2026-12-10T22:54:07+00:00",
-          "consecutive_failures": 0
+          "consecutive_failures": 1
         }
       ]
     },
@@ -2248,12 +2248,12 @@
           "http_status": 200,
           "stream_type": "hls",
           "resolution": null,
-          "bandwidth": 3277000,
+          "bandwidth": 3327000,
           "segment_checked": true,
-          "response_ms": 3114,
+          "response_ms": 2271,
           "first_seen": "2026-11-19T07:30:39+00:00",
-          "last_checked": "2026-12-10T22:54:00+00:00",
-          "last_success": "2026-12-10T22:54:00+00:00",
+          "last_checked": "2026-12-11T15:14:39+00:00",
+          "last_success": "2026-12-11T15:14:39+00:00",
           "consecutive_failures": 0
         },
         {
@@ -2265,19 +2265,19 @@
           "user_agent": null,
           "referrer": null,
           "labels": [],
-          "status": "online",
-          "error": null,
-          "error_kind": null,
-          "http_status": 200,
+          "status": "offline",
+          "error": "HTTP 404",
+          "error_kind": "permanent",
+          "http_status": 404,
           "stream_type": "hls",
           "resolution": null,
           "bandwidth": 1,
-          "segment_checked": true,
-          "response_ms": 15,
+          "segment_checked": false,
+          "response_ms": 240,
           "first_seen": "2026-11-30T08:31:05+00:00",
-          "last_checked": "2026-12-10T22:53:55+00:00",
+          "last_checked": "2026-12-11T15:14:36+00:00",
           "last_success": "2026-12-10T22:53:55+00:00",
-          "consecutive_failures": 0
+          "consecutive_failures": 1
         },
         {
           "url": "https://tv2.bitstreaming.net:3576/live/gigavisionlplive.m3u8",
@@ -2288,19 +2288,19 @@
           "user_agent": null,
           "referrer": null,
           "labels": [],
-          "status": "online",
-          "error": null,
-          "error_kind": null,
-          "http_status": 200,
+          "status": "offline",
+          "error": "HTTP 404",
+          "error_kind": "permanent",
+          "http_status": 404,
           "stream_type": "hls",
           "resolution": null,
           "bandwidth": 1,
-          "segment_checked": true,
-          "response_ms": 12,
+          "segment_checked": false,
+          "response_ms": 213,
           "first_seen": "2026-10-25T17:52:30+00:00",
-          "last_checked": "2026-12-10T22:53:55+00:00",
+          "last_checked": "2026-12-11T15:14:36+00:00",
           "last_success": "2026-12-10T22:53:55+00:00",
-          "consecutive_failures": 0
+          "consecutive_failures": 1
         }
       ]
     },
@@ -2329,11 +2329,11 @@
           "resolution": null,
           "bandwidth": 3586000,
           "segment_checked": false,
-          "response_ms": 1321,
+          "response_ms": 428,
           "first_seen": "2026-10-25T17:52:30+00:00",
-          "last_checked": "2026-12-10T22:53:57+00:00",
+          "last_checked": "2026-12-11T15:14:36+00:00",
           "last_success": "2026-11-23T23:57:29+00:00",
-          "consecutive_failures": 28
+          "consecutive_failures": 29
         },
         {
           "url": "https://tv.bitstreaming.net:3348/live/gigavisionlive_720p.m3u8",
@@ -2344,19 +2344,19 @@
           "user_agent": null,
           "referrer": null,
           "labels": [],
-          "status": "online",
-          "error": null,
-          "error_kind": null,
-          "http_status": 200,
+          "status": "offline",
+          "error": "HTTP 404",
+          "error_kind": "permanent",
+          "http_status": 404,
           "stream_type": "hls",
           "resolution": null,
           "bandwidth": 1,
-          "segment_checked": true,
-          "response_ms": 48,
+          "segment_checked": false,
+          "response_ms": 257,
           "first_seen": "2026-11-30T08:31:05+00:00",
-          "last_checked": "2026-12-10T22:53:55+00:00",
+          "last_checked": "2026-12-11T15:14:36+00:00",
           "last_success": "2026-12-10T22:53:55+00:00",
-          "consecutive_failures": 0
+          "consecutive_failures": 1
         },
         {
           "url": "https://tv.bitstreaming.net:3348/live/gigavisionlive.m3u8",
@@ -2367,19 +2367,19 @@
           "user_agent": null,
           "referrer": null,
           "labels": [],
-          "status": "online",
-          "error": null,
-          "error_kind": null,
-          "http_status": 200,
+          "status": "offline",
+          "error": "HTTP 404",
+          "error_kind": "permanent",
+          "http_status": 404,
           "stream_type": "hls",
           "resolution": null,
           "bandwidth": 1,
-          "segment_checked": true,
-          "response_ms": 15,
+          "segment_checked": false,
+          "response_ms": 218,
           "first_seen": "2026-10-25T17:52:30+00:00",
-          "last_checked": "2026-12-10T22:53:55+00:00",
+          "last_checked": "2026-12-11T15:14:35+00:00",
           "last_success": "2026-12-10T22:53:55+00:00",
-          "consecutive_failures": 0
+          "consecutive_failures": 1
         }
       ]
     },
@@ -2407,10 +2407,10 @@
           "resolution": null,
           "bandwidth": null,
           "segment_checked": true,
-          "response_ms": 17,
+          "response_ms": 97,
           "first_seen": "2026-11-14T06:30:48+00:00",
-          "last_checked": "2026-12-10T22:54:08+00:00",
-          "last_success": "2026-12-10T22:54:08+00:00",
+          "last_checked": "2026-12-11T15:14:51+00:00",
+          "last_success": "2026-12-11T15:14:51+00:00",
           "consecutive_failures": 0
         },
         {
@@ -2432,9 +2432,9 @@
           "segment_checked": false,
           "response_ms": null,
           "first_seen": "2026-10-25T17:52:30+00:00",
-          "last_checked": "2026-12-10T22:54:08+00:00",
+          "last_checked": "2026-12-11T15:14:51+00:00",
           "last_success": "2026-11-08T06:08:26+00:00",
-          "consecutive_failures": 61
+          "consecutive_failures": 62
         },
         {
           "url": "https://183.giatvcdn.com/giatv/giatv-NEOGOGOPLAY/NEOGOGOPLAY/chunks.m3u8",
@@ -2453,10 +2453,10 @@
           "resolution": null,
           "bandwidth": null,
           "segment_checked": true,
-          "response_ms": 235,
+          "response_ms": 55,
           "first_seen": "2026-11-11T19:39:08+00:00",
-          "last_checked": "2026-12-10T22:54:08+00:00",
-          "last_success": "2026-12-10T22:54:08+00:00",
+          "last_checked": "2026-12-11T15:14:52+00:00",
+          "last_success": "2026-12-11T15:14:52+00:00",
           "consecutive_failures": 0
         }
       ]
@@ -2484,12 +2484,12 @@
           "http_status": 200,
           "stream_type": "hls",
           "resolution": "852x480",
-          "bandwidth": 1032565,
+          "bandwidth": 946627,
           "segment_checked": true,
-          "response_ms": 60,
+          "response_ms": 96,
           "first_seen": "2026-12-02T02:44:10+00:00",
-          "last_checked": "2026-12-10T22:53:56+00:00",
-          "last_success": "2026-12-10T22:53:56+00:00",
+          "last_checked": "2026-12-11T15:14:36+00:00",
+          "last_success": "2026-12-11T15:14:36+00:00",
           "consecutive_failures": 0
         },
         {
@@ -2507,12 +2507,12 @@
           "http_status": 200,
           "stream_type": "hls",
           "resolution": null,
-          "bandwidth": 599000,
+          "bandwidth": 634000,
           "segment_checked": true,
-          "response_ms": 2952,
+          "response_ms": 2161,
           "first_seen": "2026-11-19T07:30:39+00:00",
-          "last_checked": "2026-12-10T22:54:00+00:00",
-          "last_success": "2026-12-10T22:54:00+00:00",
+          "last_checked": "2026-12-11T15:14:39+00:00",
+          "last_success": "2026-12-11T15:14:39+00:00",
           "consecutive_failures": 0
         }
       ]
@@ -2534,19 +2534,19 @@
           "user_agent": null,
           "referrer": null,
           "labels": [],
-          "status": "offline",
-          "error": "HTTP 404",
-          "error_kind": "permanent",
-          "http_status": 404,
+          "status": "online",
+          "error": null,
+          "error_kind": null,
+          "http_status": 200,
           "stream_type": "hls",
           "resolution": null,
           "bandwidth": null,
-          "segment_checked": false,
-          "response_ms": 91,
+          "segment_checked": true,
+          "response_ms": 297,
           "first_seen": "2026-10-25T17:52:30+00:00",
-          "last_checked": "2026-12-10T22:53:56+00:00",
-          "last_success": "2026-12-10T03:11:45+00:00",
-          "consecutive_failures": 1
+          "last_checked": "2026-12-11T15:14:36+00:00",
+          "last_success": "2026-12-11T15:14:36+00:00",
+          "consecutive_failures": 0
         }
       ]
     },
@@ -2577,9 +2577,9 @@
           "segment_checked": false,
           "response_ms": null,
           "first_seen": "2026-10-25T17:52:30+00:00",
-          "last_checked": "2026-12-10T22:53:58+00:00",
+          "last_checked": "2026-12-11T15:14:37+00:00",
           "last_success": null,
-          "consecutive_failures": 103
+          "consecutive_failures": 104
         },
         {
           "url": "https://mist01.homestream.fun/hls/interactivotv/index.m3u8",
@@ -2600,9 +2600,9 @@
           "segment_checked": false,
           "response_ms": null,
           "first_seen": "2026-10-25T17:52:30+00:00",
-          "last_checked": "2026-12-10T22:53:58+00:00",
+          "last_checked": "2026-12-11T15:14:38+00:00",
           "last_success": null,
-          "consecutive_failures": 103
+          "consecutive_failures": 104
         },
         {
           "url": "https://mist89.homestreamiptv.com/hls/interactivotv/index.m3u8",
@@ -2619,12 +2619,12 @@
           "http_status": 200,
           "stream_type": "hls",
           "resolution": "1920x1080",
-          "bandwidth": 2288720,
+          "bandwidth": 2452936,
           "segment_checked": true,
-          "response_ms": 544,
+          "response_ms": 289,
           "first_seen": "2026-12-06T07:40:28+00:00",
-          "last_checked": "2026-12-10T22:53:57+00:00",
-          "last_success": "2026-12-10T22:53:57+00:00",
+          "last_checked": "2026-12-11T15:14:37+00:00",
+          "last_success": "2026-12-11T15:14:37+00:00",
           "consecutive_failures": 0
         },
         {
@@ -2642,12 +2642,12 @@
           "http_status": 200,
           "stream_type": "hls",
           "resolution": "1280x720",
-          "bandwidth": 1457016,
+          "bandwidth": 2514872,
           "segment_checked": true,
-          "response_ms": 490,
+          "response_ms": 250,
           "first_seen": "2026-12-06T07:40:28+00:00",
-          "last_checked": "2026-12-10T22:53:57+00:00",
-          "last_success": "2026-12-10T22:53:57+00:00",
+          "last_checked": "2026-12-11T15:14:38+00:00",
+          "last_success": "2026-12-11T15:14:38+00:00",
           "consecutive_failures": 0
         }
       ]
@@ -2677,11 +2677,11 @@
           "resolution": "854x480",
           "bandwidth": 1236990,
           "segment_checked": false,
-          "response_ms": 15,
+          "response_ms": 67,
           "first_seen": "2026-11-19T07:30:39+00:00",
-          "last_checked": "2026-12-10T22:53:57+00:00",
+          "last_checked": "2026-12-11T15:14:37+00:00",
           "last_success": "2026-12-08T02:07:55+00:00",
-          "consecutive_failures": 4
+          "consecutive_failures": 5
         }
       ]
     },
@@ -2708,12 +2708,12 @@
           "http_status": 200,
           "stream_type": "hls",
           "resolution": "1280x720",
-          "bandwidth": 1330000,
+          "bandwidth": 1160000,
           "segment_checked": true,
-          "response_ms": 96,
+          "response_ms": 149,
           "first_seen": "2026-12-06T07:40:28+00:00",
-          "last_checked": "2026-12-10T22:53:57+00:00",
-          "last_success": "2026-12-10T22:53:57+00:00",
+          "last_checked": "2026-12-11T15:14:37+00:00",
+          "last_success": "2026-12-11T15:14:37+00:00",
           "consecutive_failures": 0
         }
       ]
@@ -2743,11 +2743,11 @@
           "resolution": null,
           "bandwidth": null,
           "segment_checked": false,
-          "response_ms": 3,
+          "response_ms": 66,
           "first_seen": "2026-10-25T17:52:30+00:00",
-          "last_checked": "2026-12-10T22:53:57+00:00",
+          "last_checked": "2026-12-11T15:14:37+00:00",
           "last_success": null,
-          "consecutive_failures": 103
+          "consecutive_failures": 104
         },
         {
           "url": "http://190.181.61.93:8000/play/a009/index.m3u8",
@@ -2764,12 +2764,12 @@
           "http_status": 200,
           "stream_type": "hls",
           "resolution": null,
-          "bandwidth": 1313000,
+          "bandwidth": 1284000,
           "segment_checked": true,
-          "response_ms": 2356,
+          "response_ms": 1008,
           "first_seen": "2026-11-19T07:30:39+00:00",
-          "last_checked": "2026-12-10T22:54:01+00:00",
-          "last_success": "2026-12-10T22:54:01+00:00",
+          "last_checked": "2026-12-11T15:14:40+00:00",
+          "last_success": "2026-12-11T15:14:40+00:00",
           "consecutive_failures": 0
         },
         {
@@ -2783,19 +2783,19 @@
           "user_agent": null,
           "referrer": null,
           "labels": [],
-          "status": "online",
-          "error": null,
-          "error_kind": null,
-          "http_status": 200,
+          "status": "offline",
+          "error": "HTTP 404",
+          "error_kind": "permanent",
+          "http_status": 404,
           "stream_type": "hls",
           "resolution": null,
           "bandwidth": null,
-          "segment_checked": true,
-          "response_ms": 50,
+          "segment_checked": false,
+          "response_ms": 269,
           "first_seen": "2026-10-25T17:52:30+00:00",
-          "last_checked": "2026-12-10T22:53:57+00:00",
+          "last_checked": "2026-12-11T15:14:37+00:00",
           "last_success": "2026-12-10T22:53:57+00:00",
-          "consecutive_failures": 0
+          "consecutive_failures": 1
         }
       ]
     },
@@ -2823,11 +2823,11 @@
           "resolution": null,
           "bandwidth": null,
           "segment_checked": false,
-          "response_ms": 3,
+          "response_ms": 67,
           "first_seen": "2026-10-25T17:52:30+00:00",
-          "last_checked": "2026-12-10T22:54:07+00:00",
+          "last_checked": "2026-12-11T15:14:50+00:00",
           "last_success": null,
-          "consecutive_failures": 103
+          "consecutive_failures": 104
         },
         {
           "url": "https://www.redpat.tv:8000/play/12/index.m3u8",
@@ -2846,11 +2846,11 @@
           "resolution": null,
           "bandwidth": 722000,
           "segment_checked": false,
-          "response_ms": 1076,
+          "response_ms": 1164,
           "first_seen": "2026-10-25T18:25:45+00:00",
-          "last_checked": "2026-12-10T22:54:07+00:00",
+          "last_checked": "2026-12-11T15:14:50+00:00",
           "last_success": "2026-12-03T07:33:04+00:00",
-          "consecutive_failures": 12
+          "consecutive_failures": 13
         }
       ]
     },
@@ -2879,11 +2879,11 @@
           "resolution": null,
           "bandwidth": null,
           "segment_checked": false,
-          "response_ms": 314,
+          "response_ms": 429,
           "first_seen": "2026-10-25T17:52:30+00:00",
-          "last_checked": "2026-12-10T22:53:57+00:00",
+          "last_checked": "2026-12-11T15:14:38+00:00",
           "last_success": null,
-          "consecutive_failures": 103
+          "consecutive_failures": 104
         },
         {
           "url": "http://186.33.57.100:8000/play/a1vm/index.m3u8",
@@ -2894,19 +2894,19 @@
           "user_agent": null,
           "referrer": null,
           "labels": [],
-          "status": "online",
-          "error": null,
-          "error_kind": null,
-          "http_status": 200,
+          "status": "offline",
+          "error": "HTTP 404",
+          "error_kind": "permanent",
+          "http_status": 404,
           "stream_type": "hls",
           "resolution": null,
           "bandwidth": 2688000,
-          "segment_checked": true,
-          "response_ms": 177,
+          "segment_checked": false,
+          "response_ms": 248,
           "first_seen": "2026-12-05T07:54:35+00:00",
-          "last_checked": "2026-12-10T22:53:58+00:00",
+          "last_checked": "2026-12-11T15:14:38+00:00",
           "last_success": "2026-12-10T22:53:58+00:00",
-          "consecutive_failures": 0
+          "consecutive_failures": 1
         },
         {
           "url": "https://www.redpat.tv:8000/play/12/index.m3u8",
@@ -2925,11 +2925,11 @@
           "resolution": null,
           "bandwidth": 722000,
           "segment_checked": false,
-          "response_ms": 1076,
+          "response_ms": 1164,
           "first_seen": "2026-11-24T09:58:41+00:00",
-          "last_checked": "2026-12-10T22:53:58+00:00",
+          "last_checked": "2026-12-11T15:14:39+00:00",
           "last_success": "2026-12-03T07:32:58+00:00",
-          "consecutive_failures": 12
+          "consecutive_failures": 13
         }
       ]
     },
@@ -2950,19 +2950,19 @@
           "user_agent": null,
           "referrer": null,
           "labels": [],
-          "status": "offline",
-          "error": "HTTP 404",
-          "error_kind": "permanent",
-          "http_status": 404,
+          "status": "online",
+          "error": null,
+          "error_kind": null,
+          "http_status": 200,
           "stream_type": "hls",
           "resolution": "1280x720",
-          "bandwidth": 2222145,
-          "segment_checked": false,
-          "response_ms": 19,
+          "bandwidth": 2216535,
+          "segment_checked": true,
+          "response_ms": 97,
           "first_seen": "2026-11-19T07:30:39+00:00",
-          "last_checked": "2026-12-10T22:53:57+00:00",
-          "last_success": "2026-12-10T03:11:46+00:00",
-          "consecutive_failures": 1
+          "last_checked": "2026-12-11T15:14:38+00:00",
+          "last_success": "2026-12-11T15:14:38+00:00",
+          "consecutive_failures": 0
         }
       ]
     },
@@ -2989,12 +2989,12 @@
           "http_status": 200,
           "stream_type": "hls",
           "resolution": null,
-          "bandwidth": 1219000,
+          "bandwidth": 1346000,
           "segment_checked": true,
-          "response_ms": 2892,
+          "response_ms": 2041,
           "first_seen": "2026-11-19T07:30:39+00:00",
-          "last_checked": "2026-12-10T22:54:02+00:00",
-          "last_success": "2026-12-10T22:54:02+00:00",
+          "last_checked": "2026-12-11T15:14:41+00:00",
+          "last_success": "2026-12-11T15:14:41+00:00",
           "consecutive_failures": 0
         }
       ]
@@ -3023,10 +3023,10 @@
           "resolution": null,
           "bandwidth": null,
           "segment_checked": true,
-          "response_ms": 183,
+          "response_ms": 328,
           "first_seen": "2026-11-26T08:26:49+00:00",
-          "last_checked": "2026-12-10T22:54:08+00:00",
-          "last_success": "2026-12-10T22:54:08+00:00",
+          "last_checked": "2026-12-11T15:14:52+00:00",
+          "last_success": "2026-12-11T15:14:52+00:00",
           "consecutive_failures": 0
         }
       ]
@@ -3056,11 +3056,11 @@
           "resolution": null,
           "bandwidth": null,
           "segment_checked": false,
-          "response_ms": 3,
+          "response_ms": 67,
           "first_seen": "2026-10-25T17:52:30+00:00",
-          "last_checked": "2026-12-10T22:53:57+00:00",
+          "last_checked": "2026-12-11T15:14:38+00:00",
           "last_success": null,
-          "consecutive_failures": 103
+          "consecutive_failures": 104
         },
         {
           "url": "https://s3.tvdatta.com:3846/live/poderdedioslive.m3u8",
@@ -3079,10 +3079,10 @@
           "resolution": null,
           "bandwidth": null,
           "segment_checked": true,
-          "response_ms": 183,
+          "response_ms": 328,
           "first_seen": "2026-10-25T17:52:30+00:00",
-          "last_checked": "2026-12-10T22:53:58+00:00",
-          "last_success": "2026-12-10T22:53:58+00:00",
+          "last_checked": "2026-12-11T15:14:38+00:00",
+          "last_success": "2026-12-11T15:14:38+00:00",
           "consecutive_failures": 0
         },
         {
@@ -3100,12 +3100,12 @@
           "http_status": 200,
           "stream_type": "hls",
           "resolution": null,
-          "bandwidth": 1563000,
+          "bandwidth": 1536000,
           "segment_checked": true,
-          "response_ms": 182,
+          "response_ms": 253,
           "first_seen": "2026-12-07T08:21:54+00:00",
-          "last_checked": "2026-12-10T22:53:58+00:00",
-          "last_success": "2026-12-10T22:53:58+00:00",
+          "last_checked": "2026-12-11T15:14:39+00:00",
+          "last_success": "2026-12-11T15:14:39+00:00",
           "consecutive_failures": 0
         }
       ]
@@ -3137,9 +3137,9 @@
           "segment_checked": false,
           "response_ms": null,
           "first_seen": "2026-10-25T17:52:30+00:00",
-          "last_checked": "2026-12-10T22:53:58+00:00",
+          "last_checked": "2026-12-11T15:14:38+00:00",
           "last_success": "2026-11-08T13:30:18+00:00",
-          "consecutive_failures": 60
+          "consecutive_failures": 61
         },
         {
           "url": "https://tv3.bitstreaming.net/hls/ptv-bolivia.m3u8",
@@ -3156,12 +3156,12 @@
           "http_status": 200,
           "stream_type": "hls",
           "resolution": "1280x720",
-          "bandwidth": 2020000,
+          "bandwidth": 2060000,
           "segment_checked": true,
-          "response_ms": 61,
+          "response_ms": 282,
           "first_seen": "2026-11-19T07:30:39+00:00",
-          "last_checked": "2026-12-10T22:53:58+00:00",
-          "last_success": "2026-12-10T22:53:58+00:00",
+          "last_checked": "2026-12-11T15:14:38+00:00",
+          "last_success": "2026-12-11T15:14:38+00:00",
           "consecutive_failures": 0
         },
         {
@@ -3181,10 +3181,10 @@
           "resolution": null,
           "bandwidth": 1,
           "segment_checked": true,
-          "response_ms": 15,
+          "response_ms": 263,
           "first_seen": "2026-12-04T07:58:43+00:00",
-          "last_checked": "2026-12-10T22:53:58+00:00",
-          "last_success": "2026-12-10T22:53:58+00:00",
+          "last_checked": "2026-12-11T15:14:38+00:00",
+          "last_success": "2026-12-11T15:14:38+00:00",
           "consecutive_failures": 0
         },
         {
@@ -3206,9 +3206,9 @@
           "segment_checked": false,
           "response_ms": null,
           "first_seen": "2026-10-25T17:52:30+00:00",
-          "last_checked": "2026-12-10T22:53:58+00:00",
+          "last_checked": "2026-12-11T15:14:38+00:00",
           "last_success": "2026-11-08T13:30:18+00:00",
-          "consecutive_failures": 60
+          "consecutive_failures": 61
         }
       ]
     },
@@ -3229,19 +3229,19 @@
           "user_agent": null,
           "referrer": null,
           "labels": [],
-          "status": "offline",
-          "error": "HTTP 404",
-          "error_kind": "permanent",
-          "http_status": 404,
+          "status": "online",
+          "error": null,
+          "error_kind": null,
+          "http_status": 200,
           "stream_type": "hls",
           "resolution": "1280x720",
-          "bandwidth": 4109319,
-          "segment_checked": false,
-          "response_ms": 18,
+          "bandwidth": 2853053,
+          "segment_checked": true,
+          "response_ms": 102,
           "first_seen": "2026-11-19T07:30:39+00:00",
-          "last_checked": "2026-12-10T22:53:58+00:00",
-          "last_success": "2026-12-08T18:36:26+00:00",
-          "consecutive_failures": 3
+          "last_checked": "2026-12-11T15:14:38+00:00",
+          "last_success": "2026-12-11T15:14:38+00:00",
+          "consecutive_failures": 0
         }
       ]
     },
@@ -3268,12 +3268,12 @@
           "http_status": 200,
           "stream_type": "hls",
           "resolution": "1280x720",
-          "bandwidth": 2401512,
+          "bandwidth": 2278560,
           "segment_checked": true,
-          "response_ms": 70,
+          "response_ms": 346,
           "first_seen": "2026-10-25T17:52:30+00:00",
-          "last_checked": "2026-12-10T22:53:58+00:00",
-          "last_success": "2026-12-10T22:53:58+00:00",
+          "last_checked": "2026-12-11T15:14:39+00:00",
+          "last_success": "2026-12-11T15:14:39+00:00",
           "consecutive_failures": 0
         }
       ]
@@ -3295,19 +3295,19 @@
           "user_agent": null,
           "referrer": null,
           "labels": [],
-          "status": "online",
-          "error": null,
-          "error_kind": null,
-          "http_status": 200,
+          "status": "offline",
+          "error": "HTTP 404",
+          "error_kind": "permanent",
+          "http_status": 404,
           "stream_type": "hls",
           "resolution": "852x480",
           "bandwidth": 938496,
-          "segment_checked": true,
-          "response_ms": 15,
+          "segment_checked": false,
+          "response_ms": 67,
           "first_seen": "2026-10-25T17:52:30+00:00",
-          "last_checked": "2026-12-10T22:53:58+00:00",
+          "last_checked": "2026-12-11T15:14:38+00:00",
           "last_success": "2026-12-10T22:53:58+00:00",
-          "consecutive_failures": 0
+          "consecutive_failures": 1
         }
       ]
     },
@@ -3336,10 +3336,10 @@
           "resolution": null,
           "bandwidth": 140800,
           "segment_checked": true,
-          "response_ms": 28,
+          "response_ms": 323,
           "first_seen": "2026-10-25T17:52:30+00:00",
-          "last_checked": "2026-12-10T22:53:58+00:00",
-          "last_success": "2026-12-10T22:53:58+00:00",
+          "last_checked": "2026-12-11T15:14:39+00:00",
+          "last_success": "2026-12-11T15:14:39+00:00",
           "consecutive_failures": 0
         }
       ]
@@ -3367,12 +3367,12 @@
           "http_status": 200,
           "stream_type": "hls",
           "resolution": "854x480",
-          "bandwidth": 1297391,
+          "bandwidth": 1242673,
           "segment_checked": true,
-          "response_ms": 77,
+          "response_ms": 342,
           "first_seen": "2026-10-25T17:52:30+00:00",
-          "last_checked": "2026-12-10T22:53:58+00:00",
-          "last_success": "2026-12-10T22:53:58+00:00",
+          "last_checked": "2026-12-11T15:14:39+00:00",
+          "last_success": "2026-12-11T15:14:39+00:00",
           "consecutive_failures": 0
         }
       ]
@@ -3400,12 +3400,12 @@
           "http_status": 200,
           "stream_type": "hls",
           "resolution": "1092x614",
-          "bandwidth": 6333640,
+          "bandwidth": 6344889,
           "segment_checked": true,
-          "response_ms": 60,
+          "response_ms": 97,
           "first_seen": "2026-11-19T07:30:39+00:00",
-          "last_checked": "2026-12-10T22:53:58+00:00",
-          "last_success": "2026-12-10T22:53:58+00:00",
+          "last_checked": "2026-12-11T15:14:39+00:00",
+          "last_success": "2026-12-11T15:14:39+00:00",
           "consecutive_failures": 0
         }
       ]
@@ -3433,12 +3433,12 @@
           "http_status": 200,
           "stream_type": "hls",
           "resolution": "1280x720",
-          "bandwidth": 1130000,
+          "bandwidth": 1240000,
           "segment_checked": true,
-          "response_ms": 95,
+          "response_ms": 152,
           "first_seen": "2026-10-25T17:52:30+00:00",
-          "last_checked": "2026-12-10T22:53:58+00:00",
-          "last_success": "2026-12-10T22:53:58+00:00",
+          "last_checked": "2026-12-11T15:14:39+00:00",
+          "last_success": "2026-12-11T15:14:39+00:00",
           "consecutive_failures": 0
         }
       ]
@@ -3466,12 +3466,12 @@
           "http_status": 200,
           "stream_type": "hls",
           "resolution": null,
-          "bandwidth": 1235000,
+          "bandwidth": 1154000,
           "segment_checked": true,
-          "response_ms": 178,
+          "response_ms": 251,
           "first_seen": "2026-12-05T07:54:35+00:00",
-          "last_checked": "2026-12-10T22:53:59+00:00",
-          "last_success": "2026-12-10T22:53:59+00:00",
+          "last_checked": "2026-12-11T15:14:40+00:00",
+          "last_success": "2026-12-11T15:14:40+00:00",
           "consecutive_failures": 0
         },
         {
@@ -3491,12 +3491,12 @@
           "http_status": 200,
           "stream_type": "hls",
           "resolution": "640x360",
-          "bandwidth": 529780,
+          "bandwidth": 557426,
           "segment_checked": true,
-          "response_ms": 876,
+          "response_ms": 1106,
           "first_seen": "2026-10-25T17:52:30+00:00",
-          "last_checked": "2026-12-10T22:54:00+00:00",
-          "last_success": "2026-12-10T22:54:00+00:00",
+          "last_checked": "2026-12-11T15:14:41+00:00",
+          "last_success": "2026-12-11T15:14:41+00:00",
           "consecutive_failures": 0
         },
         {
@@ -3516,10 +3516,10 @@
           "resolution": null,
           "bandwidth": null,
           "segment_checked": true,
-          "response_ms": 706,
+          "response_ms": 1047,
           "first_seen": "2026-11-14T06:30:48+00:00",
-          "last_checked": "2026-12-10T22:54:00+00:00",
-          "last_success": "2026-12-10T22:54:00+00:00",
+          "last_checked": "2026-12-11T15:14:41+00:00",
+          "last_success": "2026-12-11T15:14:41+00:00",
           "consecutive_failures": 0
         },
         {
@@ -3539,10 +3539,10 @@
           "resolution": null,
           "bandwidth": null,
           "segment_checked": true,
-          "response_ms": 582,
+          "response_ms": 606,
           "first_seen": "2026-10-25T17:52:30+00:00",
-          "last_checked": "2026-12-10T22:54:00+00:00",
-          "last_success": "2026-12-10T22:54:00+00:00",
+          "last_checked": "2026-12-11T15:14:41+00:00",
+          "last_success": "2026-12-11T15:14:41+00:00",
           "consecutive_failures": 0
         }
       ]
@@ -3570,12 +3570,12 @@
           "http_status": 200,
           "stream_type": "hls",
           "resolution": "1920x1080",
-          "bandwidth": 2720000,
+          "bandwidth": 3040000,
           "segment_checked": true,
-          "response_ms": 96,
+          "response_ms": 150,
           "first_seen": "2026-10-25T17:52:30+00:00",
-          "last_checked": "2026-12-10T22:53:58+00:00",
-          "last_success": "2026-12-10T22:53:58+00:00",
+          "last_checked": "2026-12-11T15:14:39+00:00",
+          "last_success": "2026-12-11T15:14:39+00:00",
           "consecutive_failures": 0
         }
       ]
@@ -3607,9 +3607,9 @@
           "segment_checked": false,
           "response_ms": null,
           "first_seen": "2026-10-25T17:52:30+00:00",
-          "last_checked": "2026-12-10T22:53:58+00:00",
+          "last_checked": "2026-12-11T15:14:39+00:00",
           "last_success": null,
-          "consecutive_failures": 103
+          "consecutive_failures": 104
         },
         {
           "url": "https://ares.disfrutaenlared.com:1936/redcctv/redcctv/playlist.m3u8",
@@ -3626,12 +3626,12 @@
           "http_status": 200,
           "stream_type": "hls",
           "resolution": "854x480",
-          "bandwidth": 2241124,
+          "bandwidth": 2222755,
           "segment_checked": true,
-          "response_ms": 15,
+          "response_ms": 67,
           "first_seen": "2026-10-25T17:52:30+00:00",
-          "last_checked": "2026-12-10T22:53:58+00:00",
-          "last_success": "2026-12-10T22:53:58+00:00",
+          "last_checked": "2026-12-11T15:14:39+00:00",
+          "last_success": "2026-12-11T15:14:39+00:00",
           "consecutive_failures": 0
         },
         {
@@ -3652,10 +3652,10 @@
           "resolution": null,
           "bandwidth": null,
           "segment_checked": true,
-          "response_ms": 15,
+          "response_ms": 341,
           "first_seen": "2026-10-25T17:52:30+00:00",
-          "last_checked": "2026-12-10T22:53:58+00:00",
-          "last_success": "2026-12-10T22:53:58+00:00",
+          "last_checked": "2026-12-11T15:14:39+00:00",
+          "last_success": "2026-12-11T15:14:39+00:00",
           "consecutive_failures": 0
         }
       ]
@@ -3685,11 +3685,11 @@
           "resolution": null,
           "bandwidth": null,
           "segment_checked": false,
-          "response_ms": 3,
+          "response_ms": 68,
           "first_seen": "2026-10-25T17:52:30+00:00",
-          "last_checked": "2026-12-10T22:53:58+00:00",
+          "last_checked": "2026-12-11T15:14:39+00:00",
           "last_success": null,
-          "consecutive_failures": 103
+          "consecutive_failures": 104
         }
       ]
     },
@@ -3718,11 +3718,11 @@
           "resolution": "1280x720",
           "bandwidth": 1874112,
           "segment_checked": false,
-          "response_ms": 9,
+          "response_ms": 74,
           "first_seen": "2026-10-25T17:52:30+00:00",
-          "last_checked": "2026-12-10T22:53:58+00:00",
+          "last_checked": "2026-12-11T15:14:39+00:00",
           "last_success": "2026-11-11T06:31:34+00:00",
-          "consecutive_failures": 54
+          "consecutive_failures": 55
         }
       ]
     },
@@ -3750,11 +3750,11 @@
           "resolution": null,
           "bandwidth": null,
           "segment_checked": false,
-          "response_ms": 10,
+          "response_ms": 74,
           "first_seen": "2026-10-25T17:52:30+00:00",
-          "last_checked": "2026-12-10T22:54:08+00:00",
+          "last_checked": "2026-12-11T15:14:52+00:00",
           "last_success": "2026-11-11T06:31:38+00:00",
-          "consecutive_failures": 54
+          "consecutive_failures": 55
         }
       ]
     },
@@ -3775,19 +3775,19 @@
           "user_agent": null,
           "referrer": null,
           "labels": [],
-          "status": "online",
-          "error": null,
-          "error_kind": null,
-          "http_status": 200,
+          "status": "offline",
+          "error": "HTTP 404",
+          "error_kind": "permanent",
+          "http_status": 404,
           "stream_type": "hls",
           "resolution": "1280x720",
           "bandwidth": 2500000,
-          "segment_checked": true,
-          "response_ms": 88,
+          "segment_checked": false,
+          "response_ms": 149,
           "first_seen": "2026-10-25T17:52:30+00:00",
-          "last_checked": "2026-12-10T22:53:58+00:00",
+          "last_checked": "2026-12-11T15:14:39+00:00",
           "last_success": "2026-12-10T22:53:58+00:00",
-          "consecutive_failures": 0
+          "consecutive_failures": 1
         },
         {
           "url": "https://master.tucableip.com/redtvshop/tracks-v1a1/mono.ts.m3u8",
@@ -3798,19 +3798,19 @@
           "user_agent": null,
           "referrer": null,
           "labels": [],
-          "status": "online",
-          "error": null,
-          "error_kind": null,
-          "http_status": 200,
+          "status": "offline",
+          "error": "HTTP 404",
+          "error_kind": "permanent",
+          "http_status": 404,
           "stream_type": "hls",
           "resolution": null,
           "bandwidth": null,
-          "segment_checked": true,
-          "response_ms": 82,
+          "segment_checked": false,
+          "response_ms": 138,
           "first_seen": "2026-11-14T18:10:06+00:00",
-          "last_checked": "2026-12-10T22:53:58+00:00",
+          "last_checked": "2026-12-11T15:14:39+00:00",
           "last_success": "2026-12-10T22:53:58+00:00",
-          "consecutive_failures": 0
+          "consecutive_failures": 1
         }
       ]
     },
@@ -3840,9 +3840,9 @@
           "segment_checked": false,
           "response_ms": null,
           "first_seen": "2026-10-25T17:52:30+00:00",
-          "last_checked": "2026-12-10T22:54:40+00:00",
+          "last_checked": "2026-12-11T15:15:22+00:00",
           "last_success": null,
-          "consecutive_failures": 103
+          "consecutive_failures": 104
         },
         {
           "url": "https://tv.centaurychile.com/interactiva/streams/KIgB6QvZ0L8XaSLd3211668845221245.m3u8",
@@ -3861,10 +3861,10 @@
           "resolution": null,
           "bandwidth": null,
           "segment_checked": true,
-          "response_ms": 16,
+          "response_ms": 75,
           "first_seen": "2026-10-25T17:52:30+00:00",
-          "last_checked": "2026-12-10T22:54:07+00:00",
-          "last_success": "2026-12-10T22:54:07+00:00",
+          "last_checked": "2026-12-11T15:14:50+00:00",
+          "last_success": "2026-12-11T15:14:50+00:00",
           "consecutive_failures": 0
         }
       ]
@@ -3892,12 +3892,12 @@
           "http_status": 200,
           "stream_type": "hls",
           "resolution": null,
-          "bandwidth": 4572000,
+          "bandwidth": 4840000,
           "segment_checked": true,
-          "response_ms": 2779,
+          "response_ms": 892,
           "first_seen": "2026-10-25T17:52:30+00:00",
-          "last_checked": "2026-12-10T22:54:02+00:00",
-          "last_success": "2026-12-10T22:54:02+00:00",
+          "last_checked": "2026-12-11T15:14:42+00:00",
+          "last_success": "2026-12-11T15:14:42+00:00",
           "consecutive_failures": 0
         },
         {
@@ -3917,10 +3917,10 @@
           "resolution": null,
           "bandwidth": null,
           "segment_checked": true,
-          "response_ms": 16,
+          "response_ms": 75,
           "first_seen": "2026-11-26T21:38:23+00:00",
-          "last_checked": "2026-12-10T22:53:58+00:00",
-          "last_success": "2026-12-10T22:53:58+00:00",
+          "last_checked": "2026-12-11T15:14:39+00:00",
+          "last_success": "2026-12-11T15:14:39+00:00",
           "consecutive_failures": 0
         },
         {
@@ -3933,18 +3933,18 @@
           "referrer": null,
           "labels": [],
           "status": "offline",
-          "error": "HTTP 404",
+          "error": "HTTP 403",
           "error_kind": "permanent",
-          "http_status": 404,
+          "http_status": 403,
           "stream_type": null,
           "resolution": null,
           "bandwidth": null,
           "segment_checked": false,
-          "response_ms": 182,
+          "response_ms": 295,
           "first_seen": "2026-12-10T22:53:52+00:00",
-          "last_checked": "2026-12-10T22:53:59+00:00",
+          "last_checked": "2026-12-11T15:14:56+00:00",
           "last_success": null,
-          "consecutive_failures": 1
+          "consecutive_failures": 2
         },
         {
           "url": "http://redworld.pro:8880/cristina88382819@/EG6LMFNfTaGJ/464908",
@@ -3955,19 +3955,19 @@
           "user_agent": null,
           "referrer": null,
           "labels": [],
-          "status": "online",
-          "error": null,
-          "error_kind": null,
-          "http_status": 200,
+          "status": "offline",
+          "error": "HTTP 403",
+          "error_kind": "permanent",
+          "http_status": 403,
           "stream_type": "ts",
           "resolution": null,
           "bandwidth": null,
-          "segment_checked": true,
-          "response_ms": 4558,
+          "segment_checked": false,
+          "response_ms": 303,
           "first_seen": "2026-12-07T08:21:54+00:00",
-          "last_checked": "2026-12-10T22:54:03+00:00",
+          "last_checked": "2026-12-11T15:15:04+00:00",
           "last_success": "2026-12-10T22:54:03+00:00",
-          "consecutive_failures": 0
+          "consecutive_failures": 1
         }
       ]
     },
@@ -3994,12 +3994,12 @@
           "http_status": 200,
           "stream_type": "hls",
           "resolution": null,
-          "bandwidth": 4593000,
+          "bandwidth": 4612000,
           "segment_checked": true,
-          "response_ms": 2164,
+          "response_ms": 831,
           "first_seen": "2026-10-25T17:52:30+00:00",
-          "last_checked": "2026-12-10T22:54:02+00:00",
-          "last_success": "2026-12-10T22:54:02+00:00",
+          "last_checked": "2026-12-11T15:14:41+00:00",
+          "last_success": "2026-12-11T15:14:41+00:00",
           "consecutive_failures": 0
         },
         {
@@ -4021,9 +4021,9 @@
           "segment_checked": false,
           "response_ms": null,
           "first_seen": "2026-10-25T17:52:30+00:00",
-          "last_checked": "2026-12-10T22:54:31+00:00",
+          "last_checked": "2026-12-11T15:15:11+00:00",
           "last_success": "2026-11-27T08:41:09+00:00",
-          "consecutive_failures": 21
+          "consecutive_failures": 22
         },
         {
           "url": "http://186.33.57.100:8000/play/a2h3/index.m3u8",
@@ -4040,12 +4040,12 @@
           "http_status": 200,
           "stream_type": "hls",
           "resolution": null,
-          "bandwidth": 1368000,
+          "bandwidth": 1477000,
           "segment_checked": true,
-          "response_ms": 178,
+          "response_ms": 247,
           "first_seen": "2026-12-07T08:21:54+00:00",
-          "last_checked": "2026-12-10T22:53:59+00:00",
-          "last_success": "2026-12-10T22:53:59+00:00",
+          "last_checked": "2026-12-11T15:14:40+00:00",
+          "last_success": "2026-12-11T15:14:40+00:00",
           "consecutive_failures": 0
         }
       ]
@@ -4073,12 +4073,12 @@
           "http_status": 200,
           "stream_type": "hls",
           "resolution": null,
-          "bandwidth": 3008000,
+          "bandwidth": 2704000,
           "segment_checked": true,
-          "response_ms": 2897,
+          "response_ms": 1168,
           "first_seen": "2026-10-25T17:52:30+00:00",
-          "last_checked": "2026-12-10T22:54:03+00:00",
-          "last_success": "2026-12-10T22:54:03+00:00",
+          "last_checked": "2026-12-11T15:14:43+00:00",
+          "last_success": "2026-12-11T15:14:43+00:00",
           "consecutive_failures": 0
         },
         {
@@ -4100,10 +4100,10 @@
           "resolution": null,
           "bandwidth": null,
           "segment_checked": true,
-          "response_ms": 166,
+          "response_ms": 155,
           "first_seen": "2026-10-25T17:52:30+00:00",
-          "last_checked": "2026-12-10T22:54:00+00:00",
-          "last_success": "2026-12-10T22:54:00+00:00",
+          "last_checked": "2026-12-11T15:14:41+00:00",
+          "last_success": "2026-12-11T15:14:41+00:00",
           "consecutive_failures": 0
         },
         {
@@ -4123,10 +4123,10 @@
           "resolution": null,
           "bandwidth": null,
           "segment_checked": true,
-          "response_ms": 130,
+          "response_ms": 138,
           "first_seen": "2026-10-25T17:52:30+00:00",
-          "last_checked": "2026-12-10T22:54:00+00:00",
-          "last_success": "2026-12-10T22:54:00+00:00",
+          "last_checked": "2026-12-11T15:14:41+00:00",
+          "last_success": "2026-12-11T15:14:41+00:00",
           "consecutive_failures": 0
         },
         {
@@ -4146,10 +4146,10 @@
           "resolution": null,
           "bandwidth": null,
           "segment_checked": true,
-          "response_ms": 188,
+          "response_ms": 136,
           "first_seen": "2026-10-25T17:52:30+00:00",
-          "last_checked": "2026-12-10T22:54:00+00:00",
-          "last_success": "2026-12-10T22:54:00+00:00",
+          "last_checked": "2026-12-11T15:14:41+00:00",
+          "last_success": "2026-12-11T15:14:41+00:00",
           "consecutive_failures": 0
         },
         {
@@ -4161,19 +4161,19 @@
           "user_agent": null,
           "referrer": null,
           "labels": [],
-          "status": "online",
-          "error": null,
-          "error_kind": null,
-          "http_status": 200,
+          "status": "offline",
+          "error": "HTTP 404",
+          "error_kind": "permanent",
+          "http_status": 404,
           "stream_type": "hls",
           "resolution": null,
           "bandwidth": 2059000,
-          "segment_checked": true,
-          "response_ms": 179,
+          "segment_checked": false,
+          "response_ms": 248,
           "first_seen": "2026-12-05T07:54:35+00:00",
-          "last_checked": "2026-12-10T22:54:01+00:00",
+          "last_checked": "2026-12-11T15:14:41+00:00",
           "last_success": "2026-12-10T22:54:01+00:00",
-          "consecutive_failures": 0
+          "consecutive_failures": 1
         }
       ]
     },
@@ -4194,18 +4194,18 @@
           "referrer": null,
           "labels": [],
           "status": "offline",
-          "error": "HTTP 404",
+          "error": "HTTP 403",
           "error_kind": "permanent",
-          "http_status": 404,
+          "http_status": 403,
           "stream_type": null,
           "resolution": null,
           "bandwidth": null,
           "segment_checked": false,
-          "response_ms": 167,
+          "response_ms": 512,
           "first_seen": "2026-12-10T22:53:52+00:00",
-          "last_checked": "2026-12-10T22:54:07+00:00",
+          "last_checked": "2026-12-11T15:15:22+00:00",
           "last_success": null,
-          "consecutive_failures": 1
+          "consecutive_failures": 2
         },
         {
           "url": "http://redworld.pro:8880/cristina88382819@/EG6LMFNfTaGJ/464952",
@@ -4216,19 +4216,19 @@
           "user_agent": null,
           "referrer": null,
           "labels": [],
-          "status": "online",
-          "error": null,
-          "error_kind": null,
-          "http_status": 200,
+          "status": "offline",
+          "error": "HTTP 403",
+          "error_kind": "permanent",
+          "http_status": 403,
           "stream_type": "ts",
           "resolution": null,
           "bandwidth": null,
-          "segment_checked": true,
-          "response_ms": 4530,
+          "segment_checked": false,
+          "response_ms": 305,
           "first_seen": "2026-12-07T08:21:54+00:00",
-          "last_checked": "2026-12-10T22:54:12+00:00",
+          "last_checked": "2026-12-11T15:15:26+00:00",
           "last_success": "2026-12-10T22:54:12+00:00",
-          "consecutive_failures": 0
+          "consecutive_failures": 1
         }
       ]
     },
@@ -4255,12 +4255,12 @@
           "http_status": 200,
           "stream_type": "hls",
           "resolution": "640x360",
-          "bandwidth": 940699,
+          "bandwidth": 927817,
           "segment_checked": true,
-          "response_ms": 10,
+          "response_ms": 75,
           "first_seen": "2026-11-19T07:30:39+00:00",
-          "last_checked": "2026-12-10T22:54:00+00:00",
-          "last_success": "2026-12-10T22:54:00+00:00",
+          "last_checked": "2026-12-11T15:14:42+00:00",
+          "last_success": "2026-12-11T15:14:42+00:00",
           "consecutive_failures": 0
         }
       ]
@@ -4288,12 +4288,12 @@
           "http_status": 200,
           "stream_type": "hls",
           "resolution": "1280x720",
-          "bandwidth": 2200000,
+          "bandwidth": 1840000,
           "segment_checked": true,
-          "response_ms": 98,
+          "response_ms": 218,
           "first_seen": "2026-11-27T08:41:02+00:00",
-          "last_checked": "2026-12-10T22:54:00+00:00",
-          "last_success": "2026-12-10T22:54:00+00:00",
+          "last_checked": "2026-12-11T15:14:42+00:00",
+          "last_success": "2026-12-11T15:14:42+00:00",
           "consecutive_failures": 0
         },
         {
@@ -4311,12 +4311,12 @@
           "http_status": 200,
           "stream_type": "hls",
           "resolution": null,
-          "bandwidth": 1531000,
+          "bandwidth": 1266000,
           "segment_checked": true,
-          "response_ms": 2318,
+          "response_ms": 530,
           "first_seen": "2026-11-19T07:30:39+00:00",
-          "last_checked": "2026-12-10T22:54:04+00:00",
-          "last_success": "2026-12-10T22:54:04+00:00",
+          "last_checked": "2026-12-11T15:14:43+00:00",
+          "last_success": "2026-12-11T15:14:43+00:00",
           "consecutive_failures": 0
         }
       ]
@@ -4348,9 +4348,9 @@
           "segment_checked": false,
           "response_ms": null,
           "first_seen": "2026-10-25T17:52:30+00:00",
-          "last_checked": "2026-12-10T22:54:33+00:00",
+          "last_checked": "2026-12-11T15:15:13+00:00",
           "last_success": null,
-          "consecutive_failures": 103
+          "consecutive_failures": 104
         },
         {
           "url": "https://edge.enhdtv.com/soltv/index.m3u8",
@@ -4369,11 +4369,11 @@
           "resolution": "1920x1080",
           "bandwidth": 2600000,
           "segment_checked": false,
-          "response_ms": 96,
+          "response_ms": 148,
           "first_seen": "2026-11-26T08:26:49+00:00",
-          "last_checked": "2026-12-10T22:54:00+00:00",
+          "last_checked": "2026-12-11T15:14:42+00:00",
           "last_success": "2026-12-04T20:55:06+00:00",
-          "consecutive_failures": 10
+          "consecutive_failures": 11
         }
       ]
     },
@@ -4400,12 +4400,12 @@
           "http_status": 200,
           "stream_type": "hls",
           "resolution": "1664x936",
-          "bandwidth": 1748438,
+          "bandwidth": 1752120,
           "segment_checked": true,
-          "response_ms": 60,
+          "response_ms": 97,
           "first_seen": "2026-11-19T07:30:39+00:00",
-          "last_checked": "2026-12-10T22:54:00+00:00",
-          "last_success": "2026-12-10T22:54:00+00:00",
+          "last_checked": "2026-12-11T15:14:42+00:00",
+          "last_success": "2026-12-11T15:14:42+00:00",
           "consecutive_failures": 0
         },
         {
@@ -4425,11 +4425,11 @@
           "resolution": null,
           "bandwidth": null,
           "segment_checked": false,
-          "response_ms": 20,
+          "response_ms": 74,
           "first_seen": "2026-10-25T17:52:30+00:00",
-          "last_checked": "2026-12-10T22:54:00+00:00",
+          "last_checked": "2026-12-11T15:14:42+00:00",
           "last_success": "2026-12-06T20:36:55+00:00",
-          "consecutive_failures": 6
+          "consecutive_failures": 7
         }
       ]
     },
@@ -4450,19 +4450,19 @@
           "user_agent": null,
           "referrer": null,
           "labels": [],
-          "status": "offline",
-          "error": "HTTP 404",
-          "error_kind": "permanent",
-          "http_status": 404,
+          "status": "online",
+          "error": null,
+          "error_kind": null,
+          "http_status": 200,
           "stream_type": "hls",
           "resolution": "1280x720",
-          "bandwidth": 2646707,
-          "segment_checked": false,
-          "response_ms": 57,
+          "bandwidth": 3070303,
+          "segment_checked": true,
+          "response_ms": 288,
           "first_seen": "2026-11-19T07:30:39+00:00",
-          "last_checked": "2026-12-10T22:54:00+00:00",
-          "last_success": "2026-12-10T03:11:50+00:00",
-          "consecutive_failures": 1
+          "last_checked": "2026-12-11T15:14:42+00:00",
+          "last_success": "2026-12-11T15:14:42+00:00",
+          "consecutive_failures": 0
         },
         {
           "url": "https://lbgo.bozztv.com/ssh101/ssh101/ok2026/playlist.m3u8",
@@ -4483,9 +4483,9 @@
           "segment_checked": false,
           "response_ms": null,
           "first_seen": "2026-10-25T17:52:30+00:00",
-          "last_checked": "2026-12-10T22:54:02+00:00",
+          "last_checked": "2026-12-11T15:14:43+00:00",
           "last_success": "2026-11-07T21:55:04+00:00",
-          "consecutive_failures": 62
+          "consecutive_failures": 63
         }
       ]
     },
@@ -4516,10 +4516,10 @@
           "resolution": null,
           "bandwidth": null,
           "segment_checked": true,
-          "response_ms": 519,
+          "response_ms": 625,
           "first_seen": "2026-10-25T17:52:30+00:00",
-          "last_checked": "2026-12-10T22:54:01+00:00",
-          "last_success": "2026-12-10T22:54:01+00:00",
+          "last_checked": "2026-12-11T15:14:43+00:00",
+          "last_success": "2026-12-11T15:14:43+00:00",
           "consecutive_failures": 0
         },
         {
@@ -4541,9 +4541,9 @@
           "segment_checked": false,
           "response_ms": null,
           "first_seen": "2026-10-25T17:52:30+00:00",
-          "last_checked": "2026-12-10T22:54:02+00:00",
+          "last_checked": "2026-12-11T15:14:44+00:00",
           "last_success": null,
-          "consecutive_failures": 103
+          "consecutive_failures": 104
         }
       ]
     },
@@ -4570,12 +4570,12 @@
           "http_status": 200,
           "stream_type": "hls",
           "resolution": "1920x1080",
-          "bandwidth": 1797944,
+          "bandwidth": 1785741,
           "segment_checked": true,
-          "response_ms": 223,
+          "response_ms": 99,
           "first_seen": "2026-11-19T07:30:39+00:00",
-          "last_checked": "2026-12-10T22:54:01+00:00",
-          "last_success": "2026-12-10T22:54:01+00:00",
+          "last_checked": "2026-12-11T15:14:42+00:00",
+          "last_success": "2026-12-11T15:14:42+00:00",
           "consecutive_failures": 0
         },
         {
@@ -4597,9 +4597,9 @@
           "segment_checked": false,
           "response_ms": null,
           "first_seen": "2026-10-25T17:52:30+00:00",
-          "last_checked": "2026-12-10T22:54:03+00:00",
+          "last_checked": "2026-12-11T15:14:44+00:00",
           "last_success": "2026-11-07T21:55:04+00:00",
-          "consecutive_failures": 62
+          "consecutive_failures": 63
         }
       ]
     },
@@ -4626,12 +4626,12 @@
           "http_status": 200,
           "stream_type": "hls",
           "resolution": "1920x1080",
-          "bandwidth": 2140000,
+          "bandwidth": 2040000,
           "segment_checked": true,
-          "response_ms": 31,
+          "response_ms": 49,
           "first_seen": "2026-11-26T08:26:49+00:00",
-          "last_checked": "2026-12-10T22:54:02+00:00",
-          "last_success": "2026-12-10T22:54:02+00:00",
+          "last_checked": "2026-12-11T15:14:44+00:00",
+          "last_success": "2026-12-11T15:14:44+00:00",
           "consecutive_failures": 0
         },
         {
@@ -4651,11 +4651,11 @@
           "resolution": null,
           "bandwidth": null,
           "segment_checked": false,
-          "response_ms": 9,
+          "response_ms": 74,
           "first_seen": "2026-10-25T17:52:30+00:00",
-          "last_checked": "2026-12-10T22:54:02+00:00",
+          "last_checked": "2026-12-11T15:14:43+00:00",
           "last_success": "2026-11-11T06:31:36+00:00",
-          "consecutive_failures": 54
+          "consecutive_failures": 55
         }
       ]
     },
@@ -4676,19 +4676,19 @@
           "user_agent": null,
           "referrer": null,
           "labels": [],
-          "status": "online",
-          "error": null,
-          "error_kind": null,
-          "http_status": 200,
+          "status": "offline",
+          "error": "HTTP 404",
+          "error_kind": "permanent",
+          "http_status": 404,
           "stream_type": "hls",
           "resolution": null,
           "bandwidth": 6753000,
-          "segment_checked": true,
-          "response_ms": 177,
+          "segment_checked": false,
+          "response_ms": 245,
           "first_seen": "2026-12-05T07:54:35+00:00",
-          "last_checked": "2026-12-10T22:54:02+00:00",
+          "last_checked": "2026-12-11T15:14:43+00:00",
           "last_success": "2026-12-10T22:54:02+00:00",
-          "consecutive_failures": 0
+          "consecutive_failures": 1
         },
         {
           "url": "http://186.33.57.100:8000/play/a1vl/index.m3u8",
@@ -4699,19 +4699,19 @@
           "user_agent": null,
           "referrer": null,
           "labels": [],
-          "status": "online",
-          "error": null,
-          "error_kind": null,
-          "http_status": 200,
+          "status": "offline",
+          "error": "HTTP 404",
+          "error_kind": "permanent",
+          "http_status": 404,
           "stream_type": "hls",
           "resolution": null,
           "bandwidth": 6753000,
-          "segment_checked": true,
-          "response_ms": 175,
+          "segment_checked": false,
+          "response_ms": 256,
           "first_seen": "2026-12-05T07:54:35+00:00",
-          "last_checked": "2026-12-10T22:54:02+00:00",
+          "last_checked": "2026-12-11T15:14:43+00:00",
           "last_success": "2026-12-10T22:54:02+00:00",
-          "consecutive_failures": 0
+          "consecutive_failures": 1
         },
         {
           "url": "http://186.33.57.100:8000/play/a2dt/index.m3u8",
@@ -4722,19 +4722,19 @@
           "user_agent": null,
           "referrer": null,
           "labels": [],
-          "status": "online",
-          "error": null,
-          "error_kind": null,
-          "http_status": 200,
+          "status": "offline",
+          "error": "HTTP 404",
+          "error_kind": "permanent",
+          "http_status": 404,
           "stream_type": "hls",
           "resolution": null,
           "bandwidth": 2515000,
-          "segment_checked": true,
-          "response_ms": 176,
+          "segment_checked": false,
+          "response_ms": 247,
           "first_seen": "2026-12-05T07:54:35+00:00",
-          "last_checked": "2026-12-10T22:54:03+00:00",
+          "last_checked": "2026-12-11T15:14:43+00:00",
           "last_success": "2026-12-10T22:54:03+00:00",
-          "consecutive_failures": 0
+          "consecutive_failures": 1
         },
         {
           "url": "http://186.33.57.100:8000/play/a1az/index.m3u8",
@@ -4751,12 +4751,12 @@
           "http_status": 200,
           "stream_type": "hls",
           "resolution": null,
-          "bandwidth": 2642000,
+          "bandwidth": 2681000,
           "segment_checked": true,
-          "response_ms": 179,
+          "response_ms": 251,
           "first_seen": "2026-12-07T08:21:54+00:00",
-          "last_checked": "2026-12-10T22:54:03+00:00",
-          "last_success": "2026-12-10T22:54:03+00:00",
+          "last_checked": "2026-12-11T15:14:44+00:00",
+          "last_success": "2026-12-11T15:14:44+00:00",
           "consecutive_failures": 0
         }
       ]
@@ -4786,11 +4786,11 @@
           "resolution": null,
           "bandwidth": null,
           "segment_checked": false,
-          "response_ms": 107,
+          "response_ms": 148,
           "first_seen": "2026-10-25T17:52:30+00:00",
-          "last_checked": "2026-12-10T22:54:02+00:00",
+          "last_checked": "2026-12-11T15:14:44+00:00",
           "last_success": null,
-          "consecutive_failures": 103
+          "consecutive_failures": 104
         }
       ]
     },
@@ -4817,12 +4817,12 @@
           "http_status": 200,
           "stream_type": "hls",
           "resolution": "1920x1080",
-          "bandwidth": 1744166,
+          "bandwidth": 1740644,
           "segment_checked": true,
-          "response_ms": 21,
+          "response_ms": 99,
           "first_seen": "2026-11-19T07:30:39+00:00",
-          "last_checked": "2026-12-10T22:54:02+00:00",
-          "last_success": "2026-12-10T22:54:02+00:00",
+          "last_checked": "2026-12-11T15:14:44+00:00",
+          "last_success": "2026-12-11T15:14:44+00:00",
           "consecutive_failures": 0
         }
       ]
@@ -4852,11 +4852,11 @@
           "resolution": null,
           "bandwidth": null,
           "segment_checked": false,
-          "response_ms": 3,
+          "response_ms": 67,
           "first_seen": "2026-10-25T17:52:30+00:00",
-          "last_checked": "2026-12-10T22:54:02+00:00",
+          "last_checked": "2026-12-11T15:14:44+00:00",
           "last_success": null,
-          "consecutive_failures": 103
+          "consecutive_failures": 104
         }
       ]
     },
@@ -4885,10 +4885,10 @@
           "resolution": "1920x1080",
           "bandwidth": 2340800,
           "segment_checked": true,
-          "response_ms": 267,
+          "response_ms": 311,
           "first_seen": "2026-10-25T17:52:30+00:00",
-          "last_checked": "2026-12-10T22:54:03+00:00",
-          "last_success": "2026-12-10T22:54:03+00:00",
+          "last_checked": "2026-12-11T15:14:44+00:00",
+          "last_success": "2026-12-11T15:14:44+00:00",
           "consecutive_failures": 0
         },
         {
@@ -4906,12 +4906,12 @@
           "http_status": 200,
           "stream_type": "hls",
           "resolution": "1920x1080",
-          "bandwidth": 3040000,
+          "bandwidth": 3470000,
           "segment_checked": true,
-          "response_ms": 82,
+          "response_ms": 148,
           "first_seen": "2026-10-25T17:52:30+00:00",
-          "last_checked": "2026-12-10T22:54:03+00:00",
-          "last_success": "2026-12-10T22:54:03+00:00",
+          "last_checked": "2026-12-11T15:14:44+00:00",
+          "last_success": "2026-12-11T15:14:44+00:00",
           "consecutive_failures": 0
         },
         {
@@ -4932,10 +4932,10 @@
           "resolution": null,
           "bandwidth": null,
           "segment_checked": true,
-          "response_ms": 200,
+          "response_ms": 245,
           "first_seen": "2026-10-25T17:52:30+00:00",
-          "last_checked": "2026-12-10T22:54:03+00:00",
-          "last_success": "2026-12-10T22:54:03+00:00",
+          "last_checked": "2026-12-11T15:14:44+00:00",
+          "last_success": "2026-12-11T15:14:44+00:00",
           "consecutive_failures": 0
         }
       ]
@@ -4965,11 +4965,11 @@
           "resolution": "1920x1080",
           "bandwidth": 2560000,
           "segment_checked": false,
-          "response_ms": 35,
+          "response_ms": 49,
           "first_seen": "2026-10-25T17:52:30+00:00",
-          "last_checked": "2026-12-10T22:54:02+00:00",
+          "last_checked": "2026-12-11T15:14:44+00:00",
           "last_success": "2026-12-10T03:11:52+00:00",
-          "consecutive_failures": 1
+          "consecutive_failures": 2
         },
         {
           "url": "https://edge.enhdtv.com/tvoff/tracks-v1a1/mono.m3u8",
@@ -4988,11 +4988,11 @@
           "resolution": null,
           "bandwidth": null,
           "segment_checked": false,
-          "response_ms": 35,
+          "response_ms": 49,
           "first_seen": "2026-11-14T18:10:06+00:00",
-          "last_checked": "2026-12-10T22:54:02+00:00",
+          "last_checked": "2026-12-11T15:14:44+00:00",
           "last_success": "2026-12-10T03:11:52+00:00",
-          "consecutive_failures": 1
+          "consecutive_failures": 2
         },
         {
           "url": "https://s4.tvdatta.com:3449/live/tvofflive.m3u8",
@@ -5013,9 +5013,9 @@
           "segment_checked": false,
           "response_ms": null,
           "first_seen": "2026-10-25T17:52:30+00:00",
-          "last_checked": "2026-12-10T22:54:04+00:00",
+          "last_checked": "2026-12-11T15:14:45+00:00",
           "last_success": null,
-          "consecutive_failures": 103
+          "consecutive_failures": 104
         }
       ]
     },
@@ -5036,19 +5036,19 @@
           "user_agent": null,
           "referrer": null,
           "labels": [],
-          "status": "offline",
-          "error": "HTTP 404",
-          "error_kind": "permanent",
-          "http_status": 404,
+          "status": "online",
+          "error": null,
+          "error_kind": null,
+          "http_status": 200,
           "stream_type": "hls",
           "resolution": "854x480",
-          "bandwidth": 919205,
-          "segment_checked": false,
-          "response_ms": 110,
+          "bandwidth": 868894,
+          "segment_checked": true,
+          "response_ms": 302,
           "first_seen": "2026-11-19T07:30:39+00:00",
-          "last_checked": "2026-12-10T22:54:03+00:00",
-          "last_success": "2026-12-10T03:11:53+00:00",
-          "consecutive_failures": 1
+          "last_checked": "2026-12-11T15:14:45+00:00",
+          "last_success": "2026-12-11T15:14:45+00:00",
+          "consecutive_failures": 0
         }
       ]
     },
@@ -5075,12 +5075,12 @@
           "http_status": 200,
           "stream_type": "hls",
           "resolution": null,
-          "bandwidth": 1302000,
+          "bandwidth": 1385000,
           "segment_checked": true,
-          "response_ms": 491,
+          "response_ms": 476,
           "first_seen": "2026-11-19T07:30:39+00:00",
-          "last_checked": "2026-12-10T22:54:04+00:00",
-          "last_success": "2026-12-10T22:54:04+00:00",
+          "last_checked": "2026-12-11T15:14:46+00:00",
+          "last_success": "2026-12-11T15:14:46+00:00",
           "consecutive_failures": 0
         }
       ]
@@ -5108,12 +5108,12 @@
           "http_status": 200,
           "stream_type": "hls",
           "resolution": null,
-          "bandwidth": 2293000,
+          "bandwidth": 2234000,
           "segment_checked": true,
-          "response_ms": 1273,
+          "response_ms": 467,
           "first_seen": "2026-11-19T07:30:39+00:00",
-          "last_checked": "2026-12-10T22:54:05+00:00",
-          "last_success": "2026-12-10T22:54:05+00:00",
+          "last_checked": "2026-12-11T15:14:46+00:00",
+          "last_success": "2026-12-11T15:14:46+00:00",
           "consecutive_failures": 0
         },
         {
@@ -5131,12 +5131,12 @@
           "http_status": 200,
           "stream_type": "hls",
           "resolution": "1280x720",
-          "bandwidth": 1140000,
+          "bandwidth": 1080000,
           "segment_checked": true,
-          "response_ms": 36,
+          "response_ms": 49,
           "first_seen": "2026-10-25T17:52:30+00:00",
-          "last_checked": "2026-12-10T22:54:03+00:00",
-          "last_success": "2026-12-10T22:54:03+00:00",
+          "last_checked": "2026-12-11T15:14:44+00:00",
+          "last_success": "2026-12-11T15:14:44+00:00",
           "consecutive_failures": 0
         }
       ]
@@ -5164,12 +5164,12 @@
           "http_status": 200,
           "stream_type": "hls",
           "resolution": "1280x720",
-          "bandwidth": 1040000,
+          "bandwidth": 1110000,
           "segment_checked": true,
-          "response_ms": 131,
+          "response_ms": 150,
           "first_seen": "2026-10-25T17:52:30+00:00",
-          "last_checked": "2026-12-10T22:54:03+00:00",
-          "last_success": "2026-12-10T22:54:03+00:00",
+          "last_checked": "2026-12-11T15:14:45+00:00",
+          "last_success": "2026-12-11T15:14:45+00:00",
           "consecutive_failures": 0
         },
         {
@@ -5189,10 +5189,10 @@
           "resolution": null,
           "bandwidth": null,
           "segment_checked": true,
-          "response_ms": 204,
+          "response_ms": 407,
           "first_seen": "2026-10-25T17:52:30+00:00",
-          "last_checked": "2026-12-10T22:54:03+00:00",
-          "last_success": "2026-12-10T22:54:03+00:00",
+          "last_checked": "2026-12-11T15:14:45+00:00",
+          "last_success": "2026-12-11T15:14:45+00:00",
           "consecutive_failures": 0
         }
       ]
@@ -5220,12 +5220,12 @@
           "http_status": 200,
           "stream_type": "hls",
           "resolution": "1280x720",
-          "bandwidth": 2010000,
+          "bandwidth": 1850000,
           "segment_checked": true,
-          "response_ms": 95,
+          "response_ms": 148,
           "first_seen": "2026-10-25T17:52:30+00:00",
-          "last_checked": "2026-12-10T22:54:03+00:00",
-          "last_success": "2026-12-10T22:54:03+00:00",
+          "last_checked": "2026-12-11T15:14:45+00:00",
+          "last_success": "2026-12-11T15:14:45+00:00",
           "consecutive_failures": 0
         },
         {
@@ -5245,10 +5245,10 @@
           "resolution": null,
           "bandwidth": null,
           "segment_checked": true,
-          "response_ms": 116,
+          "response_ms": 213,
           "first_seen": "2026-10-25T17:52:30+00:00",
-          "last_checked": "2026-12-10T22:54:03+00:00",
-          "last_success": "2026-12-10T22:54:03+00:00",
+          "last_checked": "2026-12-11T15:14:45+00:00",
+          "last_success": "2026-12-11T15:14:45+00:00",
           "consecutive_failures": 0
         },
         {
@@ -5268,11 +5268,11 @@
           "resolution": null,
           "bandwidth": 790000,
           "segment_checked": false,
-          "response_ms": 1631,
+          "response_ms": 485,
           "first_seen": "2026-11-19T07:30:39+00:00",
-          "last_checked": "2026-12-10T22:54:05+00:00",
+          "last_checked": "2026-12-11T15:14:45+00:00",
           "last_success": "2026-12-07T08:22:07+00:00",
-          "consecutive_failures": 5
+          "consecutive_failures": 6
         },
         {
           "url": "https://live.enhdtv.com:8081/8190/index.m3u8",
@@ -5291,12 +5291,12 @@
           "http_status": 200,
           "stream_type": "hls",
           "resolution": "1280x720",
-          "bandwidth": 2010000,
+          "bandwidth": 1850000,
           "segment_checked": true,
-          "response_ms": 209,
+          "response_ms": 212,
           "first_seen": "2026-10-25T17:52:30+00:00",
-          "last_checked": "2026-12-10T22:54:03+00:00",
-          "last_success": "2026-12-10T22:54:03+00:00",
+          "last_checked": "2026-12-11T15:14:45+00:00",
+          "last_success": "2026-12-11T15:14:45+00:00",
           "consecutive_failures": 0
         },
         {
@@ -5317,10 +5317,10 @@
           "resolution": null,
           "bandwidth": null,
           "segment_checked": true,
-          "response_ms": 95,
+          "response_ms": 148,
           "first_seen": "2026-10-25T17:52:30+00:00",
-          "last_checked": "2026-12-10T22:54:03+00:00",
-          "last_success": "2026-12-10T22:54:03+00:00",
+          "last_checked": "2026-12-11T15:14:45+00:00",
+          "last_success": "2026-12-11T15:14:45+00:00",
           "consecutive_failures": 0
         }
       ]
@@ -5348,12 +5348,12 @@
           "http_status": 200,
           "stream_type": "hls",
           "resolution": "1280x720",
-          "bandwidth": 1100000,
+          "bandwidth": 690000,
           "segment_checked": true,
-          "response_ms": 97,
+          "response_ms": 149,
           "first_seen": "2026-10-25T17:52:30+00:00",
-          "last_checked": "2026-12-10T22:54:03+00:00",
-          "last_success": "2026-12-10T22:54:03+00:00",
+          "last_checked": "2026-12-11T15:14:46+00:00",
+          "last_success": "2026-12-11T15:14:46+00:00",
           "consecutive_failures": 0
         },
         {
@@ -5371,12 +5371,12 @@
           "http_status": 200,
           "stream_type": "hls",
           "resolution": "1280x720",
-          "bandwidth": 1100000,
+          "bandwidth": 690000,
           "segment_checked": true,
-          "response_ms": 195,
+          "response_ms": 210,
           "first_seen": "2026-10-25T17:52:30+00:00",
-          "last_checked": "2026-12-10T22:54:03+00:00",
-          "last_success": "2026-12-10T22:54:03+00:00",
+          "last_checked": "2026-12-11T15:14:46+00:00",
+          "last_success": "2026-12-11T15:14:46+00:00",
           "consecutive_failures": 0
         },
         {
@@ -5397,10 +5397,10 @@
           "resolution": null,
           "bandwidth": null,
           "segment_checked": true,
-          "response_ms": 133,
+          "response_ms": 361,
           "first_seen": "2026-10-25T17:52:30+00:00",
-          "last_checked": "2026-12-10T22:54:03+00:00",
-          "last_success": "2026-12-10T22:54:03+00:00",
+          "last_checked": "2026-12-11T15:14:46+00:00",
+          "last_success": "2026-12-11T15:14:46+00:00",
           "consecutive_failures": 0
         }
       ]
@@ -5428,12 +5428,12 @@
           "http_status": 200,
           "stream_type": "hls",
           "resolution": null,
-          "bandwidth": 4532000,
+          "bandwidth": 3875000,
           "segment_checked": true,
-          "response_ms": 1978,
+          "response_ms": 657,
           "first_seen": "2026-11-19T07:30:39+00:00",
-          "last_checked": "2026-12-10T22:54:08+00:00",
-          "last_success": "2026-12-10T22:54:08+00:00",
+          "last_checked": "2026-12-11T15:14:48+00:00",
+          "last_success": "2026-12-11T15:14:48+00:00",
           "consecutive_failures": 0
         },
         {
@@ -5455,9 +5455,9 @@
           "segment_checked": false,
           "response_ms": null,
           "first_seen": "2026-11-19T07:30:39+00:00",
-          "last_checked": "2026-12-10T22:54:05+00:00",
+          "last_checked": "2026-12-11T15:14:47+00:00",
           "last_success": null,
-          "consecutive_failures": 38
+          "consecutive_failures": 39
         },
         {
           "url": "https://mdstrm.com/live-stream-playlist/691f2aeb5ac95d286c49af8d.m3u8",
@@ -5468,19 +5468,19 @@
           "user_agent": null,
           "referrer": null,
           "labels": [],
-          "status": "online",
-          "error": null,
-          "error_kind": null,
-          "http_status": 200,
+          "status": "offline",
+          "error": "HTTP 403",
+          "error_kind": "permanent",
+          "http_status": 403,
           "stream_type": "hls",
           "resolution": "1280x720",
           "bandwidth": 2890800,
-          "segment_checked": true,
-          "response_ms": 46,
+          "segment_checked": false,
+          "response_ms": 68,
           "first_seen": "2026-11-19T07:30:39+00:00",
-          "last_checked": "2026-12-10T22:54:04+00:00",
+          "last_checked": "2026-12-11T15:14:46+00:00",
           "last_success": "2026-12-10T22:54:04+00:00",
-          "consecutive_failures": 0
+          "consecutive_failures": 1
         }
       ]
     },
@@ -5507,12 +5507,12 @@
           "http_status": 200,
           "stream_type": "hls",
           "resolution": null,
-          "bandwidth": 4990000,
+          "bandwidth": 4454000,
           "segment_checked": true,
-          "response_ms": 1586,
+          "response_ms": 555,
           "first_seen": "2026-11-19T07:30:39+00:00",
-          "last_checked": "2026-12-10T22:54:07+00:00",
-          "last_success": "2026-12-10T22:54:07+00:00",
+          "last_checked": "2026-12-11T15:14:48+00:00",
+          "last_success": "2026-12-11T15:14:48+00:00",
           "consecutive_failures": 0
         },
         {
@@ -5524,19 +5524,19 @@
           "user_agent": null,
           "referrer": null,
           "labels": [],
-          "status": "online",
-          "error": null,
-          "error_kind": null,
-          "http_status": 200,
+          "status": "offline",
+          "error": "HTTP 403",
+          "error_kind": "permanent",
+          "http_status": 403,
           "stream_type": "hls",
           "resolution": "1280x720",
           "bandwidth": 2890800,
-          "segment_checked": true,
-          "response_ms": 17,
+          "segment_checked": false,
+          "response_ms": 73,
           "first_seen": "2026-11-19T07:30:39+00:00",
-          "last_checked": "2026-12-10T22:54:04+00:00",
+          "last_checked": "2026-12-11T15:14:46+00:00",
           "last_success": "2026-12-10T22:54:04+00:00",
-          "consecutive_failures": 0
+          "consecutive_failures": 1
         },
         {
           "url": "http://190.60.39.195:8000/play/a01r/index.m3u8",
@@ -5555,11 +5555,11 @@
           "resolution": null,
           "bandwidth": null,
           "segment_checked": false,
-          "response_ms": 162,
+          "response_ms": 237,
           "first_seen": "2026-11-19T07:30:39+00:00",
-          "last_checked": "2026-12-10T22:54:04+00:00",
+          "last_checked": "2026-12-11T15:14:46+00:00",
           "last_success": null,
-          "consecutive_failures": 38
+          "consecutive_failures": 39
         },
         {
           "url": "http://190.181.61.93:8000/play/a00t/index.m3u8",
@@ -5578,11 +5578,11 @@
           "resolution": null,
           "bandwidth": 1631000,
           "segment_checked": false,
-          "response_ms": 2408,
+          "response_ms": 922,
           "first_seen": "2026-11-19T07:30:39+00:00",
-          "last_checked": "2026-12-10T22:54:07+00:00",
+          "last_checked": "2026-12-11T15:14:47+00:00",
           "last_success": "2026-12-07T08:22:10+00:00",
-          "consecutive_failures": 5
+          "consecutive_failures": 6
         }
       ]
     },
@@ -5603,18 +5603,18 @@
           "referrer": null,
           "labels": [],
           "status": "offline",
-          "error": "HTTP 404",
+          "error": "HTTP 403",
           "error_kind": "permanent",
-          "http_status": 404,
+          "http_status": 403,
           "stream_type": null,
           "resolution": null,
           "bandwidth": null,
           "segment_checked": false,
-          "response_ms": 166,
+          "response_ms": 318,
           "first_seen": "2026-12-10T22:53:52+00:00",
-          "last_checked": "2026-12-10T22:54:07+00:00",
+          "last_checked": "2026-12-11T15:15:11+00:00",
           "last_success": null,
-          "consecutive_failures": 1
+          "consecutive_failures": 2
         },
         {
           "url": "http://redworld.pro:8880/cristina88382819@/EG6LMFNfTaGJ/464911",
@@ -5633,11 +5633,11 @@
           "resolution": null,
           "bandwidth": null,
           "segment_checked": false,
-          "response_ms": 217,
+          "response_ms": 310,
           "first_seen": "2026-12-07T08:21:54+00:00",
-          "last_checked": "2026-12-10T22:54:07+00:00",
+          "last_checked": "2026-12-11T15:15:19+00:00",
           "last_success": "2026-12-10T03:11:58+00:00",
-          "consecutive_failures": 1
+          "consecutive_failures": 2
         }
       ]
     },
@@ -5658,19 +5658,19 @@
           "user_agent": null,
           "referrer": null,
           "labels": [],
-          "status": "online",
-          "error": null,
-          "error_kind": null,
-          "http_status": 200,
+          "status": "offline",
+          "error": "HTTP 404",
+          "error_kind": "permanent",
+          "http_status": 404,
           "stream_type": "hls",
           "resolution": null,
           "bandwidth": 5917000,
-          "segment_checked": true,
-          "response_ms": 1661,
+          "segment_checked": false,
+          "response_ms": 537,
           "first_seen": "2026-10-25T17:52:30+00:00",
-          "last_checked": "2026-12-10T22:54:06+00:00",
+          "last_checked": "2026-12-11T15:14:46+00:00",
           "last_success": "2026-12-10T22:54:06+00:00",
-          "consecutive_failures": 0
+          "consecutive_failures": 1
         },
         {
           "url": "http://190.181.61.93:8000/play/a00r/index.m3u8",
@@ -5689,11 +5689,11 @@
           "resolution": null,
           "bandwidth": 884000,
           "segment_checked": false,
-          "response_ms": 1645,
+          "response_ms": 860,
           "first_seen": "2026-11-19T07:30:39+00:00",
-          "last_checked": "2026-12-10T22:54:05+00:00",
+          "last_checked": "2026-12-11T15:14:47+00:00",
           "last_success": "2026-12-07T08:22:08+00:00",
-          "consecutive_failures": 5
+          "consecutive_failures": 6
         },
         {
           "url": "https://mdstrm.com/live-stream-playlist/692b7e7ac84183fcf9e3462d.m3u8",
@@ -5704,19 +5704,19 @@
           "user_agent": null,
           "referrer": null,
           "labels": [],
-          "status": "online",
-          "error": null,
-          "error_kind": null,
-          "http_status": 200,
+          "status": "offline",
+          "error": "HTTP 403",
+          "error_kind": "permanent",
+          "http_status": 403,
           "stream_type": "hls",
           "resolution": "1280x720",
           "bandwidth": 2890800,
-          "segment_checked": true,
-          "response_ms": 143,
+          "segment_checked": false,
+          "response_ms": 98,
           "first_seen": "2026-10-25T17:52:30+00:00",
-          "last_checked": "2026-12-10T22:54:04+00:00",
+          "last_checked": "2026-12-11T15:14:46+00:00",
           "last_success": "2026-12-10T22:54:04+00:00",
-          "consecutive_failures": 0
+          "consecutive_failures": 1
         }
       ]
     },
@@ -5743,12 +5743,12 @@
           "http_status": 200,
           "stream_type": "hls",
           "resolution": "1920x1080",
-          "bandwidth": 2950000,
+          "bandwidth": 2600000,
           "segment_checked": true,
-          "response_ms": 98,
+          "response_ms": 150,
           "first_seen": "2026-12-05T07:54:35+00:00",
-          "last_checked": "2026-12-10T22:54:05+00:00",
-          "last_success": "2026-12-10T22:54:05+00:00",
+          "last_checked": "2026-12-11T15:14:47+00:00",
+          "last_success": "2026-12-11T15:14:47+00:00",
           "consecutive_failures": 0
         }
       ]
@@ -5778,11 +5778,11 @@
           "resolution": "1920x1080",
           "bandwidth": 2650000,
           "segment_checked": false,
-          "response_ms": 82,
+          "response_ms": 138,
           "first_seen": "2026-10-25T17:52:30+00:00",
-          "last_checked": "2026-12-10T22:54:06+00:00",
+          "last_checked": "2026-12-11T15:14:48+00:00",
           "last_success": "2026-12-10T03:11:55+00:00",
-          "consecutive_failures": 1
+          "consecutive_failures": 2
         },
         {
           "url": "https://master.tucableip.com/univalletv/tracks-v1a1/mono.ts.m3u8",
@@ -5801,11 +5801,11 @@
           "resolution": null,
           "bandwidth": null,
           "segment_checked": false,
-          "response_ms": 81,
+          "response_ms": 147,
           "first_seen": "2026-10-25T17:52:30+00:00",
-          "last_checked": "2026-12-10T22:54:06+00:00",
+          "last_checked": "2026-12-11T15:14:48+00:00",
           "last_success": "2026-12-10T03:11:55+00:00",
-          "consecutive_failures": 1
+          "consecutive_failures": 2
         }
       ]
     },
@@ -5832,12 +5832,12 @@
           "http_status": 200,
           "stream_type": "hls",
           "resolution": null,
-          "bandwidth": 994000,
+          "bandwidth": 1098000,
           "segment_checked": true,
-          "response_ms": 2646,
+          "response_ms": 475,
           "first_seen": "2026-11-19T07:30:39+00:00",
-          "last_checked": "2026-12-10T22:54:09+00:00",
-          "last_success": "2026-12-10T22:54:09+00:00",
+          "last_checked": "2026-12-11T15:14:49+00:00",
+          "last_success": "2026-12-11T15:14:49+00:00",
           "consecutive_failures": 0
         },
         {
@@ -5859,10 +5859,10 @@
           "resolution": null,
           "bandwidth": null,
           "segment_checked": true,
-          "response_ms": 667,
+          "response_ms": 832,
           "first_seen": "2026-10-25T17:52:30+00:00",
-          "last_checked": "2026-12-10T22:54:06+00:00",
-          "last_success": "2026-12-10T22:54:06+00:00",
+          "last_checked": "2026-12-11T15:14:49+00:00",
+          "last_success": "2026-12-11T15:14:49+00:00",
           "consecutive_failures": 0
         }
       ]
@@ -5890,12 +5890,12 @@
           "http_status": 200,
           "stream_type": "hls",
           "resolution": "1920x1080",
-          "bandwidth": 2920000,
+          "bandwidth": 2500000,
           "segment_checked": true,
-          "response_ms": 96,
+          "response_ms": 151,
           "first_seen": "2026-11-27T08:41:02+00:00",
-          "last_checked": "2026-12-10T22:54:05+00:00",
-          "last_success": "2026-12-10T22:54:05+00:00",
+          "last_checked": "2026-12-11T15:14:48+00:00",
+          "last_success": "2026-12-11T15:14:48+00:00",
           "consecutive_failures": 0
         },
         {
@@ -5915,11 +5915,11 @@
           "resolution": null,
           "bandwidth": null,
           "segment_checked": false,
-          "response_ms": 3,
+          "response_ms": 67,
           "first_seen": "2026-10-25T17:52:30+00:00",
-          "last_checked": "2026-12-10T22:54:05+00:00",
+          "last_checked": "2026-12-11T15:14:48+00:00",
           "last_success": null,
-          "consecutive_failures": 103
+          "consecutive_failures": 104
         },
         {
           "url": "http://190.181.61.93:8000/play/a00a/index.m3u8",
@@ -5936,12 +5936,12 @@
           "http_status": 200,
           "stream_type": "hls",
           "resolution": null,
-          "bandwidth": 1264000,
+          "bandwidth": 1147000,
           "segment_checked": true,
-          "response_ms": 2294,
+          "response_ms": 513,
           "first_seen": "2026-11-19T07:30:39+00:00",
-          "last_checked": "2026-12-10T22:54:09+00:00",
-          "last_success": "2026-12-10T22:54:09+00:00",
+          "last_checked": "2026-12-11T15:14:50+00:00",
+          "last_success": "2026-12-11T15:14:50+00:00",
           "consecutive_failures": 0
         },
         {
@@ -5961,11 +5961,11 @@
           "resolution": "1280x720",
           "bandwidth": 1869276,
           "segment_checked": false,
-          "response_ms": 10,
+          "response_ms": 74,
           "first_seen": "2026-10-25T17:52:30+00:00",
-          "last_checked": "2026-12-10T22:54:05+00:00",
+          "last_checked": "2026-12-11T15:14:48+00:00",
           "last_success": "2026-11-11T06:31:37+00:00",
-          "consecutive_failures": 54
+          "consecutive_failures": 55
         },
         {
           "url": "https://59d39900ebfb8.streamlock.net/vostv/vostv/chunklist_w1975291800.m3u8",
@@ -5984,11 +5984,11 @@
           "resolution": null,
           "bandwidth": null,
           "segment_checked": false,
-          "response_ms": 10,
+          "response_ms": 305,
           "first_seen": "2026-10-25T17:52:30+00:00",
-          "last_checked": "2026-12-10T22:54:05+00:00",
+          "last_checked": "2026-12-11T15:14:49+00:00",
           "last_success": "2026-11-11T06:31:37+00:00",
-          "consecutive_failures": 54
+          "consecutive_failures": 55
         }
       ]
     },
@@ -6015,12 +6015,12 @@
           "http_status": 200,
           "stream_type": "hls",
           "resolution": null,
-          "bandwidth": 1266000,
+          "bandwidth": 1501000,
           "segment_checked": true,
-          "response_ms": 3327,
+          "response_ms": 559,
           "first_seen": "2026-11-19T07:30:39+00:00",
-          "last_checked": "2026-12-10T22:54:11+00:00",
-          "last_success": "2026-12-10T22:54:11+00:00",
+          "last_checked": "2026-12-11T15:14:50+00:00",
+          "last_success": "2026-12-11T15:14:50+00:00",
           "consecutive_failures": 0
         },
         {
@@ -6044,9 +6044,9 @@
           "segment_checked": false,
           "response_ms": null,
           "first_seen": "2026-10-25T17:52:30+00:00",
-          "last_checked": "2026-12-10T22:54:06+00:00",
+          "last_checked": "2026-12-11T15:14:49+00:00",
           "last_success": null,
-          "consecutive_failures": 103
+          "consecutive_failures": 104
         },
         {
           "url": "https://ares.disfrutaenlared.com:1936/vtvcanal/vtvcanal/chunklist_w1413178975.m3u8",
@@ -6065,11 +6065,11 @@
           "resolution": null,
           "bandwidth": null,
           "segment_checked": false,
-          "response_ms": 15,
+          "response_ms": 67,
           "first_seen": "2026-10-25T17:52:30+00:00",
-          "last_checked": "2026-12-10T22:54:06+00:00",
+          "last_checked": "2026-12-11T15:14:49+00:00",
           "last_success": "2026-11-29T20:36:39+00:00",
-          "consecutive_failures": 16
+          "consecutive_failures": 17
         }
       ]
     },
@@ -6099,9 +6099,9 @@
           "segment_checked": false,
           "response_ms": null,
           "first_seen": "2026-10-25T17:52:30+00:00",
-          "last_checked": "2026-12-10T22:54:10+00:00",
+          "last_checked": "2026-12-11T15:14:53+00:00",
           "last_success": null,
-          "consecutive_failures": 103
+          "consecutive_failures": 104
         }
       ]
     },
@@ -6134,9 +6134,9 @@
           "segment_checked": false,
           "response_ms": null,
           "first_seen": "2026-10-25T17:52:30+00:00",
-          "last_checked": "2026-12-10T22:54:07+00:00",
+          "last_checked": "2026-12-11T15:14:49+00:00",
           "last_success": null,
-          "consecutive_failures": 103
+          "consecutive_failures": 104
         },
         {
           "url": "http://190.104.15.135/0.ts",
@@ -6157,10 +6157,10 @@
           "resolution": null,
           "bandwidth": null,
           "segment_checked": true,
-          "response_ms": 323,
+          "response_ms": 376,
           "first_seen": "2026-10-25T17:52:30+00:00",
-          "last_checked": "2026-12-10T22:54:06+00:00",
-          "last_success": "2026-12-10T22:54:06+00:00",
+          "last_checked": "2026-12-11T15:14:49+00:00",
+          "last_success": "2026-12-11T15:14:49+00:00",
           "consecutive_failures": 0
         }
       ]
@@ -6189,11 +6189,11 @@
           "resolution": null,
           "bandwidth": null,
           "segment_checked": false,
-          "response_ms": 708,
+          "response_ms": 579,
           "first_seen": "2026-10-25T17:52:30+00:00",
-          "last_checked": "2026-12-10T22:54:09+00:00",
+          "last_checked": "2026-12-11T15:14:52+00:00",
           "last_success": null,
-          "consecutive_failures": 103
+          "consecutive_failures": 104
         }
       ]
     },
@@ -6223,10 +6223,10 @@
           "resolution": null,
           "bandwidth": 1,
           "segment_checked": true,
-          "response_ms": 58,
+          "response_ms": 253,
           "first_seen": "2026-10-25T17:52:30+00:00",
-          "last_checked": "2026-12-10T22:54:06+00:00",
-          "last_success": "2026-12-10T22:54:06+00:00",
+          "last_checked": "2026-12-11T15:14:49+00:00",
+          "last_success": "2026-12-11T15:14:49+00:00",
           "consecutive_failures": 0
         },
         {
@@ -6246,10 +6246,10 @@
           "resolution": null,
           "bandwidth": 1,
           "segment_checked": true,
-          "response_ms": 53,
+          "response_ms": 210,
           "first_seen": "2026-10-25T17:52:30+00:00",
-          "last_checked": "2026-12-10T22:54:06+00:00",
-          "last_success": "2026-12-10T22:54:06+00:00",
+          "last_checked": "2026-12-11T15:14:49+00:00",
+          "last_success": "2026-12-11T15:14:49+00:00",
           "consecutive_failures": 0
         }
       ]
