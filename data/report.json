@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-18T12:53:56+00:00",
-  "duration_seconds": 48.4,
+  "generated_at": "2026-12-18T22:04:10+00:00",
+  "duration_seconds": 47.3,
   "validation_skipped": false,
   "stats": {
     "channels_total": 110,
-    "channels_main": 88,
-    "channels_online": 88,
+    "channels_main": 89,
+    "channels_online": 89,
     "streams_total": 221,
-    "streams_online": 145
+    "streams_online": 147
   },
   "sources": [
     {
@@ -4344,12 +4344,6 @@
     },
     {
       "channel": "Bolivision",
-      "url": "http://superxlatino.com:8880/ch4k3p/ZtDsfDB2FvTm/464919",
-      "error": "falha de rede: Timeout on reading data from socket",
-      "error_kind": "transient"
-    },
-    {
-      "channel": "Bolivision",
       "url": "http://redworld.pro:8880/cristina88382819@/EG6LMFNfTaGJ/464919",
       "error": "HTTP 404",
       "error_kind": "permanent"
@@ -4523,18 +4517,6 @@
       "error_kind": "permanent"
     },
     {
-      "channel": "RA Television",
-      "url": "https://183.giatvcdn.com/ssh101/ssh101/ratvbol/playlist.m3u8",
-      "error": "HTTP 404",
-      "error_kind": "permanent"
-    },
-    {
-      "channel": "Radio TV Mega",
-      "url": "https://183.giatvcdn.com/ssh101/ssh101/radiotvmega26/playlist.m3u8",
-      "error": "HTTP 404",
-      "error_kind": "permanent"
-    },
-    {
       "channel": "Red CCTV",
       "url": "https://solo.disfrutaenlared.com:1936/redcctv/redcctv/playlist.m3u8",
       "error": "erro TLS/certificado: ClientConnectorCertificateError",
@@ -4641,6 +4623,12 @@
       "url": "https://s4.tvdatta.com:3449/live/tvofflive.m3u8",
       "error": "falha de rede: Cannot connect to host s4.tvdatta.com:3449 ssl:default [Connect call failed ('192.99.42.223', 3449)]",
       "error_kind": "transient"
+    },
+    {
+      "channel": "TV Show Oruro",
+      "url": "http://tv.istbolivia.com:1935/tvshow/tvshow/playlist.m3u8",
+      "error": "HTTP 404",
+      "error_kind": "permanent"
     },
     {
       "channel": "UMSA TVU La Paz",
