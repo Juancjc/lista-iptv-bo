@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-18T05:29:59+00:00",
-  "duration_seconds": 45.9,
+  "generated_at": "2026-12-18T12:53:56+00:00",
+  "duration_seconds": 48.4,
   "validation_skipped": false,
   "stats": {
     "channels_total": 110,
-    "channels_main": 81,
-    "channels_online": 81,
+    "channels_main": 88,
+    "channels_online": 88,
     "streams_total": 221,
-    "streams_online": 133
+    "streams_online": 145
   },
   "sources": [
     {
@@ -4344,6 +4344,12 @@
     },
     {
       "channel": "Bolivision",
+      "url": "http://superxlatino.com:8880/ch4k3p/ZtDsfDB2FvTm/464919",
+      "error": "falha de rede: Timeout on reading data from socket",
+      "error_kind": "transient"
+    },
+    {
+      "channel": "Bolivision",
       "url": "http://redworld.pro:8880/cristina88382819@/EG6LMFNfTaGJ/464919",
       "error": "HTTP 404",
       "error_kind": "permanent"
@@ -4393,18 +4399,6 @@
     {
       "channel": "Canal 56 Quiero TV",
       "url": "http://45.5.118.152:8000/play/a08z/index.m3u8",
-      "error": "HTTP 404",
-      "error_kind": "permanent"
-    },
-    {
-      "channel": "CEACOM TV",
-      "url": "https://eu1.servers10.com:8081/ceacom/index.m3u8",
-      "error": "HTTP 404",
-      "error_kind": "permanent"
-    },
-    {
-      "channel": "CEACOM TV",
-      "url": "https://eu1.servers10.com:8081/ceacom/tracks-v1a1/mono.m3u8",
       "error": "HTTP 404",
       "error_kind": "permanent"
     },
@@ -4460,12 +4454,6 @@
       "channel": "Gogoplay TV",
       "url": "https://live20.bozztv.com/akamaissh101/ssh101/gogoplay/chunks.m3u8",
       "error": "erro TLS/certificado: ClientConnectorSSLError",
-      "error_kind": "permanent"
-    },
-    {
-      "channel": "Imperial TV",
-      "url": "https://tv.centaurychile.com/imperial/streams/EnCyCiwNLsqEQ2kv2852222720686498.m3u8",
-      "error": "HTTP 404",
       "error_kind": "permanent"
     },
     {
@@ -4541,12 +4529,6 @@
       "error_kind": "permanent"
     },
     {
-      "channel": "Radio Mega TV Amazonia",
-      "url": "https://ares.disfrutaenlared.com:1936/megatv/megatv/playlist.m3u8",
-      "error": "HTTP 404",
-      "error_kind": "permanent"
-    },
-    {
       "channel": "Radio TV Mega",
       "url": "https://183.giatvcdn.com/ssh101/ssh101/radiotvmega26/playlist.m3u8",
       "error": "HTTP 404",
@@ -4583,18 +4565,6 @@
       "error_kind": "transient"
     },
     {
-      "channel": "Red Uno",
-      "url": "https://tv.centaurychile.com/interactiva/streams/KIgB6QvZ0L8XaSLd3211668845221245.m3u8",
-      "error": "HTTP 404",
-      "error_kind": "permanent"
-    },
-    {
-      "channel": "Red Uno La Paz",
-      "url": "https://tv.centaurychile.com/interactiva/streams/KIgB6QvZ0L8XaSLd3211668845221245.m3u8",
-      "error": "HTTP 404",
-      "error_kind": "permanent"
-    },
-    {
       "channel": "Red Uno La Paz",
       "url": "http://redworld.pro:8880/cristina88382819@/EG6LMFNfTaGJ/464908",
       "error": "HTTP 404",
@@ -4625,18 +4595,6 @@
       "error_kind": "permanent"
     },
     {
-      "channel": "SPC Canal 15",
-      "url": "https://183.giatvcdn.com/giatv/giatv-1762252013SPC/1762252013SPC/playlist.m3u8",
-      "error": "HTTP 404",
-      "error_kind": "permanent"
-    },
-    {
-      "channel": "SPC Canal 15",
-      "url": "https://tv.centaurychile.com/magicatv/streams/22AdscM3Y6Un17Zo4747081346569358.m3u8",
-      "error": "HTTP 404",
-      "error_kind": "permanent"
-    },
-    {
       "channel": "Sucremanta TV",
       "url": "https://183.giatvcdn.com/ssh101/ssh101/ok2026/playlist.m3u8",
       "error": "HTTP 404",
@@ -4650,21 +4608,9 @@
     },
     {
       "channel": "TDT Multimedia",
-      "url": "https://video01.brascast.com/juan6318/juan6318/playlist.m3u8",
-      "error": "HTTP 404",
-      "error_kind": "permanent"
-    },
-    {
-      "channel": "TDT Multimedia",
       "url": "https://video01.kshost.com.br:4443/juan6318/juan6318/playlist.m3u8",
       "error": "falha de rede: Cannot connect to host video01.kshost.com.br:4443 ssl:default [Name or service not known]",
       "error_kind": "transient"
-    },
-    {
-      "channel": "Tele 6",
-      "url": "https://183.giatvcdn.com/ssh101/ssh101/tele6/playlist.m3u8",
-      "error": "HTTP 404",
-      "error_kind": "permanent"
     },
     {
       "channel": "Tele 6",
@@ -4709,18 +4655,6 @@
       "error_kind": "transient"
     },
     {
-      "channel": "Unitel Cochabamba",
-      "url": "https://mdstrm.com/live-stream-playlist/691f2aeb5ac95d286c49af8d.m3u8",
-      "error": "HTTP 403",
-      "error_kind": "permanent"
-    },
-    {
-      "channel": "Unitel La Paz",
-      "url": "https://mdstrm.com/live-stream-playlist/6928b14aaa768aad947bf65d.m3u8",
-      "error": "HTTP 403",
-      "error_kind": "permanent"
-    },
-    {
       "channel": "Unitel La Paz",
       "url": "http://190.60.39.195:8000/play/a01r/index.m3u8",
       "error": "HTTP 404",
@@ -4736,12 +4670,6 @@
       "channel": "Unitel Santa Cruz",
       "url": "http://190.181.61.93:8000/play/a00r/index.m3u8",
       "error": "HTTP 404",
-      "error_kind": "permanent"
-    },
-    {
-      "channel": "Unitel Santa Cruz",
-      "url": "https://mdstrm.com/live-stream-playlist/692b7e7ac84183fcf9e3462d.m3u8",
-      "error": "HTTP 403",
       "error_kind": "permanent"
     },
     {
