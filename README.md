@@ -12,9 +12,9 @@
 
 <br>
 
-![Canais online](https://img.shields.io/badge/canais_online-89-007934?style=for-the-badge&logo=livechat&logoColor=white)
+![Canais online](https://img.shields.io/badge/canais_online-82-007934?style=for-the-badge&logo=livechat&logoColor=white)
 ![Canais encontrados](https://img.shields.io/badge/canais_encontrados-110-D52B1E?style=for-the-badge&logo=googlechrome&logoColor=white)
-![Streams online](https://img.shields.io/badge/streams_online-147%2F221-F9E300?style=for-the-badge&logo=youtubetv&logoColor=black&labelColor=555555)
+![Streams online](https://img.shields.io/badge/streams_online-134%2F219-F9E300?style=for-the-badge&logo=youtubetv&logoColor=black&labelColor=555555)
 
 [![Atualizar lista IPTV](https://github.com/Juancjc/lista-iptv-bo/actions/workflows/update-iptv.yml/badge.svg)](https://github.com/Juancjc/lista-iptv-bo/actions/workflows/update-iptv.yml)
 [![Testes](https://github.com/Juancjc/lista-iptv-bo/actions/workflows/tests.yml/badge.svg)](https://github.com/Juancjc/lista-iptv-bo/actions/workflows/tests.yml)
@@ -52,10 +52,10 @@ Canais abertos da **Bolívia** — redes nacionais, emissoras regionais, TVs uni
 | | |
 |---|---|
 | Canais encontrados | **110** |
-| Canais na lista principal | **89** |
-| Canais online na última verificação | **89** |
-| Streams online / total | **147 / 221** |
-| Última atualização | **18/12/2026 18:04 (horário da Bolívia, UTC−4)** |
+| Canais na lista principal | **84** |
+| Canais online na última verificação | **82** |
+| Streams online / total | **134 / 219** |
+| Última atualização | **19/12/2026 01:20 (horário da Bolívia, UTC−4)** |
 
 ## 📺 Listas M3U
 
@@ -112,8 +112,8 @@ Proteções contra falhas temporárias:
 
 | Fonte | Status | Aceitas | Rejeitadas |
 |---|---|---|---|
-| `iptv-org-bo` | ✅ OK | 91 | 38 |
-| `iptv-org-streams-bo` | ✅ OK | 165 | 6 |
+| `iptv-org-bo` | ✅ OK | 90 | 38 |
+| `iptv-org-streams-bo` | ✅ OK | 163 | 6 |
 | `manual` | ✅ OK | 7 | 0 |
 | `codemonchit0` | ✅ OK | 34 | 606 |
 | `gatojustiniano` | ✅ OK | 31 | 50 |
@@ -148,7 +148,7 @@ Para adicionar um canal, inclua a URL pública em `config/manual.m3u` (com `tvg-
 | Canal 15 Teleor | Geral | — | 🔴 Offline | 0/1 |
 | Canal 56 Quiero TV | Geral | — | 🔴 Offline | 0/1 |
 | Canal Guia ABE | Geral | — | 🟢 Online | 1/1 |
-| CEACOM TV | Geral | — | 🟢 Online | 2/2 |
+| CEACOM TV | Geral | — | 🔴 Offline | 0/2 |
 | Cinerama Television | Entretenimento | — | 🟢 Online | 1/2 |
 | Conectatel TV | Geral | — | 🟢 Online | 1/1 |
 | Coral TV | Geral | — | 🟢 Online | 3/3 |
@@ -167,27 +167,27 @@ Para adicionar um canal, inclua a URL pública em `config/manual.m3u` (com `tvg-
 | FTV | Esportes | — | 🟢 Online | 1/1 |
 | Gigavisión | Geral | — | 🟢 Online | 2/2 |
 | Gigavisión La Paz | Geral | La Paz | 🟢 Online | 3/3 |
-| Gigavisión Santa Cruz | Geral | Santa Cruz | 🟢 Online | 2/3 |
+| Gigavisión Santa Cruz | Geral | Santa Cruz | 🟢 Online | 2/2 |
 | Gogoplay TV | Geral | — | 🟢 Online | 2/3 |
 | GoGoPlayTV | Geral | — | 🟢 Online | 2/2 |
-| Imperial TV | Geral | — | 🟢 Online | 1/1 |
+| Imperial TV | Geral | — | 🔴 Offline | 0/1 |
 | Interactivo Television | Geral | — | 🟢 Online | 2/4 |
 | La Exitosa TV Riberalta | Geral | — | 🟢 Online | 1/1 |
 | MegaTV Yacuiba | Entretenimento | — | 🟢 Online | 1/1 |
 | Palenque TV | Geral | — | 🟢 Online | 2/3 |
 | PAT La Paz | Geral | La Paz | 🔴 Offline | 0/2 |
-| PAT Santa Cruz | Geral | Santa Cruz | 🟢 Online | 1/3 |
+| PAT Santa Cruz | Geral | Santa Cruz | 🟢 Online | 1/2 |
 | Pi Media TV | Geral | — | 🔴 Offline | 0/1 |
 | Plus TLT | Geral | — | 🟢 Online | 1/1 |
 | Poder De Dios | Geral | — | 🟢 Online | 1/1 |
 | Poder de Dios TV | Religioso | — | 🟢 Online | 2/3 |
 | PTV Paceñísima | Geral | La Paz | 🟢 Online | 2/4 |
-| RA Television | Geral | — | 🟢 Online | 1/1 |
+| RA Television | Geral | — | 🔴 Offline | 0/1 |
 | Radio Centro | Geral | — | 🟢 Online | 1/1 |
 | Radio Clasica TV | Música | — | 🟢 Online | 1/1 |
 | Radio Kollasuyo | Geral | — | 🟢 Online | 1/1 |
 | Radio Mega TV Amazonia | Geral | — | 🟢 Online | 1/1 |
-| Radio TV Mega | Geral | — | 🟢 Online | 1/1 |
+| Radio TV Mega | Geral | — | 🔴 Offline | 0/1 |
 | Radio Universitaria San Andrés | Universitário | La Paz | 🟢 Online | 1/1 |
 | Red ADvenir TV | Religioso | — | 🟢 Online | 4/4 |
 | Red America TV | Geral | — | 🟢 Online | 1/1 |
@@ -204,10 +204,10 @@ Para adicionar um canal, inclua a URL pública em `config/manual.m3u` (com `tvg-
 | SABCO Vision | Geral | — | 🟢 Online | 1/1 |
 | Siglo XXI TV | Geral | — | 🟢 Online | 2/2 |
 | Sol TV | Geral | — | 🔴 Offline | 0/2 |
-| SPC Canal 15 | Geral | — | 🟢 Online | 2/2 |
+| SPC Canal 15 | Geral | — | 🔴 Offline | 0/2 |
 | Sucremanta TV | Geral | — | 🔴 Offline | 0/2 |
 | TDT Multimedia | Geral | — | 🟢 Online | 1/2 |
-| Tele 6 | Geral | — | 🟢 Online | 1/2 |
+| Tele 6 | Geral | — | 🔴 Offline | 0/2 |
 | Tele Estrella | Geral | — | 🟢 Online | 1/2 |
 | Tigo Sports | Esportes | — | 🟢 Online | 4/4 |
 | TransMedia | Geral | — | 🔴 Offline | 0/1 |
@@ -215,18 +215,18 @@ Para adicionar um canal, inclua a URL pública em `config/manual.m3u` (com `tvg-
 | TV Culturas | Cultural | — | 🔴 Offline | 0/1 |
 | TV Latina | Geral | — | 🟢 Online | 3/3 |
 | TV Off | Viagens | — | 🟢 Online | 2/3 |
-| TV Show Oruro | Geral | — | 🔴 Offline | 0/1 |
+| TV Show Oruro | Geral | — | 🟡 Instável | 0/1 |
 | TV Universitaria | Geral | — | 🟢 Online | 1/1 |
 | TVU Sucre | Universitário | Chuquisaca | 🟢 Online | 2/2 |
 | UMSA TVU Internacional | Universitário | La Paz | 🟢 Online | 2/2 |
 | UMSA TVU La Paz | Universitário | La Paz | 🟢 Online | 4/5 |
 | Unifranz TV | Universitário | — | 🟢 Online | 3/3 |
-| Unitel Cochabamba | Geral | — | 🟢 Online | 2/3 |
-| Unitel La Paz | Geral | — | 🟢 Online | 2/4 |
+| Unitel Cochabamba | Geral | — | 🟢 Online | 1/3 |
+| Unitel La Paz | Geral | — | 🟢 Online | 1/4 |
 | Unitel La Paz | Geral | La Paz | 🟢 Online | 1/1 |
-| Unitel Santa Cruz | Geral | Santa Cruz | 🟢 Online | 2/3 |
+| Unitel Santa Cruz | Geral | Santa Cruz | 🟢 Online | 1/3 |
 | Unitel Tarija | Geral | — | 🟢 Online | 1/1 |
-| Univalle TV | Universitário | Cochabamba | 🟢 Online | 2/2 |
+| Univalle TV | Universitário | Cochabamba | 🟡 Instável | 0/2 |
 | UPEA TV | Universitário | La Paz | 🟢 Online | 2/2 |
 | Vos TV | Geral | — | 🟢 Online | 2/5 |
 | VTV Canal 17 | Religioso | — | 🟢 Online | 1/3 |
