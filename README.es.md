@@ -14,7 +14,7 @@
 
 ![Canales en línea](https://img.shields.io/badge/canales_en_l%C3%ADnea-82-007934?style=for-the-badge&logo=livechat&logoColor=white)
 ![Canales encontrados](https://img.shields.io/badge/canales_encontrados-109-D52B1E?style=for-the-badge&logo=googlechrome&logoColor=white)
-![Streams en línea](https://img.shields.io/badge/streams_en_l%C3%ADnea-138%2F204-F9E300?style=for-the-badge&logo=youtubetv&logoColor=black&labelColor=555555)
+![Streams en línea](https://img.shields.io/badge/streams_en_l%C3%ADnea-132%2F204-F9E300?style=for-the-badge&logo=youtubetv&logoColor=black&labelColor=555555)
 
 [![Atualizar lista IPTV](https://github.com/Juancjc/lista-iptv-bo/actions/workflows/update-iptv.yml/badge.svg)](https://github.com/Juancjc/lista-iptv-bo/actions/workflows/update-iptv.yml)
 [![Testes](https://github.com/Juancjc/lista-iptv-bo/actions/workflows/tests.yml/badge.svg)](https://github.com/Juancjc/lista-iptv-bo/actions/workflows/tests.yml)
@@ -52,10 +52,10 @@ Canales abiertos de **Bolivia** — redes nacionales, canales regionales, TV uni
 | | |
 |---|---|
 | Canales encontrados | **109** |
-| Canales en la lista principal | **82** |
+| Canales en la lista principal | **83** |
 | Canales en línea en la última verificación | **82** |
-| Streams en línea / total | **138 / 204** |
-| Última actualización | **20/12/2026 08:27 (hora de Bolivia, UTC−4)** |
+| Streams en línea / total | **132 / 204** |
+| Última actualización | **20/12/2026 17:41 (hora de Bolivia, UTC−4)** |
 
 ## 📺 Listas M3U
 
@@ -131,14 +131,14 @@ Para agregar un canal, incluye la URL pública en `config/manual.m3u` (con `tvg-
 | As Contenidos | General | — | 🟢 En línea | 1/1 |
 | Asi es mi Pueblo TV | General | — | 🟢 En línea | 2/2 |
 | ATB | General | — | 🟢 En línea | 1/1 |
-| ATB | General | La Paz | 🟢 En línea | 2/3 |
+| ATB | General | La Paz | 🟡 Inestable | 0/3 |
 | Audiokiss | Música | — | 🟢 En línea | 1/1 |
 | Ayni TV | General | — | 🟢 En línea | 1/2 |
 | Bolivia Mix TV | General | — | 🟢 En línea | 1/2 |
 | Bolivia Punto TV | Entretenimiento | — | 🔴 Fuera de línea | 0/1 |
 | Bolivia TV | TV Pública | La Paz | 🟢 En línea | 1/4 |
 | Bolivia TV 7.2 | TV Pública | La Paz | 🔴 Fuera de línea | 0/1 |
-| Bolivision | General | — | 🟢 En línea | 2/2 |
+| Bolivision | General | — | 🟢 En línea | 1/2 |
 | Bolivisión | General | La Paz | 🔴 Fuera de línea | 0/1 |
 | Bolivision Santa Cruz | General | — | 🟢 En línea | 1/2 |
 | Bolivisión Santa Cruz | General | Santa Cruz | 🔴 Fuera de línea | 0/1 |
@@ -163,9 +163,9 @@ Para agregar un canal, incluye la URL pública en `config/manual.m3u` (con `tvg-
 | Entel Gol+ | Deportes | — | 🟢 En línea | 1/1 |
 | F10 | General | — | 🟢 En línea | 2/2 |
 | F10 | General | — | 🟢 En línea | 2/2 |
-| Facetas Deportivas | General | — | 🔴 Fuera de línea | 0/1 |
+| Facetas Deportivas | General | — | 🟢 En línea | 1/1 |
 | FAP TV | General | — | 🟢 En línea | 1/2 |
-| FTV | Deportes | — | 🔴 Fuera de línea | 0/1 |
+| FTV | Deportes | — | 🟢 En línea | 1/1 |
 | Gigavisión | General | — | 🟢 En línea | 2/2 |
 | Gigavisión La Paz | General | La Paz | 🟢 En línea | 3/3 |
 | Gigavisión Santa Cruz | General | Santa Cruz | 🟢 En línea | 2/2 |
@@ -173,7 +173,7 @@ Para agregar un canal, incluye la URL pública en `config/manual.m3u` (con `tvg-
 | GoGoPlayTV | General | — | 🟢 En línea | 2/2 |
 | Imperial TV | General | — | 🟢 En línea | 1/1 |
 | Interactivo Television | General | — | 🟢 En línea | 2/4 |
-| La Exitosa TV Riberalta | General | — | 🟢 En línea | 1/1 |
+| La Exitosa TV Riberalta | General | — | 🔴 Fuera de línea | 0/1 |
 | MegaTV Yacuiba | Entretenimiento | — | 🟢 En línea | 1/1 |
 | Palenque TV | General | — | 🟢 En línea | 2/2 |
 | PAT La Paz | General | La Paz | 🔴 Fuera de línea | 0/1 |
@@ -192,22 +192,22 @@ Para agregar un canal, incluye la URL pública en `config/manual.m3u` (con `tvg-
 | Radio Universitaria San Andrés | Universitario | La Paz | 🟢 En línea | 1/1 |
 | Red ADvenir TV | Religioso | — | 🟢 En línea | 4/4 |
 | Red America TV | General | — | 🟢 En línea | 1/1 |
-| Red CCTV | General | — | 🟢 En línea | 2/3 |
+| Red CCTV | General | — | 🔴 Fuera de línea | 0/3 |
 | Red Rubi | General | — | 🔴 Fuera de línea | 0/1 |
 | Red Siglo XXI | General | — | 🔴 Fuera de línea | 0/1 |
 | Red TV Shop | Compras | — | 🟢 En línea | 2/2 |
 | Red Uno | General | — | 🟢 En línea | 1/2 |
-| Red Uno La Paz | General | La Paz | 🟢 En línea | 3/3 |
+| Red Uno La Paz | General | La Paz | 🟢 En línea | 2/3 |
 | Red Uno Santa Cruz | General | Santa Cruz | 🟢 En línea | 2/3 |
 | RTP | General | La Paz | 🟢 En línea | 5/5 |
-| RTP LPZ | General | — | 🟢 En línea | 1/1 |
+| RTP LPZ | General | — | 🔴 Fuera de línea | 0/1 |
 | SABCO Vision | General | — | 🟢 En línea | 1/1 |
-| Siglo XXI TV | General | — | 🟢 En línea | 2/2 |
+| Siglo XXI TV | General | — | 🟢 En línea | 1/2 |
 | Sol TV | General | — | 🔴 Fuera de línea | 0/2 |
-| SPC Canal 15 | General | — | 🔴 Fuera de línea | 0/2 |
+| SPC Canal 15 | General | — | 🟢 En línea | 1/2 |
 | Sucremanta TV | General | — | 🔴 Fuera de línea | 0/2 |
-| TDT Multimedia | General | — | 🔴 Fuera de línea | 0/2 |
-| Tele 6 | General | — | 🔴 Fuera de línea | 0/2 |
+| TDT Multimedia | General | — | 🟢 En línea | 1/2 |
+| Tele 6 | General | — | 🟢 En línea | 1/2 |
 | Tele Estrella | General | — | 🟢 En línea | 1/2 |
 | Tigo Sports | Deportes | — | 🟢 En línea | 4/4 |
 | TransMedia | General | — | 🔴 Fuera de línea | 0/1 |
@@ -222,8 +222,8 @@ Para agregar un canal, incluye la URL pública en `config/manual.m3u` (con `tvg-
 | Unifranz TV | Universitario | — | 🟢 En línea | 3/3 |
 | Unitel Cochabamba | General | — | 🟢 En línea | 1/3 |
 | Unitel La Paz | General | — | 🟢 En línea | 1/4 |
-| Unitel La Paz | General | La Paz | 🟢 En línea | 1/1 |
-| Unitel Santa Cruz | General | Santa Cruz | 🟢 En línea | 2/3 |
+| Unitel La Paz | General | La Paz | 🔴 Fuera de línea | 0/1 |
+| Unitel Santa Cruz | General | Santa Cruz | 🟢 En línea | 1/3 |
 | Unitel Tarija | General | — | 🟢 En línea | 1/1 |
 | Univalle TV | Universitario | Cochabamba | 🟢 En línea | 2/2 |
 | UPEA TV | Universitario | La Paz | 🟢 En línea | 2/2 |
