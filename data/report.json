@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-20T21:41:00+00:00",
-  "duration_seconds": 46.5,
+  "generated_at": "2026-12-21T05:47:29+00:00",
+  "duration_seconds": 44.1,
   "validation_skipped": false,
   "stats": {
     "channels_total": 109,
-    "channels_main": 83,
-    "channels_online": 82,
+    "channels_main": 79,
+    "channels_online": 78,
     "streams_total": 204,
-    "streams_online": 132
+    "streams_online": 125
   },
   "sources": [
     {
@@ -16,9 +16,9 @@
       "ok": true,
       "from_cache": false,
       "error": null,
-      "entries": 127,
+      "entries": 126,
       "accepted": 87,
-      "rejected": 40
+      "rejected": 39
     },
     {
       "name": "iptv-org-streams-bo",
@@ -103,12 +103,6 @@
       "title": "Disney Channel Latin America (1080p)",
       "url": "http://45.185.163.75:8000/play/a02j/index.m3u8",
       "reason": "canal não boliviano (tvg-id: DisneyChannelLatinAmerica.ar@Panregional)"
-    },
-    {
-      "source": "iptv-org-bo",
-      "title": "Disney Channel Latin America PanregionalHD (1080p)",
-      "url": "http://138.59.227.20:8000/play/a06w/index.m3u8",
-      "reason": "canal não boliviano (tvg-id: DisneyChannelLatinAmerica.ar@PanregionalHD)"
     },
     {
       "source": "iptv-org-bo",
@@ -4355,6 +4349,36 @@
       "error_kind": "transient"
     },
     {
+      "channel": "Cadena A",
+      "url": "http://190.181.61.93:8000/play/a00k/index.m3u8",
+      "error": "HTTP 404",
+      "error_kind": "permanent"
+    },
+    {
+      "channel": "Cadena A",
+      "url": "https://5e50264bd6766.streamlock.net/cadenaa/videocadenaa/chunklist_w512943640.m3u8",
+      "error": "HTTP 404",
+      "error_kind": "permanent"
+    },
+    {
+      "channel": "Cadena A",
+      "url": "https://5fe2654d6127d.streamlock.net/cadenaa/videocadenaa/playlist.m3u8",
+      "error": "HTTP 404",
+      "error_kind": "permanent"
+    },
+    {
+      "channel": "Cadena A",
+      "url": "https://5e50264bd6766.streamlock.net:443/cadenaa/videocadenaa/playlist.m3u8",
+      "error": "HTTP 404",
+      "error_kind": "permanent"
+    },
+    {
+      "channel": "Cadena A",
+      "url": "https://5e50264bd6766.streamlock.net/cadenaa/videocadenaa/chunklist_w512943640.m3u8",
+      "error": "HTTP 404",
+      "error_kind": "permanent"
+    },
+    {
       "channel": "Canal 14 Valle Alto Television",
       "url": "https://stmv1.voxtvhd.com.br/vavizacli/vavizacli/playlist.m3u8",
       "error": "HTTP 403",
@@ -4369,6 +4393,18 @@
     {
       "channel": "Canal 56 Quiero TV",
       "url": "http://45.5.118.152:8000/play/a08z/index.m3u8",
+      "error": "HTTP 404",
+      "error_kind": "permanent"
+    },
+    {
+      "channel": "CEACOM TV",
+      "url": "https://eu1.servers10.com:8081/ceacom/index.m3u8",
+      "error": "HTTP 404",
+      "error_kind": "permanent"
+    },
+    {
+      "channel": "CEACOM TV",
+      "url": "https://eu1.servers10.com:8081/ceacom/tracks-v1a1/mono.m3u8",
       "error": "HTTP 404",
       "error_kind": "permanent"
     },
@@ -4400,6 +4436,12 @@
       "channel": "Gogoplay TV",
       "url": "https://live20.bozztv.com/akamaissh101/ssh101/gogoplay/chunks.m3u8",
       "error": "erro TLS/certificado: ClientConnectorSSLError",
+      "error_kind": "permanent"
+    },
+    {
+      "channel": "Imperial TV",
+      "url": "https://tv.centaurychile.com/imperial/streams/EnCyCiwNLsqEQ2kv2852222720686498.m3u8",
+      "error": "HTTP 404",
       "error_kind": "permanent"
     },
     {
@@ -4457,12 +4499,6 @@
       "error_kind": "permanent"
     },
     {
-      "channel": "Radio Clasica TV",
-      "url": "https://ares.disfrutaenlared.com:1936/clasica/clasica/playlist.m3u8",
-      "error": "HTTP 404",
-      "error_kind": "permanent"
-    },
-    {
       "channel": "Radio Mega TV Amazonia",
       "url": "https://ares.disfrutaenlared.com:1936/megatv/megatv/playlist.m3u8",
       "error": "HTTP 404",
@@ -4478,18 +4514,6 @@
       "channel": "Red CCTV",
       "url": "https://solo.disfrutaenlared.com:1936/redcctv/redcctv/playlist.m3u8",
       "error": "erro TLS/certificado: ClientConnectorCertificateError",
-      "error_kind": "permanent"
-    },
-    {
-      "channel": "Red CCTV",
-      "url": "https://ares.disfrutaenlared.com:1936/redcctv/redcctv/playlist.m3u8",
-      "error": "HTTP 404",
-      "error_kind": "permanent"
-    },
-    {
-      "channel": "Red CCTV",
-      "url": "https://ares.disfrutaenlared.com:1936/redcctv/redcctv/chunklist_w2098818106.m3u8",
-      "error": "HTTP 404",
       "error_kind": "permanent"
     },
     {
@@ -4511,6 +4535,18 @@
       "error_kind": "transient"
     },
     {
+      "channel": "Red Uno",
+      "url": "https://tv.centaurychile.com/interactiva/streams/KIgB6QvZ0L8XaSLd3211668845221245.m3u8",
+      "error": "HTTP 404",
+      "error_kind": "permanent"
+    },
+    {
+      "channel": "Red Uno La Paz",
+      "url": "https://tv.centaurychile.com/interactiva/streams/KIgB6QvZ0L8XaSLd3211668845221245.m3u8",
+      "error": "HTTP 404",
+      "error_kind": "permanent"
+    },
+    {
       "channel": "Red Uno La Paz",
       "url": "http://superxlatino.com:8880/ch4k3p/ZtDsfDB2FvTm/464908",
       "error": "HTTP 404",
@@ -4529,12 +4565,6 @@
       "error_kind": "permanent"
     },
     {
-      "channel": "Siglo XXI TV",
-      "url": "http://190.181.61.93:8000/play/a00b/index.m3u8",
-      "error": "HTTP 404",
-      "error_kind": "permanent"
-    },
-    {
       "channel": "Sol TV",
       "url": "http://190.211.140.91:8081/SVTranscoder/SOLTVabr.stream/playlist.m3u8",
       "error": "falha de rede: Connection timeout to host http://190.211.140.91:8081/SVTranscoder/SOLTVabr.stream/playlist.m3u8",
@@ -4549,6 +4579,12 @@
     {
       "channel": "SPC Canal 15",
       "url": "https://183.giatvcdn.com/giatv/giatv-1762252013SPC/1762252013SPC/playlist.m3u8",
+      "error": "HTTP 404",
+      "error_kind": "permanent"
+    },
+    {
+      "channel": "SPC Canal 15",
+      "url": "https://tv.centaurychile.com/magicatv/streams/22AdscM3Y6Un17Zo4747081346569358.m3u8",
       "error": "HTTP 404",
       "error_kind": "permanent"
     },
