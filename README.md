@@ -12,9 +12,9 @@
 
 <br>
 
-![Canais online](https://img.shields.io/badge/canais_online-88-007934?style=for-the-badge&logo=livechat&logoColor=white)
+![Canais online](https://img.shields.io/badge/canais_online-87-007934?style=for-the-badge&logo=livechat&logoColor=white)
 ![Canais encontrados](https://img.shields.io/badge/canais_encontrados-109-D52B1E?style=for-the-badge&logo=googlechrome&logoColor=white)
-![Streams online](https://img.shields.io/badge/streams_online-139%2F204-F9E300?style=for-the-badge&logo=youtubetv&logoColor=black&labelColor=555555)
+![Streams online](https://img.shields.io/badge/streams_online-137%2F204-F9E300?style=for-the-badge&logo=youtubetv&logoColor=black&labelColor=555555)
 
 [![Atualizar lista IPTV](https://github.com/Juancjc/lista-iptv-bo/actions/workflows/update-iptv.yml/badge.svg)](https://github.com/Juancjc/lista-iptv-bo/actions/workflows/update-iptv.yml)
 [![Testes](https://github.com/Juancjc/lista-iptv-bo/actions/workflows/tests.yml/badge.svg)](https://github.com/Juancjc/lista-iptv-bo/actions/workflows/tests.yml)
@@ -52,10 +52,10 @@ Canais abertos da **Bolívia** — redes nacionais, emissoras regionais, TVs uni
 | | |
 |---|---|
 | Canais encontrados | **109** |
-| Canais na lista principal | **89** |
-| Canais online na última verificação | **88** |
-| Streams online / total | **139 / 204** |
-| Última atualização | **21/12/2026 11:33 (horário da Bolívia, UTC−4)** |
+| Canais na lista principal | **88** |
+| Canais online na última verificação | **87** |
+| Streams online / total | **137 / 204** |
+| Última atualização | **21/12/2026 20:42 (horário da Bolívia, UTC−4)** |
 
 ## 📺 Listas M3U
 
@@ -131,7 +131,7 @@ Para adicionar um canal, inclua a URL pública em `config/manual.m3u` (com `tvg-
 | As Contenidos | Geral | — | 🟢 Online | 1/1 |
 | Asi es mi Pueblo TV | Geral | — | 🟢 Online | 2/2 |
 | ATB | Geral | — | 🟢 Online | 1/1 |
-| ATB | Geral | La Paz | 🟡 Instável | 0/3 |
+| ATB | Geral | La Paz | 🟢 Online | 1/3 |
 | Audiokiss | Música | — | 🟢 Online | 1/1 |
 | Ayni TV | Geral | — | 🟢 Online | 1/2 |
 | Bolivia Mix TV | Geral | — | 🟢 Online | 1/2 |
@@ -164,7 +164,7 @@ Para adicionar um canal, inclua a URL pública em `config/manual.m3u` (com `tvg-
 | F10 | Geral | — | 🟢 Online | 2/2 |
 | F10 | Geral | — | 🟢 Online | 2/2 |
 | Facetas Deportivas | Geral | — | 🟢 Online | 1/1 |
-| FAP TV | Geral | — | 🟢 Online | 1/2 |
+| FAP TV | Geral | — | 🔴 Offline | 0/2 |
 | FTV | Esportes | — | 🟢 Online | 1/1 |
 | Gigavisión | Geral | — | 🟢 Online | 2/2 |
 | Gigavisión La Paz | Geral | La Paz | 🟢 Online | 3/3 |
@@ -175,7 +175,7 @@ Para adicionar um canal, inclua a URL pública em `config/manual.m3u` (com `tvg-
 | Interactivo Television | Geral | — | 🟢 Online | 2/4 |
 | La Exitosa TV Riberalta | Geral | — | 🔴 Offline | 0/1 |
 | MegaTV Yacuiba | Entretenimento | — | 🟢 Online | 1/1 |
-| Palenque TV | Geral | — | 🟢 Online | 1/2 |
+| Palenque TV | Geral | — | 🟢 Online | 2/2 |
 | PAT La Paz | Geral | La Paz | 🔴 Offline | 0/1 |
 | PAT Santa Cruz | Geral | Santa Cruz | 🟢 Online | 1/2 |
 | Pi Media TV | Geral | — | 🔴 Offline | 0/1 |
@@ -204,7 +204,7 @@ Para adicionar um canal, inclua a URL pública em `config/manual.m3u` (com `tvg-
 | SABCO Vision | Geral | — | 🟢 Online | 1/1 |
 | Siglo XXI TV | Geral | — | 🟢 Online | 2/2 |
 | Sol TV | Geral | — | 🔴 Offline | 0/2 |
-| SPC Canal 15 | Geral | — | 🟢 Online | 2/2 |
+| SPC Canal 15 | Geral | — | 🟢 Online | 1/2 |
 | Sucremanta TV | Geral | — | 🟢 Online | 1/2 |
 | TDT Multimedia | Geral | — | 🟢 Online | 1/2 |
 | Tele 6 | Geral | — | 🟢 Online | 1/2 |
@@ -225,7 +225,7 @@ Para adicionar um canal, inclua a URL pública em `config/manual.m3u` (com `tvg-
 | Unitel La Paz | Geral | La Paz | 🔴 Offline | 0/1 |
 | Unitel Santa Cruz | Geral | Santa Cruz | 🟢 Online | 1/3 |
 | Unitel Tarija | Geral | — | 🟢 Online | 1/1 |
-| Univalle TV | Universitário | Cochabamba | 🟢 Online | 2/2 |
+| Univalle TV | Universitário | Cochabamba | 🟡 Instável | 0/2 |
 | UPEA TV | Universitário | La Paz | 🟢 Online | 2/2 |
 | Vos TV | Geral | — | 🟢 Online | 2/4 |
 | VTV Canal 17 | Religioso | — | 🟢 Online | 1/3 |

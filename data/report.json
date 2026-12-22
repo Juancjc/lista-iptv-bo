@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-21T15:33:29+00:00",
-  "duration_seconds": 48.9,
+  "generated_at": "2026-12-22T00:42:42+00:00",
+  "duration_seconds": 51.8,
   "validation_skipped": false,
   "stats": {
     "channels_total": 109,
-    "channels_main": 89,
-    "channels_online": 88,
+    "channels_main": 88,
+    "channels_online": 87,
     "streams_total": 204,
-    "streams_online": 139
+    "streams_online": 137
   },
   "sources": [
     {
@@ -1464,15 +1464,9 @@
     },
     {
       "channel": "ATB",
-      "url": "https://stream.atb.com.bo/live/daniel/index.m3u8",
-      "error": "falha de rede: Connection timeout to host https://stream.atb.com.bo/live/daniel/index.m3u8",
-      "error_kind": "transient"
-    },
-    {
-      "channel": "ATB",
       "url": "http://186.121.206.197/live/daniel/index.m3u8",
-      "error": "falha de rede: Connection timeout to host http://186.121.206.197/live/daniel/index.m3u8",
-      "error_kind": "transient"
+      "error": "HTTP 404",
+      "error_kind": "permanent"
     },
     {
       "channel": "ATB",
@@ -1578,9 +1572,15 @@
     },
     {
       "channel": "FAP TV",
-      "url": "https://nd106.republicaservers.com/hls/c7284/index.m3u8",
-      "error": "playlist HLS inválida: sem segmentos (#EXTINF) nem variantes",
+      "url": "https://edge.enhdtv.com/faptv/index.m3u8",
+      "error": "HTTP 404",
       "error_kind": "permanent"
+    },
+    {
+      "channel": "FAP TV",
+      "url": "https://nd106.republicaservers.com/hls/c7284/index.m3u8",
+      "error": "falha de rede: Connection timeout to host https://nd106.republicaservers.com/hls/c7284/index.m3u8",
+      "error_kind": "transient"
     },
     {
       "channel": "Gogoplay TV",
@@ -1603,12 +1603,6 @@
     {
       "channel": "La Exitosa TV Riberalta",
       "url": "https://ares.disfrutaenlared.com:1936/exitosa/exitosa/playlist.m3u8",
-      "error": "HTTP 404",
-      "error_kind": "permanent"
-    },
-    {
-      "channel": "Palenque TV",
-      "url": "https://tv.bitstreaming.net:3234/live/palenquetvlive.m3u8",
       "error": "HTTP 404",
       "error_kind": "permanent"
     },
@@ -1699,12 +1693,18 @@
     {
       "channel": "Sol TV",
       "url": "http://190.211.140.91:8081/SVTranscoder/SOLTVabr.stream/playlist.m3u8",
-      "error": "falha de rede: Connection timeout to host http://190.211.140.91:8081/SVTranscoder/SOLTVabr.stream/playlist.m3u8",
+      "error": "falha de rede: Cannot connect to host 190.211.140.91:8081 ssl:default [Connect call failed ('190.211.140.91', 8081)]",
       "error_kind": "transient"
     },
     {
       "channel": "Sol TV",
       "url": "https://edge.enhdtv.com/soltv/index.m3u8",
+      "error": "HTTP 404",
+      "error_kind": "permanent"
+    },
+    {
+      "channel": "SPC Canal 15",
+      "url": "https://tv.centaurychile.com/magicatv/streams/22AdscM3Y6Un17Zo4747081346569358.m3u8",
       "error": "HTTP 404",
       "error_kind": "permanent"
     },
@@ -1797,6 +1797,18 @@
       "url": "https://mdstrm.com/live-stream-playlist/692b7e7ac84183fcf9e3462d.m3u8",
       "error": "HTTP 403",
       "error_kind": "permanent"
+    },
+    {
+      "channel": "Univalle TV",
+      "url": "https://master.tucableip.com/univalletv/playlist.m3u8",
+      "error": "HTTP 503",
+      "error_kind": "transient"
+    },
+    {
+      "channel": "Univalle TV",
+      "url": "https://master.tucableip.com/univalletv/tracks-v1a1/mono.ts.m3u8",
+      "error": "HTTP 503",
+      "error_kind": "transient"
     },
     {
       "channel": "Vos TV",
