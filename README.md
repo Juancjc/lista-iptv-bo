@@ -12,9 +12,9 @@
 
 <br>
 
-![Canais online](https://img.shields.io/badge/canais_online-89-007934?style=for-the-badge&logo=livechat&logoColor=white)
+![Canais online](https://img.shields.io/badge/canais_online-88-007934?style=for-the-badge&logo=livechat&logoColor=white)
 ![Canais encontrados](https://img.shields.io/badge/canais_encontrados-109-D52B1E?style=for-the-badge&logo=googlechrome&logoColor=white)
-![Streams online](https://img.shields.io/badge/streams_online-144%2F204-F9E300?style=for-the-badge&logo=youtubetv&logoColor=black&labelColor=555555)
+![Streams online](https://img.shields.io/badge/streams_online-139%2F204-F9E300?style=for-the-badge&logo=youtubetv&logoColor=black&labelColor=555555)
 
 [![Atualizar lista IPTV](https://github.com/Juancjc/lista-iptv-bo/actions/workflows/update-iptv.yml/badge.svg)](https://github.com/Juancjc/lista-iptv-bo/actions/workflows/update-iptv.yml)
 [![Testes](https://github.com/Juancjc/lista-iptv-bo/actions/workflows/tests.yml/badge.svg)](https://github.com/Juancjc/lista-iptv-bo/actions/workflows/tests.yml)
@@ -53,9 +53,9 @@ Canais abertos da **Bolívia** — redes nacionais, emissoras regionais, TVs uni
 |---|---|
 | Canais encontrados | **109** |
 | Canais na lista principal | **89** |
-| Canais online na última verificação | **89** |
-| Streams online / total | **144 / 204** |
-| Última atualização | **23/12/2026 09:56 (horário da Bolívia, UTC−4)** |
+| Canais online na última verificação | **88** |
+| Streams online / total | **139 / 204** |
+| Última atualização | **23/12/2026 19:03 (horário da Bolívia, UTC−4)** |
 
 ## 📺 Listas M3U
 
@@ -135,7 +135,7 @@ Para adicionar um canal, inclua a URL pública em `config/manual.m3u` (com `tvg-
 | Audiokiss | Música | — | 🟢 Online | 1/1 |
 | Ayni TV | Geral | — | 🟢 Online | 1/2 |
 | Bolivia Mix TV | Geral | — | 🟢 Online | 1/2 |
-| Bolivia Punto TV | Entretenimento | — | 🟢 Online | 1/1 |
+| Bolivia Punto TV | Entretenimento | — | 🔴 Offline | 0/1 |
 | Bolivia TV | TV Pública | La Paz | 🟢 Online | 1/4 |
 | Bolivia TV 7.2 | TV Pública | La Paz | 🔴 Offline | 0/1 |
 | Bolivision | Geral | — | 🟢 Online | 1/2 |
@@ -188,7 +188,7 @@ Para adicionar um canal, inclua a URL pública em `config/manual.m3u` (com `tvg-
 | Radio Clasica TV | Música | — | 🟢 Online | 1/1 |
 | Radio Kollasuyo | Geral | — | 🟢 Online | 1/1 |
 | Radio Mega TV Amazonia | Geral | — | 🟢 Online | 1/1 |
-| Radio TV Mega | Geral | — | 🔴 Offline | 0/1 |
+| Radio TV Mega | Geral | — | 🟢 Online | 1/1 |
 | Radio Universitaria San Andrés | Universitário | La Paz | 🟢 Online | 1/1 |
 | Red ADvenir TV | Religioso | — | 🟢 Online | 3/4 |
 | Red America TV | Geral | — | 🟢 Online | 1/1 |
@@ -220,12 +220,12 @@ Para adicionar um canal, inclua a URL pública em `config/manual.m3u` (com `tvg-
 | UMSA TVU Internacional | Universitário | La Paz | 🟢 Online | 2/2 |
 | UMSA TVU La Paz | Universitário | La Paz | 🟢 Online | 4/5 |
 | Unifranz TV | Universitário | — | 🟢 Online | 3/3 |
-| Unitel Cochabamba | Geral | — | 🟢 Online | 2/3 |
-| Unitel La Paz | Geral | — | 🟢 Online | 2/4 |
+| Unitel Cochabamba | Geral | — | 🟢 Online | 1/3 |
+| Unitel La Paz | Geral | — | 🟢 Online | 1/4 |
 | Unitel La Paz | Geral | La Paz | 🔴 Offline | 0/1 |
-| Unitel Santa Cruz | Geral | Santa Cruz | 🟢 Online | 2/3 |
+| Unitel Santa Cruz | Geral | Santa Cruz | 🟢 Online | 1/3 |
 | Unitel Tarija | Geral | — | 🟢 Online | 1/1 |
-| Univalle TV | Universitário | Cochabamba | 🟢 Online | 2/2 |
+| Univalle TV | Universitário | Cochabamba | 🟡 Instável | 0/2 |
 | UPEA TV | Universitário | La Paz | 🟢 Online | 2/2 |
 | Vos TV | Geral | — | 🟢 Online | 2/4 |
 | VTV Canal 17 | Religioso | — | 🟢 Online | 1/3 |
