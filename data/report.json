@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-24T14:00:47+00:00",
-  "duration_seconds": 50.1,
+  "generated_at": "2026-12-24T23:00:19+00:00",
+  "duration_seconds": 47.3,
   "validation_skipped": false,
   "stats": {
     "channels_total": 109,
-    "channels_main": 87,
-    "channels_online": 87,
+    "channels_main": 86,
+    "channels_online": 86,
     "streams_total": 204,
-    "streams_online": 142
+    "streams_online": 139
   },
   "sources": [
     {
@@ -16,8 +16,8 @@
       "ok": true,
       "from_cache": false,
       "error": null,
-      "entries": 126,
-      "accepted": 87,
+      "entries": 125,
+      "accepted": 86,
       "rejected": 39
     },
     {
@@ -26,8 +26,8 @@
       "ok": true,
       "from_cache": false,
       "error": null,
-      "entries": 152,
-      "accepted": 149,
+      "entries": 151,
+      "accepted": 148,
       "rejected": 3
     },
     {
@@ -148,8 +148,8 @@
     },
     {
       "source": "iptv-org-bo",
-      "title": "ESPN 5 Latin America (1080p)",
-      "url": "http://181.78.12.119:16123/play/ch19/index.m3u8",
+      "title": "ESPN 5 Latin America (720p)",
+      "url": "https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/espn5-mux/playlist.m3u8",
       "reason": "canal não boliviano (tvg-id: ESPN5LatinAmerica.us@South)"
     },
     {
@@ -1559,12 +1559,6 @@
       "error_kind": "permanent"
     },
     {
-      "channel": "Cosmos TV",
-      "url": "https://tv.mediacp.eu:19360/cosmos/cosmos.m3u8",
-      "error": "HTTP 404",
-      "error_kind": "permanent"
-    },
-    {
       "channel": "CTV Bolivia",
       "url": "https://streaming.ctvbolivia.com/hlsweb/ctv.m3u8",
       "error": "HTTP 404",
@@ -1631,14 +1625,14 @@
       "error_kind": "permanent"
     },
     {
-      "channel": "Radio TV Mega",
-      "url": "https://183.giatvcdn.com/ssh101/ssh101/radiotvmega26/playlist.m3u8",
+      "channel": "Red ADvenir TV",
+      "url": "https://streamer1.streamhost.org/salive/GMIredadvenirHD/chunklist_w1951046431.m3u8",
       "error": "HTTP 404",
       "error_kind": "permanent"
     },
     {
-      "channel": "Red ADvenir TV",
-      "url": "https://streamer1.streamhost.org/salive/GMIredadvenirHD/chunklist_w1951046431.m3u8",
+      "channel": "Red America TV",
+      "url": "https://edge.enhdtv.com/redamerica/index.m3u8",
       "error": "HTTP 404",
       "error_kind": "permanent"
     },
@@ -1679,6 +1673,12 @@
       "error_kind": "transient"
     },
     {
+      "channel": "RTP",
+      "url": "http://186.33.57.100:8000/play/a2sn/index.m3u8",
+      "error": "HTTP 404",
+      "error_kind": "permanent"
+    },
+    {
       "channel": "RTP LPZ",
       "url": "http://superxlatino.com:8880/ch4k3p/ZtDsfDB2FvTm/464952",
       "error": "HTTP 404",
@@ -1710,15 +1710,15 @@
     },
     {
       "channel": "Tele 6",
-      "url": "https://183.giatvcdn.com/ssh101/ssh101/tele6/playlist.m3u8",
-      "error": "HTTP 404",
-      "error_kind": "permanent"
-    },
-    {
-      "channel": "Tele 6",
       "url": "https://lbgo.bozztv.com/ssh101/ssh101/tele6/playlist.m3u8",
       "error": "falha de rede: Cannot connect to host lbgo.bozztv.com:443 ssl:default [Name or service not known]",
       "error_kind": "transient"
+    },
+    {
+      "channel": "Tele Estrella",
+      "url": "https://edge.enhdtv.com/teleestrella/index.m3u8",
+      "error": "HTTP 404",
+      "error_kind": "permanent"
     },
     {
       "channel": "Tele Estrella",
@@ -1734,9 +1734,27 @@
     },
     {
       "channel": "TV Off",
+      "url": "https://edge.enhdtv.com/tvoff/index.m3u8",
+      "error": "HTTP 404",
+      "error_kind": "permanent"
+    },
+    {
+      "channel": "TV Off",
+      "url": "https://edge.enhdtv.com/tvoff/tracks-v1a1/mono.m3u8",
+      "error": "HTTP 404",
+      "error_kind": "permanent"
+    },
+    {
+      "channel": "TV Off",
       "url": "https://s4.tvdatta.com:3449/live/tvofflive.m3u8",
       "error": "falha de rede: Cannot connect to host s4.tvdatta.com:3449 ssl:default [Connect call failed ('192.99.42.223', 3449)]",
       "error_kind": "transient"
+    },
+    {
+      "channel": "TV Show Oruro",
+      "url": "http://tv.istbolivia.com:1935/tvshow/tvshow/playlist.m3u8",
+      "error": "HTTP 404",
+      "error_kind": "permanent"
     },
     {
       "channel": "UMSA TVU La Paz",
