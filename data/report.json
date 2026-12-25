@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-25T13:56:21+00:00",
-  "duration_seconds": 47.3,
+  "generated_at": "2026-12-25T23:00:23+00:00",
+  "duration_seconds": 50.5,
   "validation_skipped": false,
   "stats": {
     "channels_total": 109,
-    "channels_main": 83,
-    "channels_online": 83,
+    "channels_main": 84,
+    "channels_online": 84,
     "streams_total": 204,
-    "streams_online": 135
+    "streams_online": 136
   },
   "sources": [
     {
@@ -1725,12 +1725,6 @@
       "url": "https://lbgo.bozztv.com/ssh101/ssh101/ok2026/playlist.m3u8",
       "error": "falha de rede: Cannot connect to host lbgo.bozztv.com:443 ssl:default [Name or service not known]",
       "error_kind": "transient"
-    },
-    {
-      "channel": "TDT Multimedia",
-      "url": "https://video01.brascast.com/juan6318/juan6318/playlist.m3u8",
-      "error": "HTTP 404",
-      "error_kind": "permanent"
     },
     {
       "channel": "TDT Multimedia",

@@ -12,9 +12,9 @@
 
 <br>
 
-![Canales en línea](https://img.shields.io/badge/canales_en_l%C3%ADnea-83-007934?style=for-the-badge&logo=livechat&logoColor=white)
+![Canales en línea](https://img.shields.io/badge/canales_en_l%C3%ADnea-84-007934?style=for-the-badge&logo=livechat&logoColor=white)
 ![Canales encontrados](https://img.shields.io/badge/canales_encontrados-109-D52B1E?style=for-the-badge&logo=googlechrome&logoColor=white)
-![Streams en línea](https://img.shields.io/badge/streams_en_l%C3%ADnea-135%2F204-F9E300?style=for-the-badge&logo=youtubetv&logoColor=black&labelColor=555555)
+![Streams en línea](https://img.shields.io/badge/streams_en_l%C3%ADnea-136%2F204-F9E300?style=for-the-badge&logo=youtubetv&logoColor=black&labelColor=555555)
 
 [![Atualizar lista IPTV](https://github.com/Juancjc/lista-iptv-bo/actions/workflows/update-iptv.yml/badge.svg)](https://github.com/Juancjc/lista-iptv-bo/actions/workflows/update-iptv.yml)
 [![Testes](https://github.com/Juancjc/lista-iptv-bo/actions/workflows/tests.yml/badge.svg)](https://github.com/Juancjc/lista-iptv-bo/actions/workflows/tests.yml)
@@ -52,10 +52,10 @@ Canales abiertos de **Bolivia** — redes nacionales, canales regionales, TV uni
 | | |
 |---|---|
 | Canales encontrados | **109** |
-| Canales en la lista principal | **83** |
-| Canales en línea en la última verificación | **83** |
-| Streams en línea / total | **135 / 204** |
-| Última actualización | **25/12/2026 09:56 (hora de Bolivia, UTC−4)** |
+| Canales en la lista principal | **84** |
+| Canales en línea en la última verificación | **84** |
+| Streams en línea / total | **136 / 204** |
+| Última actualización | **25/12/2026 19:00 (hora de Bolivia, UTC−4)** |
 
 ## 📺 Listas M3U
 
@@ -206,7 +206,7 @@ Para agregar un canal, incluye la URL pública en `config/manual.m3u` (con `tvg-
 | Sol TV | General | — | 🔴 Fuera de línea | 0/2 |
 | SPC Canal 15 | General | — | 🟢 En línea | 1/2 |
 | Sucremanta TV | General | — | 🟢 En línea | 1/2 |
-| TDT Multimedia | General | — | 🔴 Fuera de línea | 0/2 |
+| TDT Multimedia | General | — | 🟢 En línea | 1/2 |
 | Tele 6 | General | — | 🟢 En línea | 1/2 |
 | Tele Estrella | General | — | 🔴 Fuera de línea | 0/2 |
 | Tigo Sports | Deportes | — | 🟢 En línea | 4/4 |
