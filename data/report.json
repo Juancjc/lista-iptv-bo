@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-25T23:00:23+00:00",
-  "duration_seconds": 50.5,
+  "generated_at": "2026-12-26T06:00:21+00:00",
+  "duration_seconds": 44.9,
   "validation_skipped": false,
   "stats": {
     "channels_total": 109,
-    "channels_main": 84,
-    "channels_online": 84,
+    "channels_main": 75,
+    "channels_online": 74,
     "streams_total": 204,
-    "streams_online": 136
+    "streams_online": 119
   },
   "sources": [
     {
@@ -65,7 +65,7 @@
     {
       "source": "iptv-org-bo",
       "title": "A&E Latin America (1080p)",
-      "url": "http://138.121.15.230:9002/A&E/index.m3u8",
+      "url": "http://38.250.174.39:8199/play/a012/index.m3u8",
       "reason": "canal não boliviano (tvg-id: AELatinAmerica.us@Panregional)"
     },
     {
@@ -77,7 +77,7 @@
     {
       "source": "iptv-org-bo",
       "title": "AXN Latin America Andes (1080p)",
-      "url": "http://181.78.8.199:8000/play/a0cu/index.m3u8",
+      "url": "http://38.250.174.39:8199/play/a03e/index.m3u8",
       "reason": "canal não boliviano (tvg-id: AXNLatinAmerica.us@Andes)"
     },
     {
@@ -89,13 +89,13 @@
     {
       "source": "iptv-org-bo",
       "title": "Cinecanal Pacific (1080p)",
-      "url": "http://138.121.15.230:9002/CINECANAL/index.m3u8",
+      "url": "http://38.250.174.39:8199/play/a03c/index.m3u8",
       "reason": "canal não boliviano (tvg-id: Cinecanal.us@Pacific)"
     },
     {
       "source": "iptv-org-bo",
       "title": "Comedy Central Latin America (1080p)",
-      "url": "http://190.93.224.42/COMEDY-CENTRAL/index.m3u8",
+      "url": "http://38.250.174.39:8199/play/a01d/index.m3u8",
       "reason": "canal não boliviano (tvg-id: ComedyCentralLatinAmerica.us@Panregional)"
     },
     {
@@ -107,7 +107,7 @@
     {
       "source": "iptv-org-bo",
       "title": "Disney Channel Latin America (1080p)",
-      "url": "http://45.185.163.75:8000/play/a02j/index.m3u8",
+      "url": "http://38.250.174.39:8199/play/a03h/index.m3u8",
       "reason": "canal não boliviano (tvg-id: DisneyChannelLatinAmerica.ar@Panregional)"
     },
     {
@@ -251,7 +251,7 @@
     {
       "source": "iptv-org-bo",
       "title": "Studio Universal Latin America (1080p)",
-      "url": "http://138.121.15.230:9002/STUDIO-UNIVERSAL/index.m3u8",
+      "url": "http://38.250.174.39:8199/play/a010/index.m3u8",
       "reason": "canal não boliviano (tvg-id: StudioUniversalLatinAmerica.us@Panregional)"
     },
     {
@@ -281,7 +281,7 @@
     {
       "source": "iptv-org-bo",
       "title": "Universal TV Latin America (1080p)",
-      "url": "http://138.121.15.230:9002/UNIVERSAL-CHANNEL/index.m3u8",
+      "url": "http://38.250.174.39:8199/play/a01f/index.m3u8",
       "reason": "canal não boliviano (tvg-id: UniversalTVLatinAmerica.us@Panregional)"
     },
     {
@@ -1524,6 +1524,12 @@
     },
     {
       "channel": "Bolivision Santa Cruz",
+      "url": "http://200.50.155.180:8010/play/BOLIVISIONHD/index.m3u8",
+      "error": "falha de rede: Cannot connect to host 200.50.155.180:8010 ssl:default [Connect call failed ('200.50.155.180', 8010)]",
+      "error_kind": "transient"
+    },
+    {
+      "channel": "Bolivision Santa Cruz",
       "url": "https://d1mws3umreue1g.cloudfront.net/index.m3u8",
       "error": "HTTP 403",
       "error_kind": "permanent"
@@ -1533,6 +1539,36 @@
       "url": "https://alba-bo-bolivision-upptv.stream.mediatiquestream.com/index.m3u8",
       "error": "falha de rede: Cannot connect to host alba-bo-bolivision-upptv.stream.mediatiquestream.com:443 ssl:default [Name or service not known]",
       "error_kind": "transient"
+    },
+    {
+      "channel": "Cadena A",
+      "url": "http://190.181.61.93:8000/play/a00k/index.m3u8",
+      "error": "HTTP 404",
+      "error_kind": "permanent"
+    },
+    {
+      "channel": "Cadena A",
+      "url": "https://5e50264bd6766.streamlock.net/cadenaa/videocadenaa/chunklist_w512943640.m3u8",
+      "error": "HTTP 404",
+      "error_kind": "permanent"
+    },
+    {
+      "channel": "Cadena A",
+      "url": "https://5fe2654d6127d.streamlock.net/cadenaa/videocadenaa/playlist.m3u8",
+      "error": "HTTP 404",
+      "error_kind": "permanent"
+    },
+    {
+      "channel": "Cadena A",
+      "url": "https://5e50264bd6766.streamlock.net:443/cadenaa/videocadenaa/playlist.m3u8",
+      "error": "HTTP 404",
+      "error_kind": "permanent"
+    },
+    {
+      "channel": "Cadena A",
+      "url": "https://5e50264bd6766.streamlock.net/cadenaa/videocadenaa/chunklist_w512943640.m3u8",
+      "error": "HTTP 404",
+      "error_kind": "permanent"
     },
     {
       "channel": "Canal 14 Valle Alto Television",
@@ -1549,6 +1585,18 @@
     {
       "channel": "Canal 56 Quiero TV",
       "url": "http://45.5.118.152:8000/play/a08z/index.m3u8",
+      "error": "HTTP 404",
+      "error_kind": "permanent"
+    },
+    {
+      "channel": "CEACOM TV",
+      "url": "https://eu1.servers10.com:8081/ceacom/index.m3u8",
+      "error": "HTTP 404",
+      "error_kind": "permanent"
+    },
+    {
+      "channel": "CEACOM TV",
+      "url": "https://eu1.servers10.com:8081/ceacom/tracks-v1a1/mono.m3u8",
       "error": "HTTP 404",
       "error_kind": "permanent"
     },
@@ -1637,6 +1685,18 @@
       "error_kind": "permanent"
     },
     {
+      "channel": "Radio Clasica TV",
+      "url": "https://ares.disfrutaenlared.com:1936/clasica/clasica/playlist.m3u8",
+      "error": "HTTP 404",
+      "error_kind": "permanent"
+    },
+    {
+      "channel": "Radio Mega TV Amazonia",
+      "url": "https://ares.disfrutaenlared.com:1936/megatv/megatv/playlist.m3u8",
+      "error": "HTTP 404",
+      "error_kind": "permanent"
+    },
+    {
       "channel": "Radio TV Mega",
       "url": "https://183.giatvcdn.com/ssh101/ssh101/radiotvmega26/playlist.m3u8",
       "error": "HTTP 404",
@@ -1679,6 +1739,18 @@
       "error_kind": "transient"
     },
     {
+      "channel": "Red Uno",
+      "url": "https://tv.centaurychile.com/interactiva/streams/KIgB6QvZ0L8XaSLd3211668845221245.m3u8",
+      "error": "HTTP 404",
+      "error_kind": "permanent"
+    },
+    {
+      "channel": "Red Uno La Paz",
+      "url": "https://tv.centaurychile.com/interactiva/streams/KIgB6QvZ0L8XaSLd3211668845221245.m3u8",
+      "error": "HTTP 404",
+      "error_kind": "permanent"
+    },
+    {
       "channel": "Red Uno La Paz",
       "url": "http://superxlatino.com:8880/ch4k3p/ZtDsfDB2FvTm/464908",
       "error": "HTTP 404",
@@ -1697,12 +1769,6 @@
       "error_kind": "permanent"
     },
     {
-      "channel": "Siglo XXI TV",
-      "url": "https://edge.enhdtv.com/sigloxxi/index.m3u8",
-      "error": "HTTP 404",
-      "error_kind": "permanent"
-    },
-    {
       "channel": "Sol TV",
       "url": "http://190.211.140.91:8081/SVTranscoder/SOLTVabr.stream/playlist.m3u8",
       "error": "falha de rede: Connection timeout to host http://190.211.140.91:8081/SVTranscoder/SOLTVabr.stream/playlist.m3u8",
@@ -1716,7 +1782,19 @@
     },
     {
       "channel": "SPC Canal 15",
+      "url": "https://183.giatvcdn.com/giatv/giatv-1762252013SPC/1762252013SPC/playlist.m3u8",
+      "error": "HTTP 404",
+      "error_kind": "permanent"
+    },
+    {
+      "channel": "SPC Canal 15",
       "url": "https://tv.centaurychile.com/magicatv/streams/22AdscM3Y6Un17Zo4747081346569358.m3u8",
+      "error": "HTTP 404",
+      "error_kind": "permanent"
+    },
+    {
+      "channel": "Sucremanta TV",
+      "url": "https://183.giatvcdn.com/ssh101/ssh101/ok2026/playlist.m3u8",
       "error": "HTTP 404",
       "error_kind": "permanent"
     },
@@ -1725,6 +1803,12 @@
       "url": "https://lbgo.bozztv.com/ssh101/ssh101/ok2026/playlist.m3u8",
       "error": "falha de rede: Cannot connect to host lbgo.bozztv.com:443 ssl:default [Name or service not known]",
       "error_kind": "transient"
+    },
+    {
+      "channel": "TDT Multimedia",
+      "url": "https://video01.brascast.com/juan6318/juan6318/playlist.m3u8",
+      "error": "HTTP 404",
+      "error_kind": "permanent"
     },
     {
       "channel": "TDT Multimedia",
@@ -1787,6 +1871,18 @@
       "error_kind": "transient"
     },
     {
+      "channel": "Unitel Cochabamba",
+      "url": "https://mdstrm.com/live-stream-playlist/691f2aeb5ac95d286c49af8d.m3u8",
+      "error": "HTTP 403",
+      "error_kind": "permanent"
+    },
+    {
+      "channel": "Unitel La Paz",
+      "url": "https://mdstrm.com/live-stream-playlist/6928b14aaa768aad947bf65d.m3u8",
+      "error": "HTTP 403",
+      "error_kind": "permanent"
+    },
+    {
       "channel": "Unitel La Paz",
       "url": "http://190.60.39.195:8000/play/a01r/index.m3u8",
       "error": "HTTP 404",
@@ -1808,6 +1904,12 @@
       "channel": "Unitel Santa Cruz",
       "url": "http://190.181.61.93:8000/play/a00r/index.m3u8",
       "error": "HTTP 404",
+      "error_kind": "permanent"
+    },
+    {
+      "channel": "Unitel Santa Cruz",
+      "url": "https://mdstrm.com/live-stream-playlist/692b7e7ac84183fcf9e3462d.m3u8",
+      "error": "HTTP 403",
       "error_kind": "permanent"
     },
     {
