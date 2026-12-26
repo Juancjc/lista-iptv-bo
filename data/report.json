@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-26T13:15:16+00:00",
-  "duration_seconds": 48.1,
+  "generated_at": "2026-12-26T21:56:49+00:00",
+  "duration_seconds": 49.8,
   "validation_skipped": false,
   "stats": {
     "channels_total": 109,
-    "channels_main": 84,
-    "channels_online": 83,
+    "channels_main": 83,
+    "channels_online": 82,
     "streams_total": 204,
-    "streams_online": 134
+    "streams_online": 132
   },
   "sources": [
     {
@@ -1643,6 +1643,12 @@
       "error_kind": "permanent"
     },
     {
+      "channel": "Radio TV Mega",
+      "url": "https://183.giatvcdn.com/ssh101/ssh101/radiotvmega26/playlist.m3u8",
+      "error": "HTTP 404",
+      "error_kind": "permanent"
+    },
+    {
       "channel": "Red ADvenir TV",
       "url": "https://streamer1.streamhost.org/salive/GMIredadvenirHD/chunklist_w1951046431.m3u8",
       "error": "HTTP 404",
@@ -1699,7 +1705,7 @@
     {
       "channel": "Sol TV",
       "url": "http://190.211.140.91:8081/SVTranscoder/SOLTVabr.stream/playlist.m3u8",
-      "error": "falha de rede: Connection timeout to host http://190.211.140.91:8081/SVTranscoder/SOLTVabr.stream/playlist.m3u8",
+      "error": "falha de rede: Cannot connect to host 190.211.140.91:8081 ssl:default [Connect call failed ('190.211.140.91', 8081)]",
       "error_kind": "transient"
     },
     {
@@ -1709,8 +1715,8 @@
       "error_kind": "permanent"
     },
     {
-      "channel": "Sucremanta TV",
-      "url": "https://183.giatvcdn.com/ssh101/ssh101/ok2026/playlist.m3u8",
+      "channel": "SPC Canal 15",
+      "url": "https://183.giatvcdn.com/giatv/giatv-1762252013SPC/1762252013SPC/playlist.m3u8",
       "error": "HTTP 404",
       "error_kind": "permanent"
     },
@@ -1767,6 +1773,12 @@
       "url": "https://s4.tvdatta.com:3449/live/tvofflive.m3u8",
       "error": "falha de rede: Cannot connect to host s4.tvdatta.com:3449 ssl:default [Connect call failed ('192.99.42.223', 3449)]",
       "error_kind": "transient"
+    },
+    {
+      "channel": "TV Show Oruro",
+      "url": "http://tv.istbolivia.com:1935/tvshow/tvshow/playlist.m3u8",
+      "error": "HTTP 404",
+      "error_kind": "permanent"
     },
     {
       "channel": "UMSA TVU La Paz",
