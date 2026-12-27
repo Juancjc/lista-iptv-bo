@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-26T21:56:49+00:00",
-  "duration_seconds": 49.8,
+  "generated_at": "2026-12-27T05:52:46+00:00",
+  "duration_seconds": 45.3,
   "validation_skipped": false,
   "stats": {
     "channels_total": 109,
-    "channels_main": 83,
-    "channels_online": 82,
+    "channels_main": 74,
+    "channels_online": 73,
     "streams_total": 204,
-    "streams_online": 132
+    "streams_online": 117
   },
   "sources": [
     {
@@ -1457,6 +1457,12 @@
       "error_kind": "transient"
     },
     {
+      "channel": "As Contenidos",
+      "url": "https://master.tucableip.com/ascontenido/index.m3u8",
+      "error": "HTTP 404",
+      "error_kind": "permanent"
+    },
+    {
       "channel": "ATB",
       "url": "http://186.121.206.197/live/daniel/index.m3u8",
       "error": "HTTP 404",
@@ -1541,6 +1547,36 @@
       "error_kind": "transient"
     },
     {
+      "channel": "Cadena A",
+      "url": "http://190.181.61.93:8000/play/a00k/index.m3u8",
+      "error": "HTTP 404",
+      "error_kind": "permanent"
+    },
+    {
+      "channel": "Cadena A",
+      "url": "https://5e50264bd6766.streamlock.net/cadenaa/videocadenaa/chunklist_w512943640.m3u8",
+      "error": "HTTP 404",
+      "error_kind": "permanent"
+    },
+    {
+      "channel": "Cadena A",
+      "url": "https://5fe2654d6127d.streamlock.net/cadenaa/videocadenaa/playlist.m3u8",
+      "error": "HTTP 404",
+      "error_kind": "permanent"
+    },
+    {
+      "channel": "Cadena A",
+      "url": "https://5e50264bd6766.streamlock.net:443/cadenaa/videocadenaa/playlist.m3u8",
+      "error": "HTTP 404",
+      "error_kind": "permanent"
+    },
+    {
+      "channel": "Cadena A",
+      "url": "https://5e50264bd6766.streamlock.net/cadenaa/videocadenaa/chunklist_w512943640.m3u8",
+      "error": "HTTP 404",
+      "error_kind": "permanent"
+    },
+    {
       "channel": "Canal 14 Valle Alto Television",
       "url": "https://stmv1.voxtvhd.com.br/vavizacli/vavizacli/playlist.m3u8",
       "error": "HTTP 403",
@@ -1555,6 +1591,18 @@
     {
       "channel": "Canal 56 Quiero TV",
       "url": "http://45.5.118.152:8000/play/a08z/index.m3u8",
+      "error": "HTTP 404",
+      "error_kind": "permanent"
+    },
+    {
+      "channel": "CEACOM TV",
+      "url": "https://eu1.servers10.com:8081/ceacom/index.m3u8",
+      "error": "HTTP 404",
+      "error_kind": "permanent"
+    },
+    {
+      "channel": "CEACOM TV",
+      "url": "https://eu1.servers10.com:8081/ceacom/tracks-v1a1/mono.m3u8",
       "error": "HTTP 404",
       "error_kind": "permanent"
     },
@@ -1577,6 +1625,24 @@
       "error_kind": "transient"
     },
     {
+      "channel": "Dmoda Channel",
+      "url": "https://master.tucableip.com/dmoda/index.m3u8",
+      "error": "HTTP 404",
+      "error_kind": "permanent"
+    },
+    {
+      "channel": "El Deber TV",
+      "url": "https://master.tucableip.com/eldebertv/index.m3u8",
+      "error": "HTTP 404",
+      "error_kind": "permanent"
+    },
+    {
+      "channel": "El Deber TV",
+      "url": "https://master.tucableip.com/eldebertv/tracks-v1a1/mono.ts.m3u8",
+      "error": "HTTP 404",
+      "error_kind": "permanent"
+    },
+    {
       "channel": "FAP TV",
       "url": "https://nd106.republicaservers.com/hls/c7284/index.m3u8",
       "error": "playlist HLS inválida: sem segmentos (#EXTINF) nem variantes",
@@ -1586,6 +1652,12 @@
       "channel": "Gogoplay TV",
       "url": "https://live20.bozztv.com/akamaissh101/ssh101/gogoplay/chunks.m3u8",
       "error": "erro TLS/certificado: ClientConnectorSSLError",
+      "error_kind": "permanent"
+    },
+    {
+      "channel": "Imperial TV",
+      "url": "https://tv.centaurychile.com/imperial/streams/EnCyCiwNLsqEQ2kv2852222720686498.m3u8",
+      "error": "HTTP 404",
       "error_kind": "permanent"
     },
     {
@@ -1643,6 +1715,12 @@
       "error_kind": "permanent"
     },
     {
+      "channel": "Radio Mega TV Amazonia",
+      "url": "https://ares.disfrutaenlared.com:1936/megatv/megatv/playlist.m3u8",
+      "error": "HTTP 404",
+      "error_kind": "permanent"
+    },
+    {
       "channel": "Radio TV Mega",
       "url": "https://183.giatvcdn.com/ssh101/ssh101/radiotvmega26/playlist.m3u8",
       "error": "HTTP 404",
@@ -1679,6 +1757,18 @@
       "error_kind": "permanent"
     },
     {
+      "channel": "Red TV Shop",
+      "url": "https://master.tucableip.com/redtvshop/index.m3u8",
+      "error": "HTTP 404",
+      "error_kind": "permanent"
+    },
+    {
+      "channel": "Red TV Shop",
+      "url": "https://master.tucableip.com/redtvshop/tracks-v1a1/mono.ts.m3u8",
+      "error": "HTTP 404",
+      "error_kind": "permanent"
+    },
+    {
       "channel": "Red Uno",
       "url": "http://190.181.18.82:4111/play/a005/index.m3u8",
       "error": "falha de rede: Connection timeout to host http://190.181.18.82:4111/play/a005/index.m3u8",
@@ -1705,7 +1795,7 @@
     {
       "channel": "Sol TV",
       "url": "http://190.211.140.91:8081/SVTranscoder/SOLTVabr.stream/playlist.m3u8",
-      "error": "falha de rede: Cannot connect to host 190.211.140.91:8081 ssl:default [Connect call failed ('190.211.140.91', 8081)]",
+      "error": "falha de rede: Connection timeout to host http://190.211.140.91:8081/SVTranscoder/SOLTVabr.stream/playlist.m3u8",
       "error_kind": "transient"
     },
     {
@@ -1717,6 +1807,12 @@
     {
       "channel": "SPC Canal 15",
       "url": "https://183.giatvcdn.com/giatv/giatv-1762252013SPC/1762252013SPC/playlist.m3u8",
+      "error": "HTTP 404",
+      "error_kind": "permanent"
+    },
+    {
+      "channel": "Sucremanta TV",
+      "url": "https://183.giatvcdn.com/ssh101/ssh101/ok2026/playlist.m3u8",
       "error": "HTTP 404",
       "error_kind": "permanent"
     },
@@ -1773,12 +1869,6 @@
       "url": "https://s4.tvdatta.com:3449/live/tvofflive.m3u8",
       "error": "falha de rede: Cannot connect to host s4.tvdatta.com:3449 ssl:default [Connect call failed ('192.99.42.223', 3449)]",
       "error_kind": "transient"
-    },
-    {
-      "channel": "TV Show Oruro",
-      "url": "http://tv.istbolivia.com:1935/tvshow/tvshow/playlist.m3u8",
-      "error": "HTTP 404",
-      "error_kind": "permanent"
     },
     {
       "channel": "UMSA TVU La Paz",
