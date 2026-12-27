@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-27T05:52:46+00:00",
-  "duration_seconds": 45.3,
+  "generated_at": "2026-12-27T13:27:30+00:00",
+  "duration_seconds": 49.2,
   "validation_skipped": false,
   "stats": {
-    "channels_total": 109,
-    "channels_main": 74,
-    "channels_online": 73,
-    "streams_total": 204,
-    "streams_online": 117
+    "channels_total": 108,
+    "channels_main": 83,
+    "channels_online": 81,
+    "streams_total": 203,
+    "streams_online": 129
   },
   "sources": [
     {
@@ -16,9 +16,9 @@
       "ok": true,
       "from_cache": false,
       "error": null,
-      "entries": 125,
+      "entries": 123,
       "accepted": 86,
-      "rejected": 39
+      "rejected": 37
     },
     {
       "name": "iptv-org-streams-bo",
@@ -166,12 +166,6 @@
     },
     {
       "source": "iptv-org-bo",
-      "title": "Food Network Latin America (1080p)",
-      "url": "http://168.196.127.137:6001/play/a09v/index.m3u8",
-      "reason": "canal não boliviano (tvg-id: FoodNetworkLatinAmerica.us@Panregional)"
-    },
-    {
-      "source": "iptv-org-bo",
       "title": "FX Latin America (1080p)",
       "url": "http://15.204.246.24:8080/FXHD/index.m3u8",
       "reason": "canal não boliviano (tvg-id: FXLatinAmerica.us@Panregional)"
@@ -265,12 +259,6 @@
       "title": "TNT Latin America Pacific (1080p)",
       "url": "http://38.250.174.39:8199/play/a03b/index.m3u8",
       "reason": "canal não boliviano (tvg-id: TNTLatinAmerica.us@Pacific)"
-    },
-    {
-      "source": "iptv-org-bo",
-      "title": "TNT Series Latin America (1080p)",
-      "url": "http://168.196.127.137:6001/play/a095/index.m3u8",
-      "reason": "canal não boliviano (tvg-id: TNTSeriesLatinAmerica.us@Panregional)"
     },
     {
       "source": "iptv-org-bo",
@@ -1457,12 +1445,6 @@
       "error_kind": "transient"
     },
     {
-      "channel": "As Contenidos",
-      "url": "https://master.tucableip.com/ascontenido/index.m3u8",
-      "error": "HTTP 404",
-      "error_kind": "permanent"
-    },
-    {
       "channel": "ATB",
       "url": "http://186.121.206.197/live/daniel/index.m3u8",
       "error": "HTTP 404",
@@ -1471,6 +1453,12 @@
     {
       "channel": "ATB",
       "url": "http://superxlatino.com:8880/ch4k3p/ZtDsfDB2FvTm/464914",
+      "error": "HTTP 404",
+      "error_kind": "permanent"
+    },
+    {
+      "channel": "Audiokiss",
+      "url": "https://master.tucableip.com/audiokisstv/index.m3u8",
       "error": "HTTP 404",
       "error_kind": "permanent"
     },
@@ -1547,36 +1535,6 @@
       "error_kind": "transient"
     },
     {
-      "channel": "Cadena A",
-      "url": "http://190.181.61.93:8000/play/a00k/index.m3u8",
-      "error": "HTTP 404",
-      "error_kind": "permanent"
-    },
-    {
-      "channel": "Cadena A",
-      "url": "https://5e50264bd6766.streamlock.net/cadenaa/videocadenaa/chunklist_w512943640.m3u8",
-      "error": "HTTP 404",
-      "error_kind": "permanent"
-    },
-    {
-      "channel": "Cadena A",
-      "url": "https://5fe2654d6127d.streamlock.net/cadenaa/videocadenaa/playlist.m3u8",
-      "error": "HTTP 404",
-      "error_kind": "permanent"
-    },
-    {
-      "channel": "Cadena A",
-      "url": "https://5e50264bd6766.streamlock.net:443/cadenaa/videocadenaa/playlist.m3u8",
-      "error": "HTTP 404",
-      "error_kind": "permanent"
-    },
-    {
-      "channel": "Cadena A",
-      "url": "https://5e50264bd6766.streamlock.net/cadenaa/videocadenaa/chunklist_w512943640.m3u8",
-      "error": "HTTP 404",
-      "error_kind": "permanent"
-    },
-    {
       "channel": "Canal 14 Valle Alto Television",
       "url": "https://stmv1.voxtvhd.com.br/vavizacli/vavizacli/playlist.m3u8",
       "error": "HTTP 403",
@@ -1591,18 +1549,6 @@
     {
       "channel": "Canal 56 Quiero TV",
       "url": "http://45.5.118.152:8000/play/a08z/index.m3u8",
-      "error": "HTTP 404",
-      "error_kind": "permanent"
-    },
-    {
-      "channel": "CEACOM TV",
-      "url": "https://eu1.servers10.com:8081/ceacom/index.m3u8",
-      "error": "HTTP 404",
-      "error_kind": "permanent"
-    },
-    {
-      "channel": "CEACOM TV",
-      "url": "https://eu1.servers10.com:8081/ceacom/tracks-v1a1/mono.m3u8",
       "error": "HTTP 404",
       "error_kind": "permanent"
     },
@@ -1625,24 +1571,6 @@
       "error_kind": "transient"
     },
     {
-      "channel": "Dmoda Channel",
-      "url": "https://master.tucableip.com/dmoda/index.m3u8",
-      "error": "HTTP 404",
-      "error_kind": "permanent"
-    },
-    {
-      "channel": "El Deber TV",
-      "url": "https://master.tucableip.com/eldebertv/index.m3u8",
-      "error": "HTTP 404",
-      "error_kind": "permanent"
-    },
-    {
-      "channel": "El Deber TV",
-      "url": "https://master.tucableip.com/eldebertv/tracks-v1a1/mono.ts.m3u8",
-      "error": "HTTP 404",
-      "error_kind": "permanent"
-    },
-    {
       "channel": "FAP TV",
       "url": "https://nd106.republicaservers.com/hls/c7284/index.m3u8",
       "error": "playlist HLS inválida: sem segmentos (#EXTINF) nem variantes",
@@ -1652,12 +1580,6 @@
       "channel": "Gogoplay TV",
       "url": "https://live20.bozztv.com/akamaissh101/ssh101/gogoplay/chunks.m3u8",
       "error": "erro TLS/certificado: ClientConnectorSSLError",
-      "error_kind": "permanent"
-    },
-    {
-      "channel": "Imperial TV",
-      "url": "https://tv.centaurychile.com/imperial/streams/EnCyCiwNLsqEQ2kv2852222720686498.m3u8",
-      "error": "HTTP 404",
       "error_kind": "permanent"
     },
     {
@@ -1715,18 +1637,6 @@
       "error_kind": "permanent"
     },
     {
-      "channel": "Radio Mega TV Amazonia",
-      "url": "https://ares.disfrutaenlared.com:1936/megatv/megatv/playlist.m3u8",
-      "error": "HTTP 404",
-      "error_kind": "permanent"
-    },
-    {
-      "channel": "Radio TV Mega",
-      "url": "https://183.giatvcdn.com/ssh101/ssh101/radiotvmega26/playlist.m3u8",
-      "error": "HTTP 404",
-      "error_kind": "permanent"
-    },
-    {
       "channel": "Red ADvenir TV",
       "url": "https://streamer1.streamhost.org/salive/GMIredadvenirHD/chunklist_w1951046431.m3u8",
       "error": "HTTP 404",
@@ -1757,18 +1667,6 @@
       "error_kind": "permanent"
     },
     {
-      "channel": "Red TV Shop",
-      "url": "https://master.tucableip.com/redtvshop/index.m3u8",
-      "error": "HTTP 404",
-      "error_kind": "permanent"
-    },
-    {
-      "channel": "Red TV Shop",
-      "url": "https://master.tucableip.com/redtvshop/tracks-v1a1/mono.ts.m3u8",
-      "error": "HTTP 404",
-      "error_kind": "permanent"
-    },
-    {
       "channel": "Red Uno",
       "url": "http://190.181.18.82:4111/play/a005/index.m3u8",
       "error": "falha de rede: Connection timeout to host http://190.181.18.82:4111/play/a005/index.m3u8",
@@ -1787,12 +1685,6 @@
       "error_kind": "transient"
     },
     {
-      "channel": "RTP LPZ",
-      "url": "http://superxlatino.com:8880/ch4k3p/ZtDsfDB2FvTm/464952",
-      "error": "HTTP 404",
-      "error_kind": "permanent"
-    },
-    {
       "channel": "Sol TV",
       "url": "http://190.211.140.91:8081/SVTranscoder/SOLTVabr.stream/playlist.m3u8",
       "error": "falha de rede: Connection timeout to host http://190.211.140.91:8081/SVTranscoder/SOLTVabr.stream/playlist.m3u8",
@@ -1807,12 +1699,6 @@
     {
       "channel": "SPC Canal 15",
       "url": "https://183.giatvcdn.com/giatv/giatv-1762252013SPC/1762252013SPC/playlist.m3u8",
-      "error": "HTTP 404",
-      "error_kind": "permanent"
-    },
-    {
-      "channel": "Sucremanta TV",
-      "url": "https://183.giatvcdn.com/ssh101/ssh101/ok2026/playlist.m3u8",
       "error": "HTTP 404",
       "error_kind": "permanent"
     },
@@ -1877,6 +1763,24 @@
       "error_kind": "permanent"
     },
     {
+      "channel": "Unifranz TV",
+      "url": "https://edge.enhdtv.com/8192/index.m3u8",
+      "error": "HTTP 404",
+      "error_kind": "permanent"
+    },
+    {
+      "channel": "Unifranz TV",
+      "url": "https://live.enhdtv.com:8081/8192/index.m3u8",
+      "error": "HTTP 404",
+      "error_kind": "permanent"
+    },
+    {
+      "channel": "Unifranz TV",
+      "url": "https://live.enhdtv.com:8081/8192/tracks-v1a1/mono.m3u8",
+      "error": "HTTP 404",
+      "error_kind": "permanent"
+    },
+    {
       "channel": "Unitel Cochabamba",
       "url": "https://lbgo.bozztv.com/ssh101/ssh101/tvjoaquiniana26/playlist.m3u8",
       "error": "falha de rede: Cannot connect to host lbgo.bozztv.com:443 ssl:default [Name or service not known]",
@@ -1919,10 +1823,16 @@
       "error_kind": "permanent"
     },
     {
-      "channel": "Unitel Santa Cruz",
-      "url": "https://mdstrm.com/live-stream-playlist/692b7e7ac84183fcf9e3462d.m3u8",
-      "error": "HTTP 403",
-      "error_kind": "permanent"
+      "channel": "Univalle TV",
+      "url": "https://master.tucableip.com/univalletv/playlist.m3u8",
+      "error": "HTTP 503",
+      "error_kind": "transient"
+    },
+    {
+      "channel": "Univalle TV",
+      "url": "https://master.tucableip.com/univalletv/tracks-v1a1/mono.ts.m3u8",
+      "error": "HTTP 503",
+      "error_kind": "transient"
     },
     {
       "channel": "Vos TV",
