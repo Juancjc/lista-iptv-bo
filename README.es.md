@@ -12,9 +12,9 @@
 
 <br>
 
-![Canales en línea](https://img.shields.io/badge/canales_en_l%C3%ADnea-71-007934?style=for-the-badge&logo=livechat&logoColor=white)
+![Canales en línea](https://img.shields.io/badge/canales_en_l%C3%ADnea-79-007934?style=for-the-badge&logo=livechat&logoColor=white)
 ![Canales encontrados](https://img.shields.io/badge/canales_encontrados-108-D52B1E?style=for-the-badge&logo=googlechrome&logoColor=white)
-![Streams en línea](https://img.shields.io/badge/streams_en_l%C3%ADnea-111%2F203-F9E300?style=for-the-badge&logo=youtubetv&logoColor=black&labelColor=555555)
+![Streams en línea](https://img.shields.io/badge/streams_en_l%C3%ADnea-122%2F203-F9E300?style=for-the-badge&logo=youtubetv&logoColor=black&labelColor=555555)
 
 [![Atualizar lista IPTV](https://github.com/Juancjc/lista-iptv-bo/actions/workflows/update-iptv.yml/badge.svg)](https://github.com/Juancjc/lista-iptv-bo/actions/workflows/update-iptv.yml)
 [![Testes](https://github.com/Juancjc/lista-iptv-bo/actions/workflows/tests.yml/badge.svg)](https://github.com/Juancjc/lista-iptv-bo/actions/workflows/tests.yml)
@@ -52,10 +52,10 @@ Canales abiertos de **Bolivia** — redes nacionales, canales regionales, TV uni
 | | |
 |---|---|
 | Canales encontrados | **108** |
-| Canales en la lista principal | **71** |
-| Canales en línea en la última verificación | **71** |
-| Streams en línea / total | **111 / 203** |
-| Última actualización | **28/12/2026 02:46 (hora de Bolivia, UTC−4)** |
+| Canales en la lista principal | **79** |
+| Canales en línea en la última verificación | **79** |
+| Streams en línea / total | **122 / 203** |
+| Última actualización | **28/12/2026 18:34 (hora de Bolivia, UTC−4)** |
 
 ## 📺 Listas M3U
 
@@ -142,13 +142,13 @@ Para agregar un canal, incluye la URL pública en `config/manual.m3u` (con `tvg-
 | Bolivisión | General | La Paz | 🔴 Fuera de línea | 0/1 |
 | Bolivision Santa Cruz | General | — | 🔴 Fuera de línea | 0/2 |
 | Bolivisión Santa Cruz | General | Santa Cruz | 🔴 Fuera de línea | 0/1 |
-| Cadena A | General | — | 🔴 Fuera de línea | 0/2 |
+| Cadena A | General | — | 🟢 En línea | 1/2 |
 | Cadena A | Noticias | La Paz | 🔴 Fuera de línea | 0/3 |
 | Canal 14 Valle Alto Television | General | — | 🔴 Fuera de línea | 0/1 |
 | Canal 15 Teleor | General | — | 🔴 Fuera de línea | 0/1 |
 | Canal 56 Quiero TV | General | — | 🔴 Fuera de línea | 0/1 |
 | Canal Guia ABE | General | — | 🟢 En línea | 1/1 |
-| CEACOM TV | General | — | 🔴 Fuera de línea | 0/2 |
+| CEACOM TV | General | — | 🟢 En línea | 2/2 |
 | Cinerama Television | Entretenimiento | — | 🟢 En línea | 1/2 |
 | Conectatel TV | General | — | 🟢 En línea | 1/1 |
 | Coral TV | General | — | 🟢 En línea | 3/3 |
@@ -166,14 +166,14 @@ Para agregar un canal, incluye la URL pública en `config/manual.m3u` (con `tvg-
 | Facetas Deportivas | General | — | 🟢 En línea | 1/1 |
 | FAP TV | General | — | 🟢 En línea | 1/2 |
 | FTV | Deportes | — | 🟢 En línea | 1/1 |
-| Gigavisión | General | — | 🟢 En línea | 2/2 |
+| Gigavisión | General | — | 🟢 En línea | 1/2 |
 | Gigavisión La Paz | General | La Paz | 🟢 En línea | 3/3 |
-| Gigavisión Santa Cruz | General | Santa Cruz | 🟢 En línea | 2/2 |
+| Gigavisión Santa Cruz | General | Santa Cruz | 🔴 Fuera de línea | 0/2 |
 | Gogoplay TV | General | — | 🟢 En línea | 2/3 |
 | GoGoPlayTV | General | — | 🟢 En línea | 2/2 |
-| Imperial TV | General | — | 🔴 Fuera de línea | 0/1 |
+| Imperial TV | General | — | 🟢 En línea | 1/1 |
 | Interactivo Television | General | — | 🟢 En línea | 2/4 |
-| La Exitosa TV Riberalta | General | — | 🟢 En línea | 1/1 |
+| La Exitosa TV Riberalta | General | — | 🔴 Fuera de línea | 0/1 |
 | MegaTV Yacuiba | Entretenimiento | — | 🟢 En línea | 1/1 |
 | Palenque TV | General | — | 🟢 En línea | 2/2 |
 | PAT La Paz | General | La Paz | 🔴 Fuera de línea | 0/1 |
@@ -183,50 +183,50 @@ Para agregar un canal, incluye la URL pública en `config/manual.m3u` (con `tvg-
 | Poder De Dios | General | — | 🟢 En línea | 1/1 |
 | Poder de Dios TV | Religioso | — | 🟢 En línea | 2/2 |
 | PTV Paceñísima | General | La Paz | 🟢 En línea | 2/4 |
-| RA Television | General | — | 🔴 Fuera de línea | 0/1 |
+| RA Television | General | — | 🟢 En línea | 1/1 |
 | Radio Centro | General | — | 🟢 En línea | 1/1 |
-| Radio Clasica TV | Música | — | 🔴 Fuera de línea | 0/1 |
+| Radio Clasica TV | Música | — | 🟢 En línea | 1/1 |
 | Radio Kollasuyo | General | — | 🟢 En línea | 1/1 |
 | Radio Mega TV Amazonia | General | — | 🔴 Fuera de línea | 0/1 |
-| Radio TV Mega | General | — | 🔴 Fuera de línea | 0/1 |
-| Radio Universitaria San Andrés | Universitario | La Paz | 🟢 En línea | 1/1 |
+| Radio TV Mega | General | — | 🟢 En línea | 1/1 |
+| Radio Universitaria San Andrés | Universitario | La Paz | 🔴 Fuera de línea | 0/1 |
 | Red ADvenir TV | Religioso | — | 🟢 En línea | 3/4 |
 | Red America TV | General | — | 🔴 Fuera de línea | 0/1 |
 | Red CCTV | General | — | 🟢 En línea | 2/3 |
 | Red Rubi | General | — | 🔴 Fuera de línea | 0/1 |
 | Red Siglo XXI | General | — | 🔴 Fuera de línea | 0/1 |
 | Red TV Shop | Compras | — | 🟢 En línea | 2/2 |
-| Red Uno | General | — | 🔴 Fuera de línea | 0/2 |
-| Red Uno La Paz | General | La Paz | 🟢 En línea | 1/3 |
+| Red Uno | General | — | 🟢 En línea | 1/2 |
+| Red Uno La Paz | General | La Paz | 🟢 En línea | 2/3 |
 | Red Uno Santa Cruz | General | Santa Cruz | 🟢 En línea | 2/3 |
 | RTP | General | La Paz | 🟢 En línea | 5/5 |
 | SABCO Vision | General | — | 🟢 En línea | 1/1 |
-| Siglo XXI TV | General | — | 🟢 En línea | 2/2 |
+| Siglo XXI TV | General | — | 🟢 En línea | 1/2 |
 | Sol TV | General | — | 🔴 Fuera de línea | 0/2 |
-| SPC Canal 15 | General | — | 🔴 Fuera de línea | 0/2 |
-| Sucremanta TV | General | — | 🔴 Fuera de línea | 0/2 |
-| TDT Multimedia | General | — | 🔴 Fuera de línea | 0/2 |
+| SPC Canal 15 | General | — | 🟢 En línea | 2/2 |
+| Sucremanta TV | General | — | 🟢 En línea | 1/2 |
+| TDT Multimedia | General | — | 🟢 En línea | 1/2 |
 | Tele 6 | General | — | 🟢 En línea | 1/2 |
-| Tele Estrella | General | — | 🔴 Fuera de línea | 0/2 |
+| Tele Estrella | General | — | 🟢 En línea | 1/2 |
 | Tigo Sports | Deportes | — | 🟢 En línea | 4/4 |
 | TransMedia | General | — | 🔴 Fuera de línea | 0/1 |
 | Tv Carigso | Música | — | 🔴 Fuera de línea | 0/1 |
 | TV Latina | General | — | 🟢 En línea | 3/3 |
-| TV Off | Viajes | — | 🔴 Fuera de línea | 0/3 |
-| TV Show Oruro | General | — | 🟢 En línea | 1/1 |
+| TV Off | Viajes | — | 🟢 En línea | 2/3 |
+| TV Show Oruro | General | — | 🔴 Fuera de línea | 0/1 |
 | TV Universitaria | General | — | 🟢 En línea | 1/1 |
 | TVU Sucre | Universitario | Chuquisaca | 🟢 En línea | 2/2 |
 | UMSA TVU Internacional | Universitario | La Paz | 🟢 En línea | 2/2 |
 | UMSA TVU La Paz | Universitario | La Paz | 🔴 Fuera de línea | 0/5 |
 | Unifranz TV | Universitario | — | 🔴 Fuera de línea | 0/3 |
-| Unitel Cochabamba | General | — | 🟢 En línea | 1/3 |
-| Unitel La Paz | General | — | 🟢 En línea | 1/4 |
+| Unitel Cochabamba | General | — | 🟢 En línea | 2/3 |
+| Unitel La Paz | General | — | 🟢 En línea | 2/4 |
 | Unitel La Paz | General | La Paz | 🔴 Fuera de línea | 0/1 |
-| Unitel Santa Cruz | General | Santa Cruz | 🟢 En línea | 1/3 |
+| Unitel Santa Cruz | General | Santa Cruz | 🟢 En línea | 2/3 |
 | Unitel Tarija | General | — | 🟢 En línea | 1/1 |
 | Univalle TV | Universitario | Cochabamba | 🟢 En línea | 2/2 |
 | UPEA TV | Universitario | La Paz | 🟢 En línea | 2/2 |
-| Vos TV | General | — | 🟢 En línea | 2/4 |
+| Vos TV | General | — | 🟢 En línea | 1/4 |
 | VTV Canal 17 | Religioso | — | 🟢 En línea | 1/3 |
 | Wara TV | General | — | 🔴 Fuera de línea | 0/1 |
 | XTO TV | General | — | 🟢 En línea | 1/2 |
