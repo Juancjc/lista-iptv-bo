@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-29T07:15:49+00:00",
-  "duration_seconds": 46.2,
+  "generated_at": "2026-12-29T20:02:27+00:00",
+  "duration_seconds": 51.7,
   "validation_skipped": false,
   "stats": {
     "channels_total": 108,
-    "channels_main": 73,
-    "channels_online": 72,
+    "channels_main": 82,
+    "channels_online": 81,
     "streams_total": 203,
-    "streams_online": 109
+    "streams_online": 130
   },
   "sources": [
     {
@@ -1446,13 +1446,25 @@
     },
     {
       "channel": "ATB",
+      "url": "https://stream.atb.com.bo/live/daniel/index.m3u8",
+      "error": "falha de rede: Cannot connect to host stream.atb.com.bo:443 ssl:default [Connect call failed ('186.121.206.197', 443)]",
+      "error_kind": "transient"
+    },
+    {
+      "channel": "ATB",
       "url": "http://186.121.206.197/live/daniel/index.m3u8",
-      "error": "HTTP 404",
-      "error_kind": "permanent"
+      "error": "falha de rede: Cannot connect to host 186.121.206.197:80 ssl:default [Connect call failed ('186.121.206.197', 80)]",
+      "error_kind": "transient"
     },
     {
       "channel": "ATB",
       "url": "http://superxlatino.com:8880/ch4k3p/ZtDsfDB2FvTm/464914",
+      "error": "HTTP 404",
+      "error_kind": "permanent"
+    },
+    {
+      "channel": "Audiokiss",
+      "url": "https://master.tucableip.com/audiokisstv/index.m3u8",
       "error": "HTTP 404",
       "error_kind": "permanent"
     },
@@ -1529,36 +1541,6 @@
       "error_kind": "transient"
     },
     {
-      "channel": "Cadena A",
-      "url": "http://190.181.61.93:8000/play/a00k/index.m3u8",
-      "error": "HTTP 404",
-      "error_kind": "permanent"
-    },
-    {
-      "channel": "Cadena A",
-      "url": "https://5e50264bd6766.streamlock.net/cadenaa/videocadenaa/chunklist_w512943640.m3u8",
-      "error": "HTTP 404",
-      "error_kind": "permanent"
-    },
-    {
-      "channel": "Cadena A",
-      "url": "https://5fe2654d6127d.streamlock.net/cadenaa/videocadenaa/playlist.m3u8",
-      "error": "HTTP 404",
-      "error_kind": "permanent"
-    },
-    {
-      "channel": "Cadena A",
-      "url": "https://5e50264bd6766.streamlock.net:443/cadenaa/videocadenaa/playlist.m3u8",
-      "error": "HTTP 404",
-      "error_kind": "permanent"
-    },
-    {
-      "channel": "Cadena A",
-      "url": "https://5e50264bd6766.streamlock.net/cadenaa/videocadenaa/chunklist_w512943640.m3u8",
-      "error": "HTTP 404",
-      "error_kind": "permanent"
-    },
-    {
       "channel": "Canal 14 Valle Alto Television",
       "url": "https://stmv1.voxtvhd.com.br/vavizacli/vavizacli/playlist.m3u8",
       "error": "HTTP 403",
@@ -1573,18 +1555,6 @@
     {
       "channel": "Canal 56 Quiero TV",
       "url": "http://45.5.118.152:8000/play/a08z/index.m3u8",
-      "error": "HTTP 404",
-      "error_kind": "permanent"
-    },
-    {
-      "channel": "CEACOM TV",
-      "url": "https://eu1.servers10.com:8081/ceacom/index.m3u8",
-      "error": "HTTP 404",
-      "error_kind": "permanent"
-    },
-    {
-      "channel": "CEACOM TV",
-      "url": "https://eu1.servers10.com:8081/ceacom/tracks-v1a1/mono.m3u8",
       "error": "HTTP 404",
       "error_kind": "permanent"
     },
@@ -1619,12 +1589,6 @@
       "error_kind": "permanent"
     },
     {
-      "channel": "Imperial TV",
-      "url": "https://tv.centaurychile.com/imperial/streams/EnCyCiwNLsqEQ2kv2852222720686498.m3u8",
-      "error": "HTTP 404",
-      "error_kind": "permanent"
-    },
-    {
       "channel": "Interactivo Television",
       "url": "https://mist01.homestream.fun/hls/interactivotv2/index.m3u8",
       "error": "falha de rede: Cannot connect to host mist01.homestream.fun:443 ssl:default [No address associated with hostname]",
@@ -1655,6 +1619,12 @@
       "error_kind": "permanent"
     },
     {
+      "channel": "Pi Media TV",
+      "url": "https://183.giatvcdn.com/ssh101/ssh101/bolivianews/playlist.m3u8",
+      "error": "HTTP 404",
+      "error_kind": "permanent"
+    },
+    {
       "channel": "PTV Paceñísima",
       "url": "https://giatv.bozztv.com/giatv/giatv-PTVonLINE/PTVonLINE/playlist.m3u8",
       "error": "erro TLS/certificado: ClientConnectorSSLError",
@@ -1669,12 +1639,6 @@
     {
       "channel": "RA Television",
       "url": "https://183.giatvcdn.com/ssh101/ssh101/ratvbol/playlist.m3u8",
-      "error": "HTTP 404",
-      "error_kind": "permanent"
-    },
-    {
-      "channel": "Radio Mega TV Amazonia",
-      "url": "https://ares.disfrutaenlared.com:1936/megatv/megatv/playlist.m3u8",
       "error": "HTTP 404",
       "error_kind": "permanent"
     },
@@ -1721,18 +1685,6 @@
       "error_kind": "transient"
     },
     {
-      "channel": "Red Uno",
-      "url": "https://tv.centaurychile.com/interactiva/streams/KIgB6QvZ0L8XaSLd3211668845221245.m3u8",
-      "error": "HTTP 404",
-      "error_kind": "permanent"
-    },
-    {
-      "channel": "Red Uno La Paz",
-      "url": "https://tv.centaurychile.com/interactiva/streams/KIgB6QvZ0L8XaSLd3211668845221245.m3u8",
-      "error": "HTTP 404",
-      "error_kind": "permanent"
-    },
-    {
       "channel": "Red Uno La Paz",
       "url": "http://superxlatino.com:8880/ch4k3p/ZtDsfDB2FvTm/464908",
       "error": "HTTP 404",
@@ -1763,34 +1715,10 @@
       "error_kind": "permanent"
     },
     {
-      "channel": "SPC Canal 15",
-      "url": "https://183.giatvcdn.com/giatv/giatv-1762252013SPC/1762252013SPC/playlist.m3u8",
-      "error": "HTTP 404",
-      "error_kind": "permanent"
-    },
-    {
-      "channel": "SPC Canal 15",
-      "url": "https://tv.centaurychile.com/magicatv/streams/22AdscM3Y6Un17Zo4747081346569358.m3u8",
-      "error": "HTTP 404",
-      "error_kind": "permanent"
-    },
-    {
-      "channel": "Sucremanta TV",
-      "url": "https://183.giatvcdn.com/ssh101/ssh101/ok2026/playlist.m3u8",
-      "error": "HTTP 404",
-      "error_kind": "permanent"
-    },
-    {
       "channel": "Sucremanta TV",
       "url": "https://lbgo.bozztv.com/ssh101/ssh101/ok2026/playlist.m3u8",
       "error": "falha de rede: Cannot connect to host lbgo.bozztv.com:443 ssl:default [Name or service not known]",
       "error_kind": "transient"
-    },
-    {
-      "channel": "TDT Multimedia",
-      "url": "https://video01.brascast.com/juan6318/juan6318/playlist.m3u8",
-      "error": "HTTP 404",
-      "error_kind": "permanent"
     },
     {
       "channel": "TDT Multimedia",
@@ -1807,12 +1735,6 @@
     {
       "channel": "Tele Estrella",
       "url": "https://59d39900ebfb8.streamlock.net/teleestrella/teleestrella/chunklist_w1410972879.m3u8",
-      "error": "HTTP 404",
-      "error_kind": "permanent"
-    },
-    {
-      "channel": "Tigo Sports",
-      "url": "http://186.33.57.100:8000/play/a2dt/index.m3u8",
       "error": "HTTP 404",
       "error_kind": "permanent"
     },
@@ -1835,38 +1757,8 @@
       "error_kind": "transient"
     },
     {
-      "channel": "TV Show Oruro",
-      "url": "http://tv.istbolivia.com:1935/tvshow/tvshow/playlist.m3u8",
-      "error": "HTTP 404",
-      "error_kind": "permanent"
-    },
-    {
-      "channel": "UMSA TVU La Paz",
-      "url": "https://edge.enhdtv.com/8190/index.m3u8",
-      "error": "HTTP 404",
-      "error_kind": "permanent"
-    },
-    {
-      "channel": "UMSA TVU La Paz",
-      "url": "https://live.enhdtv.com:8081/8190/tracks-v1a1/mono.m3u8",
-      "error": "HTTP 404",
-      "error_kind": "permanent"
-    },
-    {
       "channel": "UMSA TVU La Paz",
       "url": "http://190.181.61.93:8000/play/a00s/index.m3u8",
-      "error": "HTTP 404",
-      "error_kind": "permanent"
-    },
-    {
-      "channel": "UMSA TVU La Paz",
-      "url": "https://live.enhdtv.com:8081/8190/index.m3u8",
-      "error": "HTTP 404",
-      "error_kind": "permanent"
-    },
-    {
-      "channel": "UMSA TVU La Paz",
-      "url": "https://edge.enhdtv.com/8190/tracks-v1a1/mono.m3u8",
       "error": "HTTP 404",
       "error_kind": "permanent"
     },
@@ -1937,24 +1829,6 @@
       "error_kind": "permanent"
     },
     {
-      "channel": "Univalle TV",
-      "url": "https://master.tucableip.com/univalletv/playlist.m3u8",
-      "error": "HTTP 503",
-      "error_kind": "transient"
-    },
-    {
-      "channel": "Univalle TV",
-      "url": "https://master.tucableip.com/univalletv/tracks-v1a1/mono.ts.m3u8",
-      "error": "HTTP 503",
-      "error_kind": "transient"
-    },
-    {
-      "channel": "Vos TV",
-      "url": "https://edge.enhdtv.com/vostv/index.m3u8",
-      "error": "HTTP 404",
-      "error_kind": "permanent"
-    },
-    {
       "channel": "Vos TV",
       "url": "https://59d39900ebfb8.streamlock.net/vostv/vostv/playlist.m3u8",
       "error": "HTTP 404",
@@ -1987,8 +1861,8 @@
     {
       "channel": "XTO TV",
       "url": "https://www.sccbolivia.com/dash/720p.mpd",
-      "error": "falha de rede: Connection timeout to host https://www.sccbolivia.com/dash/720p.mpd",
-      "error_kind": "transient"
+      "error": "erro TLS/certificado: ClientConnectorCertificateError",
+      "error_kind": "permanent"
     },
     {
       "channel": "Zoy TV",
