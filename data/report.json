@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-29T20:02:27+00:00",
-  "duration_seconds": 51.7,
+  "generated_at": "2026-12-30T06:38:33+00:00",
+  "duration_seconds": 46.4,
   "validation_skipped": false,
   "stats": {
     "channels_total": 108,
-    "channels_main": 82,
-    "channels_online": 81,
+    "channels_main": 74,
+    "channels_online": 74,
     "streams_total": 203,
-    "streams_online": 130
+    "streams_online": 116
   },
   "sources": [
     {
@@ -16,8 +16,8 @@
       "ok": true,
       "from_cache": false,
       "error": null,
-      "entries": 123,
-      "accepted": 86,
+      "entries": 122,
+      "accepted": 85,
       "rejected": 37
     },
     {
@@ -26,8 +26,8 @@
       "ok": true,
       "from_cache": false,
       "error": null,
-      "entries": 151,
-      "accepted": 148,
+      "entries": 150,
+      "accepted": 147,
       "rejected": 3
     },
     {
@@ -1446,25 +1446,13 @@
     },
     {
       "channel": "ATB",
-      "url": "https://stream.atb.com.bo/live/daniel/index.m3u8",
-      "error": "falha de rede: Cannot connect to host stream.atb.com.bo:443 ssl:default [Connect call failed ('186.121.206.197', 443)]",
-      "error_kind": "transient"
-    },
-    {
-      "channel": "ATB",
       "url": "http://186.121.206.197/live/daniel/index.m3u8",
-      "error": "falha de rede: Cannot connect to host 186.121.206.197:80 ssl:default [Connect call failed ('186.121.206.197', 80)]",
-      "error_kind": "transient"
-    },
-    {
-      "channel": "ATB",
-      "url": "http://superxlatino.com:8880/ch4k3p/ZtDsfDB2FvTm/464914",
       "error": "HTTP 404",
       "error_kind": "permanent"
     },
     {
-      "channel": "Audiokiss",
-      "url": "https://master.tucableip.com/audiokisstv/index.m3u8",
+      "channel": "ATB",
+      "url": "http://superxlatino.com:8880/ch4k3p/ZtDsfDB2FvTm/464914",
       "error": "HTTP 404",
       "error_kind": "permanent"
     },
@@ -1523,13 +1511,7 @@
       "error_kind": "permanent"
     },
     {
-      "channel": "Bolivision Santa Cruz",
-      "url": "http://200.50.155.180:8010/play/BOLIVISIONHD/index.m3u8",
-      "error": "falha de rede: Cannot connect to host 200.50.155.180:8010 ssl:default [Connect call failed ('200.50.155.180', 8010)]",
-      "error_kind": "transient"
-    },
-    {
-      "channel": "Bolivision Santa Cruz",
+      "channel": "Bolivisión Santa Cruz",
       "url": "https://d1mws3umreue1g.cloudfront.net/index.m3u8",
       "error": "HTTP 403",
       "error_kind": "permanent"
@@ -1539,6 +1521,42 @@
       "url": "https://alba-bo-bolivision-upptv.stream.mediatiquestream.com/index.m3u8",
       "error": "falha de rede: Cannot connect to host alba-bo-bolivision-upptv.stream.mediatiquestream.com:443 ssl:default [Name or service not known]",
       "error_kind": "transient"
+    },
+    {
+      "channel": "Bolivision Santa Cruz",
+      "url": "http://200.50.155.180:8010/play/BOLIVISIONHD/index.m3u8",
+      "error": "falha de rede: Cannot connect to host 200.50.155.180:8010 ssl:default [Connect call failed ('200.50.155.180', 8010)]",
+      "error_kind": "transient"
+    },
+    {
+      "channel": "Cadena A",
+      "url": "http://190.181.61.93:8000/play/a00k/index.m3u8",
+      "error": "HTTP 404",
+      "error_kind": "permanent"
+    },
+    {
+      "channel": "Cadena A",
+      "url": "https://5e50264bd6766.streamlock.net/cadenaa/videocadenaa/chunklist_w512943640.m3u8",
+      "error": "HTTP 404",
+      "error_kind": "permanent"
+    },
+    {
+      "channel": "Cadena A",
+      "url": "https://5fe2654d6127d.streamlock.net/cadenaa/videocadenaa/playlist.m3u8",
+      "error": "HTTP 404",
+      "error_kind": "permanent"
+    },
+    {
+      "channel": "Cadena A",
+      "url": "https://5e50264bd6766.streamlock.net:443/cadenaa/videocadenaa/playlist.m3u8",
+      "error": "HTTP 404",
+      "error_kind": "permanent"
+    },
+    {
+      "channel": "Cadena A",
+      "url": "https://5e50264bd6766.streamlock.net/cadenaa/videocadenaa/chunklist_w512943640.m3u8",
+      "error": "HTTP 404",
+      "error_kind": "permanent"
     },
     {
       "channel": "Canal 14 Valle Alto Television",
@@ -1555,6 +1573,18 @@
     {
       "channel": "Canal 56 Quiero TV",
       "url": "http://45.5.118.152:8000/play/a08z/index.m3u8",
+      "error": "HTTP 404",
+      "error_kind": "permanent"
+    },
+    {
+      "channel": "CEACOM TV",
+      "url": "https://eu1.servers10.com:8081/ceacom/index.m3u8",
+      "error": "HTTP 404",
+      "error_kind": "permanent"
+    },
+    {
+      "channel": "CEACOM TV",
+      "url": "https://eu1.servers10.com:8081/ceacom/tracks-v1a1/mono.m3u8",
       "error": "HTTP 404",
       "error_kind": "permanent"
     },
@@ -1583,9 +1613,33 @@
       "error_kind": "permanent"
     },
     {
+      "channel": "Gigavisión",
+      "url": "https://tv.bitstreaming.net:3348/live/gigavisionlive.m3u8",
+      "error": "HTTP 404",
+      "error_kind": "permanent"
+    },
+    {
+      "channel": "Gigavisión Santa Cruz",
+      "url": "https://tv.bitstreaming.net:3348/live/gigavisionlive_720p.m3u8",
+      "error": "HTTP 404",
+      "error_kind": "permanent"
+    },
+    {
+      "channel": "Gigavisión Santa Cruz",
+      "url": "https://tv.bitstreaming.net:3348/live/gigavisionlive.m3u8",
+      "error": "HTTP 404",
+      "error_kind": "permanent"
+    },
+    {
       "channel": "Gogoplay TV",
       "url": "https://live20.bozztv.com/akamaissh101/ssh101/gogoplay/chunks.m3u8",
       "error": "erro TLS/certificado: ClientConnectorSSLError",
+      "error_kind": "permanent"
+    },
+    {
+      "channel": "Imperial TV",
+      "url": "https://tv.centaurychile.com/imperial/streams/EnCyCiwNLsqEQ2kv2852222720686498.m3u8",
+      "error": "HTTP 404",
       "error_kind": "permanent"
     },
     {
@@ -1643,6 +1697,12 @@
       "error_kind": "permanent"
     },
     {
+      "channel": "Radio Mega TV Amazonia",
+      "url": "https://ares.disfrutaenlared.com:1936/megatv/megatv/playlist.m3u8",
+      "error": "HTTP 404",
+      "error_kind": "permanent"
+    },
+    {
       "channel": "Radio TV Mega",
       "url": "https://183.giatvcdn.com/ssh101/ssh101/radiotvmega26/playlist.m3u8",
       "error": "HTTP 404",
@@ -1685,6 +1745,18 @@
       "error_kind": "transient"
     },
     {
+      "channel": "Red Uno",
+      "url": "https://tv.centaurychile.com/interactiva/streams/KIgB6QvZ0L8XaSLd3211668845221245.m3u8",
+      "error": "HTTP 404",
+      "error_kind": "permanent"
+    },
+    {
+      "channel": "Red Uno La Paz",
+      "url": "https://tv.centaurychile.com/interactiva/streams/KIgB6QvZ0L8XaSLd3211668845221245.m3u8",
+      "error": "HTTP 404",
+      "error_kind": "permanent"
+    },
+    {
       "channel": "Red Uno La Paz",
       "url": "http://superxlatino.com:8880/ch4k3p/ZtDsfDB2FvTm/464908",
       "error": "HTTP 404",
@@ -1695,12 +1767,6 @@
       "url": "http://190.181.18.82:4111/play/a006/index.m3u8",
       "error": "falha de rede: Connection timeout to host http://190.181.18.82:4111/play/a006/index.m3u8",
       "error_kind": "transient"
-    },
-    {
-      "channel": "Siglo XXI TV",
-      "url": "https://edge.enhdtv.com/sigloxxi/index.m3u8",
-      "error": "HTTP 404",
-      "error_kind": "permanent"
     },
     {
       "channel": "Sol TV",
@@ -1715,10 +1781,28 @@
       "error_kind": "permanent"
     },
     {
+      "channel": "SPC Canal 15",
+      "url": "https://183.giatvcdn.com/giatv/giatv-1762252013SPC/1762252013SPC/playlist.m3u8",
+      "error": "HTTP 404",
+      "error_kind": "permanent"
+    },
+    {
+      "channel": "Sucremanta TV",
+      "url": "https://183.giatvcdn.com/ssh101/ssh101/ok2026/playlist.m3u8",
+      "error": "HTTP 404",
+      "error_kind": "permanent"
+    },
+    {
       "channel": "Sucremanta TV",
       "url": "https://lbgo.bozztv.com/ssh101/ssh101/ok2026/playlist.m3u8",
       "error": "falha de rede: Cannot connect to host lbgo.bozztv.com:443 ssl:default [Name or service not known]",
       "error_kind": "transient"
+    },
+    {
+      "channel": "TDT Multimedia",
+      "url": "https://video01.brascast.com/juan6318/juan6318/playlist.m3u8",
+      "error": "HTTP 404",
+      "error_kind": "permanent"
     },
     {
       "channel": "TDT Multimedia",
