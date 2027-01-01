@@ -1,13 +1,13 @@
 {
-  "generated_at": "2027-01-01T07:02:33+00:00",
-  "duration_seconds": 49.9,
+  "generated_at": "2027-01-01T19:56:20+00:00",
+  "duration_seconds": 49.7,
   "validation_skipped": false,
   "stats": {
     "channels_total": 108,
-    "channels_main": 75,
-    "channels_online": 75,
+    "channels_main": 80,
+    "channels_online": 79,
     "streams_total": 203,
-    "streams_online": 119
+    "streams_online": 124
   },
   "sources": [
     {
@@ -1531,38 +1531,8 @@
     {
       "channel": "Bolivision Santa Cruz",
       "url": "http://200.50.155.180:8010/play/BOLIVISIONHD/index.m3u8",
-      "error": "falha de rede: Cannot connect to host 200.50.155.180:8010 ssl:default [Connect call failed ('200.50.155.180', 8010)]",
+      "error": "falha de rede: Connection timeout to host http://200.50.155.180:8010/play/BOLIVISIONHD/index.m3u8",
       "error_kind": "transient"
-    },
-    {
-      "channel": "Cadena A",
-      "url": "http://190.181.61.93:8000/play/a00k/index.m3u8",
-      "error": "HTTP 404",
-      "error_kind": "permanent"
-    },
-    {
-      "channel": "Cadena A",
-      "url": "https://5e50264bd6766.streamlock.net/cadenaa/videocadenaa/chunklist_w512943640.m3u8",
-      "error": "HTTP 404",
-      "error_kind": "permanent"
-    },
-    {
-      "channel": "Cadena A",
-      "url": "https://5fe2654d6127d.streamlock.net/cadenaa/videocadenaa/playlist.m3u8",
-      "error": "HTTP 404",
-      "error_kind": "permanent"
-    },
-    {
-      "channel": "Cadena A",
-      "url": "https://5e50264bd6766.streamlock.net:443/cadenaa/videocadenaa/playlist.m3u8",
-      "error": "HTTP 404",
-      "error_kind": "permanent"
-    },
-    {
-      "channel": "Cadena A",
-      "url": "https://5e50264bd6766.streamlock.net/cadenaa/videocadenaa/chunklist_w512943640.m3u8",
-      "error": "HTTP 404",
-      "error_kind": "permanent"
     },
     {
       "channel": "Canal 14 Valle Alto Television",
@@ -1579,18 +1549,6 @@
     {
       "channel": "Canal 56 Quiero TV",
       "url": "http://45.5.118.152:8000/play/a08z/index.m3u8",
-      "error": "HTTP 404",
-      "error_kind": "permanent"
-    },
-    {
-      "channel": "CEACOM TV",
-      "url": "https://eu1.servers10.com:8081/ceacom/index.m3u8",
-      "error": "HTTP 404",
-      "error_kind": "permanent"
-    },
-    {
-      "channel": "CEACOM TV",
-      "url": "https://eu1.servers10.com:8081/ceacom/tracks-v1a1/mono.m3u8",
       "error": "HTTP 404",
       "error_kind": "permanent"
     },
@@ -1733,18 +1691,6 @@
       "error_kind": "transient"
     },
     {
-      "channel": "Red Uno",
-      "url": "https://tv.centaurychile.com/interactiva/streams/KIgB6QvZ0L8XaSLd3211668845221245.m3u8",
-      "error": "HTTP 404",
-      "error_kind": "permanent"
-    },
-    {
-      "channel": "Red Uno La Paz",
-      "url": "https://tv.centaurychile.com/interactiva/streams/KIgB6QvZ0L8XaSLd3211668845221245.m3u8",
-      "error": "HTTP 404",
-      "error_kind": "permanent"
-    },
-    {
       "channel": "Red Uno La Paz",
       "url": "http://superxlatino.com:8880/ch4k3p/ZtDsfDB2FvTm/464908",
       "error": "HTTP 404",
@@ -1759,7 +1705,7 @@
     {
       "channel": "Sol TV",
       "url": "http://190.211.140.91:8081/SVTranscoder/SOLTVabr.stream/playlist.m3u8",
-      "error": "falha de rede: Cannot connect to host 190.211.140.91:8081 ssl:default [Connect call failed ('190.211.140.91', 8081)]",
+      "error": "falha de rede: Connection timeout to host http://190.211.140.91:8081/SVTranscoder/SOLTVabr.stream/playlist.m3u8",
       "error_kind": "transient"
     },
     {
@@ -1788,12 +1734,6 @@
     },
     {
       "channel": "TDT Multimedia",
-      "url": "https://video01.brascast.com/juan6318/juan6318/playlist.m3u8",
-      "error": "HTTP 404",
-      "error_kind": "permanent"
-    },
-    {
-      "channel": "TDT Multimedia",
       "url": "https://video01.kshost.com.br:4443/juan6318/juan6318/playlist.m3u8",
       "error": "falha de rede: Cannot connect to host video01.kshost.com.br:4443 ssl:default [Name or service not known]",
       "error_kind": "transient"
@@ -1807,6 +1747,24 @@
     {
       "channel": "Tele Estrella",
       "url": "https://59d39900ebfb8.streamlock.net/teleestrella/teleestrella/chunklist_w1410972879.m3u8",
+      "error": "HTTP 404",
+      "error_kind": "permanent"
+    },
+    {
+      "channel": "Tigo Sports",
+      "url": "http://186.33.57.100:8000/play/a1vl/index.m3u8",
+      "error": "HTTP 404",
+      "error_kind": "permanent"
+    },
+    {
+      "channel": "Tigo Sports",
+      "url": "http://186.33.57.100:8000/play/a2dt/index.m3u8",
+      "error": "HTTP 404",
+      "error_kind": "permanent"
+    },
+    {
+      "channel": "Tigo Sports",
+      "url": "http://186.33.57.100:8000/play/a27r/index.m3u8",
       "error": "HTTP 404",
       "error_kind": "permanent"
     },
@@ -1899,6 +1857,18 @@
       "url": "https://mdstrm.com/live-stream-playlist/692b7e7ac84183fcf9e3462d.m3u8",
       "error": "HTTP 403",
       "error_kind": "permanent"
+    },
+    {
+      "channel": "Univalle TV",
+      "url": "https://master.tucableip.com/univalletv/playlist.m3u8",
+      "error": "HTTP 503",
+      "error_kind": "transient"
+    },
+    {
+      "channel": "Univalle TV",
+      "url": "https://master.tucableip.com/univalletv/tracks-v1a1/mono.ts.m3u8",
+      "error": "HTTP 503",
+      "error_kind": "transient"
     },
     {
       "channel": "Vos TV",
